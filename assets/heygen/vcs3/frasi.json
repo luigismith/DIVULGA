@@ -1,0 +1,44 @@
+{
+ "voce": "ELETTROFONI Dinamo v3 (HeyGen, voice_id 5b3a82eb0fc5420a8f1ce8d9cf786c26)",
+ "verifica": "fatti e stile con due verificatori, 29/11/2026",
+ "frasi": [
+  {
+   "ruolo": "battuta1",
+   "scritta": "Franco Battiato va fino a Londra per un sintetizzatore nato in un capanno.",
+   "detta": "Franco Battiato va fino a Londra per un sintetizzatore nato in un capanno."
+  },
+  {
+   "ruolo": "battuta2",
+   "scritta": "A Putney, Peter Zinovieff tiene un capanno nel giardino.",
+   "detta": "A Pàtni, Pìter Zinòviev tiene un capanno nel giardino."
+  },
+  {
+   "ruolo": "battuta3",
+   "scritta": "Zinovieff vende la tiara della moglie per un computer: il primo in una casa privata, dice lui.",
+   "detta": "Zinòviev vende la tiara della moglie per un computer: il primo in una casa privata, dice lui."
+  },
+  {
+   "ruolo": "battuta4",
+   "scritta": "Nel 1969 da Putney esce il VCS3, una scatola di legno da 330 sterline.",
+   "detta": "Nel millenovecentosessantanove da Pàtni esce il vu ci esse tre, una scatola di legno da trecentotrenta sterline."
+  },
+  {
+   "ruolo": "battuta5",
+   "scritta": "Nel 1972 Battiato ci incide Fetus, e poi Pollution.",
+   "detta": "Nel millenovecentosettantadue Battiato ci incide Fètus, e poi Pollùscion."
+  },
+  {
+   "ruolo": "cta",
+   "scritta": "Mandalo a chi ha tutti i dischi di Battiato.",
+   "detta": "Mandalo a chi ha tutti i dischi di Battiato."
+  },
+  {
+   "ruolo": "chiusura",
+   "scritta": "Le slide e le fonti sul profilo Elettrofoni.",
+   "detta": "Le slide e le fonti sul profilo Elettrofoni."
+  }
+ ],
+ "nomi_accettati": {
+  "Putney": "detto «Pàtni» (/ˈpʌtni/, la pronuncia inglese del quartiere): Whisper lo scrive «Patni», cioè lo sente giusto ma con la grafia italiana. Riascolto del 29/11/2026."
+ }
+}
