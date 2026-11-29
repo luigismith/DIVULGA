@@ -48,6 +48,10 @@
    "file": "tavole/crybaby/reel2.jpg",
    "firma": "1cc734dee02f1f53-1"
   },
+  "cs80": {
+   "file": "tavole/cs80/reel2.jpg",
+   "firma": "e40d7ceddd0ff493-1"
+  },
   "cz101": {
    "file": "tavole/cz101/reel2.jpg",
    "firma": "a88e88866a82cd23-1"
@@ -119,6 +123,10 @@
   "jupiter4": {
    "file": "tavole/jupiter4/reel2.jpg",
    "firma": "463e322ce641d7d4-1"
+  },
+  "jupiter8": {
+   "file": "tavole/jupiter8/reel2.jpg",
+   "firma": "9623aa9bfba0e7c3-1"
   },
   "jv1080": {
    "file": "tavole/jv1080/reel2.jpg",
