@@ -68,6 +68,10 @@
    "file": "tavole/doepfer/reel2.jpg",
    "firma": "b22d86236328ebf3-1"
   },
+  "doncamatic": {
+   "file": "tavole/doncamatic/reel2.jpg",
+   "firma": "a60904e5d6c0c290-1"
+  },
   "drumulator": {
    "file": "tavole/drumulator/reel2.jpg",
    "firma": "58b66366d46b6a4e-1"
@@ -705,6 +709,26 @@
     ]
    },
    "firma": "04eb450a1a5c2d55-320-640-1280-1"
+  },
+  "doncamatic": {
+   "1280": "foto/doncamatic-1280.jpg",
+   "320": "foto/doncamatic-320.jpg",
+   "640": "foto/doncamatic-640.jpg",
+   "dimensioni": {
+    "1280": [
+     960,
+     1436
+    ],
+    "320": [
+     320,
+     479
+    ],
+    "640": [
+     640,
+     957
+    ]
+   },
+   "firma": "d4a83dee406f737e-320-640-1280-1"
   },
   "drumulator": {
    "1280": "foto/drumulator-1280.jpg",
@@ -2241,6 +2265,11 @@
   "doepfer": {
    "file": "suoni/doepfer.mp3",
    "firma": "057ccae2f855fd9e-0-45-1",
+   "secondi": 45
+  },
+  "doncamatic": {
+   "file": "suoni/doncamatic.mp3",
+   "firma": "4d47c324ce3e9b4e-0-45-1",
    "secondi": 45
   },
   "drumulator": {
