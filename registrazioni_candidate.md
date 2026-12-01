@@ -236,3 +236,45 @@ Scartati il 24/11/2026: Boss DR-110 (Electronic Rhythm Archive, ritmi da
 nella descrizione), Novation MiniNova (38 s, nessuna storia).
 Foto: da Commons dal container `upload.wikimedia.org` dà 429 a raffiche,
 `thumb.wikimedia.org` (stesso percorso) è passato.
+
+## Rifornimento del 01/12/2026
+
+Entrate in catalogo: **Roland MC-505** (Freesound 202808, thortrillion, CC0,
+3:08, «beatmix» di pattern; estratto 0,5-45,5 s; 95% dell'energia sotto i
+200 Hz ma charleston fino a 15 kHz: dal telefono -22,6 LUFS contro -20,1
+della TR-909) ed **EMS Synthi AKS** (Freesound 119644, odilonmarcenaro, CC0,
+4:39, giro percussivo; estratto 20-65 s). Foto AKS: la valigetta aperta di
+Guy Hatton (piccola, 687x1024) come principale; quella di Galeotti col
+phaser ha «prophet-5» e «Oberheim» leggibili e va solo ritagliata.
+
+Piste buone per le prossime volte (pagine lette il 01/12, file NON scaricati):
+- **Oberheim OB-8** (1983): Freesound 453055 «Oberheim Filter Chords»
+  (Analogist, CC0, 3:05, tag hardware); 449909 «jungle pad» (CC0, 2:01);
+  115361 di ac.verbeck (CC BY 3.0, 3:00, arpeggio per una libreria del 1996,
+  con un Lexicon LXP-1). Foto «Oberheim OB-8.jpg» 1440x910, CC BY-SA 4.0.
+  Manca il disco: Antonoff/«Midnights» lo dice solo MusicRadar; «Just Be
+  Good To Me» OB-8 o OB-X, le fonti non concordano.
+- **Korg Poly-61** (1982): Freesound 453041 (Analogist, CC0, 2:04,
+  arpeggiatore); 23 foto di John R. Southern (CC BY-SA 2.0, 2816x2112).
+  Nessun disco.
+- **Ensoniq ESQ-1**: Freesound 62153 (shimsewn, CC BY 4.0, 2:49, a strati);
+  foto «Ensoniq ESQ-1.jpg» 4624x1503 CC0. Chip di Yannes come il Mirage
+  (già in coda): sovrapposizione.
+- **Minimoog Voyager** (2002): Freesound 276930 (treygridley, CC0, 2:08, una
+  sequenza MIDI, da ascoltare); foto «Minimoog Voyager.jpg» 3872x2592 CC BY-SA
+  2.0. Storia: Moog riprende il suo nome nel 2002. Nessun disco a due fonti.
+- **Elektron Machinedrum / Monomachine**: Freesound 339830 (CC0, 1:19, la
+  batteria di «Time of the Season»: evitare) e 788962 (CC0, 38 s). Autechre
+  e i sysex del tour di Quaristice (RA, The Quietus, Synthtopia).
+- **Boss HM-2** (1983): Commons «HM-2 by Pato Fuentealba - Boss HM-2 Heavy
+  Metal Pedal song.ogg» (CC BY 3.0 da YouTube, licenza da rivedere, 3:32, un
+  brano con la band); foto «Boss HM-2 Heavy Metal.jpg» PD. Entombed «Left
+  Hand Path» (Boss, Premier Guitar, Wikipedia). In coda ci sono già 3 pedali.
+- **Klon Centaur** (1994): Commons «Klon Centaur Stratocaster.webm» e altri
+  tagli (CC BY 3.0, licenza rivista, David Fisher); 4 foto di Art Bromage
+  CC BY-SA 2.0. Nessun disco.
+- **Jen SX-1000** (Pescara): Freesound 62895 (vedas, CC BY 3.0, 5:22, con
+  effetti Zoom e l'anno sbagliato); foto solo 1632x1224 da telefono.
+Scartate: Binson Echorec (nessun audio libero), Welson Super-Matic (nessuna
+foto), Novation Bass Station II (nessuna foto), Kawai K4 (foto 800x600),
+Jupiter-6 e Polysix (note di prova o 13 s), Yamaha CS1x (nessuna storia).

@@ -15418,6 +15418,436 @@ SCHEDE = [
         "verificata": True,
     },
     # ---------------------------------------------------------------- 99
+    # Roland MC-505. Scheda scritta il 01/12/2026 (rifornimento: la coda era a
+    # 12). Groovebox, dopo il 1988 (conta per la quota di una su quattro).
+    #
+    # REGISTRAZIONE: https://freesound.org/people/thortrillion/sounds/202808/
+    #   «Groovebox MC-505 beat», thortrillion, 11/10/2013, CC0, WAV 44,1 kHz,
+    #   3:08. Pagina letta il 01/12/2026: «This is a beatmix with the Roland
+    #   MC505 Groove box, wav version.» Tag: beats, disco, groove, techno. Nel
+    #   2013 non esisteva un MC-505 in software (Roland Cloud non fa la 505).
+    #   «Beatmix» fa pensare ai pattern di fabbrica mescolati col MEGAMix: è
+    #   il materiale della macchina, non un brano di qualcuno, e la scheda lo
+    #   dice in «cosa». Scaricata l'anteprima hq (mp3) con scarica-foto.yml.
+    #   MISURE: vedi il commento accanto a reel_audio.
+    #
+    # FONTI PER FATTO (aperte il 01/12/2026)
+    # - 1998, groovebox che mette insieme sequencer, drum machine e synth:
+    #   Sound On Sound, Derek Johnson, aprile 1998; Wikipedia «Roland MC-505»
+    #   (che cita Future Music n. 68, aprile 1998).
+    # - 64 voci, 8 parti (7 melodiche più la batteria): SOS 1998; Wikipedia.
+    # - 714 pattern di fabbrica, 200 dell'utente: SOS 1998 (248 pattern pieni
+    #   e 466 RPS); Wikipedia.
+    # - 512 suoni di fabbrica, 256 dell'utente, 26 set di batteria: SOS 1998;
+    #   Wikipedia.
+    # - D-Beam, controllo a infrarossi senza contatto: SOS 1998 (riquadro
+    #   «Beam Me Up», «a unique selling point»); Wikipedia.
+    # - MEGAMix, i cursori delle parti prendono le parti da altri pattern:
+    #   SOS 1998; Wikipedia («real-time mixing of beats and patterns»).
+    # - viene dopo l'MC-303, più grande e con più voci: SOS 1998 («a 303
+    #   pumped up on steroids»); Wikipedia (predecessore).
+    # - motore della famiglia JV: SOS 1998 dice JV-2080, Wikipedia JV-1080.
+    #   In scheda solo «la famiglia dei JV», su cui concordano.
+    # - suoni di 808 e 909 fra i set di batteria: Wikipedia (CR-78, 808, 606,
+    #   909, 707, R-8); Austin Chronicle, Kate X Messer, 10/11/2000 («vintage
+    #   sounds from the 808 and 909»); Salon, Alex Pappademas, 16/03/2000.
+    # - prezzo: SOS 1998 949 sterline, Wikipedia 782 sterline (senza fonte).
+    #   In scheda il disaccordo, detto come tale.
+    # - «At Home with the Groovebox», Grand Royal: Salon 16/03/2000; Austin
+    #   Chronicle 10/11/2000; AV Club, Keith Phipps; Wikipedia (album).
+    # - tutti i pezzi fatti sulla Groovebox: Salon («14 tracks composed on
+    #   it»); Austin Chronicle («one-machine limit»); ifitstooloud.com,
+    #   26/04/2019 («All artists recorded songs with the Roland MC-505»).
+    # - 14 pezzi: Salon; AV Club («14 experiments»). Wikipedia ne elenca 16
+    #   (due in più, una seconda dei Pavement e la «Popcorn» strumentale).
+    # - anno: Wikipedia (album e pagina di Perrey) 1999; Salon lo recensisce
+    #   nel marzo 2000, ifitstooloud dice 2000. In scheda il disaccordo.
+    # - Grand Royal, l'etichetta dei Beastie Boys: Wikipedia «Jean-Jacques
+    #   Perrey» («the Beastie Boys' Grand Royal label»); ifitstooloud 2019
+    #   («released on the Beastie Boys label»).
+    # - brani: Perrey «The Groovy Leprechauns», Air «Planet Vega», Beck
+    #   «Boyz», Pavement «Robyn Turns 26», Sonic Youth «Campfire»: Salon,
+    #   Austin Chronicle, AV Club, Wikipedia (tutti e quattro).
+    # - Gershon Kingsley rifà «Popcorn»: Austin Chronicle («Kingsley's
+    #   reworking of "Popcorn"»); Wikipedia (tracklist, «Popcorn»). Kingsley
+    #   vecchio socio di Perrey: Wikipedia «Jean-Jacques Perrey» (Perrey &
+    #   Kingsley, «The In Sound from Way Out!», 1966); Austin Chronicle
+    #   (Perrey e Kingsley autori di «Baroque Hoedown»).
+    # - Perrey nato il 20/01/1929: Wikipedia; CBC News (necrologio, morto nel
+    #   2016 a 87 anni). Nel 1999 ha 70 anni (conto mio; se il disco è del 2000,
+    #   71: in scheda «a 70 anni», con l'anno in dubbio detto nell'aneddoto).
+    # - Perrey e l'Ondioline: già verificato nella scheda dell'Ondioline (n. 35).
+    # - «a collection of larks and throwaways»: Salon (Pappademas), citato come
+    #   opinione sua.
+    #
+    # FATTI SCARTATI (una fonte sola)
+    # - gli artisti tengono la 505 che gli è stata mandata, l'idea di Tannis
+    #   Root: solo un estratto di Reverb (pagina 403, non letta).
+    # - Bis che nomina la MC-505 nel testo di «Oh My»: solo Austin Chronicle.
+    # - «Campfire» di 2 minuti di rumori sommessi: solo AV Club.
+    # - Radiohead e «Kid A» abbozzato sulla 505: solo forum.
+    # - 16 tasti, 1 ottava e un terzo: solo Wikipedia (si vede nella foto, ma
+    #   il numero non lo scrivo).
+    # - successori D2, MC-307, MC-909: solo Wikipedia.
+    #
+    # HANDLE
+    # - @rolandglobal: già verificato e usato (TR-808, TB-303, Space Echo).
+    # - artisti: nessun tag (Air, Beck, Pavement non verificati qui; il
+    #   proprietario dovrebbe seguirli prima).
+    #
+    # FOTO
+    # principale: https://commons.wikimedia.org/wiki/File:MC505a.jpg
+    #   DJFLEX-mk2 (en.wikipedia), pubblico dominio, 2012x1380, 03/07/2007
+    #   («I own this machine!»). Unica foto grande su Commons; l'altra
+    #   («Roland MC-505.jpg», CC BY 2.0) è 768x576, troppo piccola per una
+    #   banda. Niente foto_extra: le tavole 2 e 3 usano i RITAGLI.
+    {
+        "slug": "mc505",
+        "numero": 99,
+        "serie": "LE DRUM MACHINE",
+        "strumento": "Roland MC-505",
+        "anno": "1998",
+        "luogo": "Giappone",
+        "costruttore": "Roland",
+        "specifiche": [
+            ("USCITA", "1998"),
+            ("VOCI", "64"),
+            ("PARTI", "8"),
+            ("PATTERN", "714"),
+        ],
+        "gancio": "A 70 anni Jean-Jacques Perrey, quello dell'Ondioline, apre un disco fatto tutto su questa scatola",
+        "sottotitolo": "Batteria, synth e sequencer in una scatola sola, con un raggio infrarosso da suonare tenendo la mano in aria.",
+        "la_macchina": (
+            "È una scatola da tavolo piena di cursori e manopole, con una "
+            "tastierina in basso. Dentro ci sono 512 suoni, 26 batterie e 714 "
+            "pattern già pronti, cioè giri di batteria e basso da far partire "
+            "con un tasto. Le parti che suonano insieme sono 8, e una è sempre "
+            "la batteria. Sul prezzo le fonti non concordano. Sound On Sound "
+            "nel 1998 scrive 949 sterline, Wikipedia 782. A me i pattern di "
+            "fabbrica sono sempre sembrati la cosa più onesta della 505. Sono "
+            "fatti per essere usati, non per farvi vergognare di usarli."
+        ),
+        "inventore_nome": "Roland",
+        "inventore": (
+            "Chi l'abbia progettata non l'ho trovato scritto da nessuna parte. "
+            "Si sa da dove viene. Prima c'era l'MC-303, più piccolo, e Derek "
+            "Johnson su Sound On Sound descrive la 505 come una 303 gonfiata di "
+            "steroidi. Le voci passano a 64. Il motore dei suoni è della "
+            "famiglia dei JV, i moduli Roland di quegli anni. Johnson dice "
+            "JV-2080, Wikipedia JV-1080, che in questo catalogo ha la sua "
+            "scheda. Fra le batterie ci sono quelle della 808 e della 909, rifatte "
+            "coi campioni. Per chi nel 1998 una 808 vera non se la poteva "
+            "permettere, era il modo di averla."
+        ),
+        "come_funziona": (
+            "Si lavora per pattern. Ne scegliete uno e lui gira, poi coi tasti "
+            "delle parti spegnete e accendete batteria, basso, accordi. Il "
+            "MEGAMix fa una cosa in più. I cursori delle parti vanno a prendere "
+            "la stessa parte da un altro pattern, quindi potete tenere la "
+            "batteria di uno e il basso di un altro, dal vivo. Poi c'è il "
+            "D-Beam, un raggio infrarosso che esce dal pannello. Muovete la mano "
+            "sopra e cambia il filtro, o il volume, o quello che gli avete "
+            "assegnato, senza toccare niente."
+        ),
+        "richiami": [
+            ("FIG. 1", "D-Beam, il raggio infrarosso"),
+            ("FIG. 2", "8 parti, una è la batteria"),
+            ("FIG. 3", "714 pattern di fabbrica"),
+        ],
+        "chi_lusata": [
+            {"artista": "Jean-Jacques Perrey",
+             "nota": "«The Groovy Leprechauns», il pezzo che apre «At Home with the Groovebox»",
+             "ig": None},
+            {"artista": "Air",
+             "nota": "«Planet Vega», sullo stesso disco",
+             "ig": None},
+            {"artista": "Beck",
+             "nota": "«Boyz», sullo stesso disco",
+             "ig": None},
+            {"artista": "Pavement",
+             "nota": "«Robyn Turns 26», sullo stesso disco",
+             "ig": None},
+        ],
+        "menzioni_extra": [
+            {"ig": "rolandglobal",
+             "riga": "L'MC-505 è una macchina di @rolandglobal."},
+        ],
+        "da_ascoltare": {"brano": "The Groovy Leprechauns", "artista": "Jean-Jacques Perrey", "anno": "1999",
+                         "cosa": "Il pezzo che apre il disco. Perrey suonava l'Ondioline negli anni '50, qui fa tutto con una groovebox."},
+        "aneddoto": (
+            "Il disco si chiama «At Home with the Groovebox» e lo fa uscire la "
+            "Grand Royal, l'etichetta dei Beastie Boys. Sull'anno le fonti non "
+            "concordano, Wikipedia dice 1999, Salon lo recensisce nel marzo "
+            "2000. La regola è una sola. Ognuno fa il suo pezzo e lo fa sulla "
+            "MC-505. Apre Perrey, poi vengono Air, Beck, Pavement, i Sonic "
+            "Youth. Gershon Kingsley, che con Perrey aveva inciso nel 1966, ci "
+            "rifà la sua «Popcorn». Alex Pappademas su Salon lo chiama una "
+            "raccolta di scherzi e cose buttate lì. Io ci sento soprattutto gente "
+            "che si diverte."
+        ),
+        "avvertenza": "Il D-Beam legge qualunque cosa passi sopra il raggio, bicchiere compreso. Quando non vi serve, spegnetelo.",
+        "foto": {
+            "file": "assets/foto/mc505/principale.jpg",
+            "autore": "DJFLEX-mk2",
+            "licenza": "pubblico dominio",
+            "fonte": "Wikimedia Commons",
+            "didascalia": "L'MC-505 dall'alto. I cursori delle 8 parti, e sotto la tastierina",
+        },
+        "fonti": [
+            {"titolo": "«Roland MC505», Derek Johnson — Sound On Sound, aprile 1998",
+             "url": "https://www.soundonsound.com/reviews/roland-mc505", "data": "2026-12-01"},
+            {"titolo": "«Roland MC-505» — Wikipedia (EN)",
+             "url": "https://en.wikipedia.org/wiki/Roland_MC-505", "data": "2026-12-01"},
+            {"titolo": "«At Home with the Groovebox», Alex Pappademas — Salon, 16/03/2000",
+             "url": "https://www.salon.com/2000/03/16/groovebox/", "data": "2026-12-01"},
+            {"titolo": "«At Home With the Groovebox», Kate X Messer — Austin Chronicle, 10/11/2000",
+             "url": "https://www.austinchronicle.com/music/2000-11-10/79334/", "data": "2026-12-01"},
+            {"titolo": "«Various Artists: At Home With The Groovebox», Keith Phipps — The A.V. Club",
+             "url": "https://www.avclub.com/various-artists-at-home-with-the-groovebox-1798194048", "data": "2026-12-01"},
+            {"titolo": "«At Home with the Groovebox» — Wikipedia (EN)",
+             "url": "https://en.wikipedia.org/wiki/At_Home_with_the_Groovebox", "data": "2026-12-01"},
+            {"titolo": "«Forgotten Fridays: At Home with the Groovebox» — If It's Too Loud, 26/04/2019",
+             "url": "https://www.ifitstooloud.com/2019/04/forgotten-fridays-at-home-with-groovebox.html", "data": "2026-12-01"},
+            {"titolo": "«Jean-Jacques Perrey» — Wikipedia (EN)",
+             "url": "https://en.wikipedia.org/wiki/Jean-Jacques_Perrey", "data": "2026-12-01"},
+            {"titolo": "Jean-Jacques Perrey, necrologio — CBC News, 2016",
+             "url": "https://www.cbc.ca/news/entertainment/obit-perrey-jean-jacques-electronic-1.3839648", "data": "2026-12-01"},
+        ],
+        "hashtags": ["#mc505", "#roland", "#groovebox", "#beck", "#storiadellamusica"],
+        "reel_battute": [
+            ("ELETTROFONI · N. 099", "A 70 anni Jean-Jacques Perrey suona su una groovebox"),
+            ("ROLAND MC-505 · 1998", "La groovebox è la Roland MC-505: batteria, synth e sequencer insieme."),
+            ("GRAND ROYAL", "La Grand Royal dei Beastie Boys fa un disco tutto suonato sulla MC-505."),
+            ("AIR, BECK, PAVEMENT", "Air, Beck, i Pavement e i Sonic Youth fanno un pezzo ciascuno."),
+            ("GERSHON KINGSLEY", "Kingsley, che incideva con Perrey nel 1966, ci rifà la sua «Popcorn»."),
+        ],
+        "reel_cta": "Mandalo a chi fischietta ancora «Popcorn»",
+        "reel_audio": {
+            # Estratto 0,5-45,5 s dell'anteprima hq di Freesound (i primi 0,5 s
+            # sono muti), dissolvenza di 1,5 s in coda. MISURATA il 01/12/2026:
+            # -20,0 LUFS, LRA 5,2, nessun silenzio; il 95% dell'energia sta
+            # sotto i 200 Hz (cassa e basso), ma charleston e piatti arrivano a
+            # 15 kHz: con un passa-alto a 300 Hz, cioè dal telefono, esce a
+            # -22,6 LUFS contro i -20,1 della TR-909 già pubblicata. Non
+            # ascoltata da un orecchio: lo spettrogramma è un ritmo continuo,
+            # senza melodie riconoscibili sopra.
+            "file": "assets/audio/mc505/registrazione.mp3", "inizio": 0,
+            "autore": "thortrillion", "licenza": "CC0",
+            "fonte": "Freesound",
+            "url": "https://freesound.org/people/thortrillion/sounds/202808/",
+            "cosa": "una MC-505 vera che suona un «beatmix», cioè pattern di batteria e basso mescolati dall'autore, registrata nel 2013",
+        },
+        "verificata": True,
+    },
+    # ---------------------------------------------------------------- 100
+    # EMS Synthi AKS. Scheda scritta il 01/12/2026 (rifornimento: la coda era
+    # a 12). Parente stretto del VCS3 (n. 11), ma la scheda del VCS3 non usa
+    # «On the Run» né il sequencer: qui si racconta la valigetta e quel pezzo.
+    #
+    # REGISTRAZIONE: https://freesound.org/people/odilonmarcenaro/sounds/119644/
+    #   «synthi percisisve.wav», odilonmarcenaro, 06/05/2011, CC0, WAV 44,1 kHz
+    #   16 bit stereo, 4:39. Pagina letta il 01/12/2026: «EMS synthi aks
+    #   playing a percussive pattern with various realtime manipulations».
+    #   Tag: aks, ems, synthi. Riserva dello stesso autore, CC0: 101388
+    #   «aks.wav», 2:29, «The sounds of the Synthi AKS, captured May 2010».
+    #   Che sia l'hardware lo dice l'autore; nel 2010-2011 un Synthi AKS in
+    #   software non c'era (il plug-in XILS arriva dopo, non verificato).
+    #   MISURE: vedi il commento accanto a reel_audio.
+    #
+    # FONTI PER FATTO (aperte il 01/12/2026)
+    # - Synthi A del 1971 a 198 sterline, AKS del 1972 a 420: Sound On Sound,
+    #   Gordon Reid, «All About EMS: Part 2», dicembre 2000; guida ai prodotti
+    #   EMS di Graham Hinton (emssynthesisers.co.uk). Wikipedia dice 450
+    #   sterline, senza fonte: in scheda 420, che ne ha due.
+    # - stessa elettronica del VCS3, in una valigetta di Spartanite: SOS 2000
+    #   («functionally identical to the VCS3», «Spartanite attaché case»);
+    #   guida EMS («Same specification and pcbs as the VCS3», «Yes, it
+    #   actually is a Spartanite one»); Wikipedia «EMS VCS 3».
+    # - Synthi A chiamato prima «Portabella»: SOS 2000; guida EMS.
+    # - disegnati da David Cockerell: SOS 2000; guida EMS.
+    # - tastiera piatta e sequencer nel coperchio: SOS 2000 («a membrane
+    #   keyboard and a sequencer in the lid»); guida EMS («Synthi A with a KS
+    #   sequencer in the lid», tastiera capacitiva); Wikipedia.
+    # - sequencer da 256 eventi: Wikipedia «EMS VCS 3» («256-event KS
+    #   sequencer»); Vintage Synth Explorer («256-step on-board monophonic
+    #   digital sequencer»).
+    # - tastiera «unplayable»: SOS 2000 (opinione di Reid, citata come sua);
+    #   la guida EMS dice lo stesso delle prime unità.
+    # - «this was the machine that everybody wanted»: SOS 2000, opinione di
+    #   Reid.
+    # - «On the Run» fatta con un Synthi AKS: SOS 2000 (lo rivela Alan Parsons,
+    #   tecnico del disco); Ultimate Classic Rock, Bryan Wawzenek, 01/03/2018;
+    #   Wikipedia «On the Run (instrumental)».
+    # - Gilmour mette 8 note nel sequencer e le accelera: Ultimate Classic
+    #   Rock (Gilmour: «I put an eight-note sequence into the Synthi and sped
+    #   it up»); Wikipedia (8-note sequence).
+    # - Waters ne mette un'altra, migliore, e firmano in due: Ultimate Classic
+    #   Rock (Gilmour: «He put in another, quite like mine. I hate to say, it
+    #   was marginally better»); Wikipedia (idea di Gilmour, migliorata da
+    #   Waters con un'altra sequenza, credito a tutti e due).
+    # - i passi sono di Peter James, assistente: Ultimate Classic Rock («Peter
+    #   James, the assistant engineer, running around Studio 2, breathing
+    #   heavily»); Wikipedia («Footsteps were performed by Peter James»).
+    # - «The Dark Side of the Moon», 1973: Wikipedia; Ultimate Classic Rock.
+    # - 3 oscillatori, filtro passa-basso, ring modulator, matrice di spilli:
+    #   come il VCS3, già nella sua scheda; Vintage Synth Explorer; Wikipedia.
+    #
+    # FATTI SCARTATI (una fonte sola)
+    # - 165 bpm, il charleston fatto col rumore nel ring modulator, Parsons
+    #   «everything ... was done live»: solo Wikipedia.
+    # - le prime 30 unità con un'altra tastiera, il KS venduto a parte a 164
+    #   sterline: solo la guida EMS.
+    # - tastiera da 30 note che sente il ronzio a 50 Hz delle dita: solo
+    #   Vintage Synth Explorer.
+    # - «Abbey Road»: solo Ultimate Classic Rock (Wikipedia non lo dice). In
+    #   scheda «lo Studio 2», che sta nella citazione.
+    # - Alan Wilder e l'AKS in «Music for the Masses», Eno e i Roxy Music,
+    #   Yoshio Machida: una fonte sola, o «citation needed».
+    #
+    # HANDLE
+    # - @pinkfloyd: link Instagram nel piede di pinkfloyd.com (letto il
+    #   01/12/2026), già usato in altre schede.
+    #
+    # FOTO
+    # principale: https://commons.wikimedia.org/wiki/File:EMS_Synthi_AKS_(opened).jpg
+    #   Guy Hatton (en.wikipedia), CC BY-SA 3.0, 687x1024: la valigetta aperta
+    #   e intera, synth da una parte e tastiera-sequencer azzurra dall'altra,
+    #   con la targhetta «EMS SYNTHI AKS». Piccola, ma è l'unica che mostra la
+    #   macchina intera e nessun'altra; «ritaglio» per vederla tutta.
+    # extra: https://commons.wikimedia.org/wiki/File:EMS_Synthi_AKS_through_a_Phaser_Spiral-48.jpg
+    #   Andrés Galeotti, CC BY 2.0, 1600x1200 (scaricata a 1280), 04/02/2013.
+    #   NON intera: a sinistra si leggono «prophet-5» e «Oberheim», e al centro
+    #   c'è il phaser. Ritagliata (x 655-1280, y 0-590 sul file da 1280) per
+    #   tenere solo il pannello del Synthi: il marchio sbagliato si legge prima
+    #   della didascalia.
+    {
+        "slug": "synthiaks",
+        "numero": 100,
+        "serie": "I SINTETIZZATORI",
+        "strumento": "EMS Synthi AKS",
+        "anno": "1972",
+        "luogo": "Londra, Regno Unito",
+        "costruttore": "EMS (Electronic Music Studios)",
+        "specifiche": [
+            ("USCITA", "1972"),
+            ("PREZZO", "420 £"),
+            ("SEQUENCER", "256 EVENTI"),
+            ("CUSTODIA", "VALIGETTA"),
+        ],
+        "gancio": "Per «On the Run» Gilmour ci mette 8 note. Waters ne mette altre 8, e sono un pelo meglio",
+        "sottotitolo": "Il VCS3 chiuso in una valigetta da ufficio, con una tastiera piatta e un sequencer nel coperchio.",
+        "la_macchina": (
+            "Chiusa sembra la valigetta di un rappresentante. Nella metà di "
+            "sotto c'è il synth, con la matrice di spilli al posto dei cavi. "
+            "Nel coperchio ci sono una tastiera piatta, senza tasti che si "
+            "abbassano, e il sequencer. L'elettronica è la stessa del VCS3. Il "
+            "Synthi A, la valigetta senza tastiera, nel 1971 costa 198 "
+            "sterline, l'AKS l'anno dopo ne costa 420. Gordon Reid su Sound On "
+            "Sound scrive che era la macchina che volevano tutti. Lo capisco. "
+            "È un VCS3 che si porta in treno."
+        ),
+        "inventore_nome": "David Cockerell e la EMS",
+        "inventore": (
+            "La scheda del VCS3 racconta Peter Zinovieff e il capanno di Putney. "
+            "Qui conta di più David Cockerell, l'ingegnere della EMS che "
+            "disegna il VCS3, il Synthi A e l'AKS. Nel 1971 lo stesso circuito "
+            "finisce in una valigetta di Spartanite, e all'inizio si chiama "
+            "Portabella. L'anno dopo arriva l'AKS, con la tastiera e il "
+            "sequencer. Reid chiama quella tastiera impossibile da suonare, e "
+            "la guida ai prodotti EMS dice lo stesso delle prime. Secondo me "
+            "nessuno la comprava per suonarci sopra una melodia."
+        ),
+        "come_funziona": (
+            "Il suono è quello del VCS3. Tre oscillatori, un filtro, il ring "
+            "modulator, e la matrice dove ogni spillo collega un'uscita a un "
+            "ingresso. La novità è il sequencer, che tiene 256 eventi. Le note "
+            "si battono sulla tastiera piatta una alla volta, con calma. Poi lo "
+            "fate ripartire alla velocità che volete, anche molto più in fretta "
+            "di come le avete suonate. È lo stesso trucco di «On the Run». "
+            "Pensate cosa voleva dire, nel 1972, avere una sequenza che gira da "
+            "sola dentro una valigetta."
+        ),
+        "richiami": [
+            ("FIG. 1", "Sequencer da 256 eventi"),
+            ("FIG. 2", "Tastiera piatta nel coperchio"),
+            ("FIG. 3", "Matrice di spilli, come il VCS3"),
+        ],
+        "chi_lusata": [
+            {"artista": "Pink Floyd",
+             "nota": "David Gilmour e Roger Waters, la sequenza di «On the Run» (1973)",
+             "ig": "pinkfloyd"},
+        ],
+        "menzioni_extra": [],
+        "da_ascoltare": {"brano": "On the Run", "artista": "Pink Floyd", "anno": "1973",
+                         "cosa": "Le 8 note che corrono per tutto il pezzo sono il sequencer dell'AKS, accelerato. Sopra ci sono i passi di uno che scappa."},
+        "aneddoto": (
+            "In studio, per «The Dark Side of the Moon», David Gilmour mette 8 "
+            "note nel sequencer del Synthi e le accelera. A Roger Waters non "
+            "convincono. Ne mette altre 8, simili. «Mi secca dirlo, erano un "
+            "pelo meglio», racconta Gilmour, e il pezzo lo firmano in due. Poi "
+            "Peter James, l'assistente, corre in giro per lo Studio 2 ansimando, "
+            "e quelli sono i passi che sentite. Che la macchina fosse un AKS "
+            "l'ha detto più tardi Alan Parsons, il tecnico del disco."
+        ),
+        "avvertenza": "Il sequencer si carica una nota alla volta. Suonatelo piano: la velocità si sceglie dopo.",
+        "foto": {
+            "file": "assets/foto/synthiaks/principale.jpg",
+            "ritaglio": True,
+            "autore": "Guy Hatton",
+            "licenza": "CC BY-SA 3.0",
+            "fonte": "Wikimedia Commons",
+            "didascalia": "La valigetta aperta. Da una parte il synth, dall'altra la tastiera piatta azzurra e il sequencer",
+        },
+        "foto_extra": [
+            {"file": "assets/foto/synthiaks/pannello.jpg",
+             "autore": "Andrés Galeotti (ritagliata)",
+             "licenza": "CC BY 2.0",
+             "fonte": "Wikimedia Commons",
+             "posizione": "center 40%",
+             "didascalia": "Il pannello da vicino. A sinistra le manopole dei 3 oscillatori, a destra gli inviluppi"},
+        ],
+        "fonti": [
+            {"titolo": "«All About EMS: Part 2», Gordon Reid — Sound On Sound, dicembre 2000",
+             "url": "https://www.soundonsound.com/music-business/all-about-ems-part-2", "data": "2026-12-01"},
+            {"titolo": "«A Guide to the EMS Product Range», Graham Hinton — EMS",
+             "url": "https://emssynthesisers.co.uk/emsprods.html", "data": "2026-12-01"},
+            {"titolo": "«EMS VCS 3» — Wikipedia (EN)",
+             "url": "https://en.wikipedia.org/wiki/EMS_VCS_3", "data": "2026-12-01"},
+            {"titolo": "«EMS Synthi AKS» — Wikipedia (EN)",
+             "url": "https://en.wikipedia.org/wiki/EMS_Synthi_AKS", "data": "2026-12-01"},
+            {"titolo": "«EMS Synthi A» — Vintage Synth Explorer",
+             "url": "https://vintagesynth.com/electronic-music-studios-ems/synthi", "data": "2026-12-01"},
+            {"titolo": "«Pink Floyd's Dark Side of the Moon: track-by-track», Bryan Wawzenek — Ultimate Classic Rock, 01/03/2018",
+             "url": "https://ultimateclassicrock.com/dark-side-of-the-moon-track-by-track/", "data": "2026-12-01"},
+            {"titolo": "«On the Run (instrumental)» — Wikipedia (EN)",
+             "url": "https://en.wikipedia.org/wiki/On_the_Run_(instrumental)", "data": "2026-12-01"},
+        ],
+        "hashtags": ["#synthiaks", "#ems", "#sintetizzatore", "#pinkfloyd", "#storiadellamusica"],
+        "reel_battute": [
+            ("ELETTROFONI · N. 100", "«On the Run» dei Pink Floyd sono 8 note in una valigetta"),
+            ("EMS SYNTHI AKS · 1972", "La valigetta è il Synthi AKS: un VCS3 col sequencer nel coperchio."),
+            ("DAVID GILMOUR", "David Gilmour mette 8 note nel sequencer del Synthi e le accelera."),
+            ("ROGER WATERS", "Roger Waters ne mette altre 8. Gilmour ammette che sono un pelo meglio."),
+            ("DARK SIDE OF THE MOON · 1973", "Sopra la sequenza l'assistente Peter James corre e ansima: sono i passi."),
+        ],
+        "reel_cta": "Mandalo a chi ha consumato «Dark Side»",
+        "reel_audio": {
+            # Estratto 20-65 s del file di Freesound (anteprima hq), dissolvenze
+            # di 50 ms in testa e 1,5 s in coda. MISURATA il 01/12/2026: -17,9
+            # LUFS, LRA 13, nessun silenzio; righe fino a 9 kHz. Dal telefono
+            # (passa-alto a 300 Hz) -16,5 LUFS, il tratto più pieno del file.
+            # Non ascoltata da un orecchio: è un giro percussivo con le
+            # manopole che si muovono, nessuna melodia.
+            "file": "assets/audio/synthiaks/registrazione.mp3", "inizio": 0,
+            "autore": "odilonmarcenaro", "licenza": "CC0",
+            "fonte": "Freesound",
+            "url": "https://freesound.org/people/odilonmarcenaro/sounds/119644/",
+            "cosa": "un Synthi AKS vero che suona un giro percussivo, con l'autore che gira le manopole mentre va; registrato nel 2011",
+        },
+        "verificata": True,
+    },
+
+    # ---------------------------------------------------------------- 101
     # Prima scheda dopo il 1988 (decisione del proprietario, 16/10/2026:
     # «fino a oggi, Auto-Tune sì, una su quattro va bene»), messa avanti
     # in coda su sua richiesta. Fatti con due fonti indipendenti; SCARTATI
@@ -15431,7 +15861,7 @@ SCHEDE = [
     # Commons o Freesound: il reel usa la sigla.
     {
         "slug": "autotune",
-        "numero": 99,
+        "numero": 101,
         "serie": "GLI EFFETTI",
         "strumento": "Antares Auto-Tune",
         "anno": "1997",
@@ -15517,7 +15947,7 @@ SCHEDE = [
         ],
         "hashtags": ["#autotune", "#antares", "#effettiaudio", "#cher", "#storiadellamusica"],
         "reel_battute": [
-            ("ELETTROFONI · N. 099", "La voce robot di Cher nasce da chi cercava il petrolio"),
+            ("ELETTROFONI · N. 101", "La voce robot di Cher nasce da chi cercava il petrolio"),
             ("EXXON · ANNI '70", "Andy Hildebrand legge i dati sismici con una formula, l'autocorrelazione."),
             ("NAMM · ANNI '90", "A pranzo una donna gli chiede una scatola per cantare intonata."),
             ("ANTARES · 1997", "Auto-Tune nasce dalla formula del petrolio, usata sulla voce."),
@@ -15528,7 +15958,7 @@ SCHEDE = [
     },
     {
         "slug": "lowrey",
-        "numero": 100,
+        "numero": 102,
         "serie": "GLI ORGANI",
         "strumento": "Lowrey DSO",
         "anno": "1965",
@@ -15621,7 +16051,7 @@ SCHEDE = [
         ],
         "hashtags": ["#lowreyorgan", "#lowrey", "#organo", "#beatles", "#storiadellamusica"],
         "reel_battute": [
-            ("ELETTROFONI · N. 100", "Quel clavicembalo dei Beatles è un organo da salotto"),
+            ("ELETTROFONI · N. 102", "Quel clavicembalo dei Beatles è un organo da salotto"),
             ("ABBEY ROAD · 1° MARZO 1967", "McCartney cerca l'attacco di «Lucy in the Sky with Diamonds»."),
             ("LOWREY DSO · CHICAGO", "Il Lowrey si compra a rate, accompagnamento automatico incluso."),
             ("4 REGISTRI INSIEME", "McCartney ne apre 4: clavicembalo, vibrafono, carillon e chitarra."),
@@ -15632,7 +16062,7 @@ SCHEDE = [
     },
     {
         "slug": "wasp",
-        "numero": 101,
+        "numero": 103,
         "serie": "I SINTETIZZATORI",
         "strumento": "EDP Wasp",
         "anno": "1978",
@@ -15724,7 +16154,7 @@ SCHEDE = [
         ],
         "hashtags": ["#edpwasp", "#edp", "#sintetizzatore", "#eurythmics", "#storiadellamusica"],
         "reel_battute": [
-            ("ELETTROFONI · N. 101", "Casale dei Devo: col sudore delle dita suona da solo"),
+            ("ELETTROFONI · N. 103", "Casale dei Devo: col sudore delle dita suona da solo"),
             ("1977 · 10.000 STERLINE", "Wagner suona, Huggett progetta. Presta i soldi un negozio di Londra."),
             ("1978 · 199 STERLINE", "Il Wasp taglia tutto: al posto dei tasti, un adesivo sopra il rame."),
             ("GERALD CASALE · DEVO", "Le piastrine leggono il contatto, e il sudore è un contatto."),
@@ -15735,7 +16165,7 @@ SCHEDE = [
     },
     {
         "slug": "elkarhapsody",
-        "numero": 102,
+        "numero": 104,
         "serie": "GLI ORGANI",
         "strumento": "Elka Rhapsody 490",
         "anno": "1975 circa",
@@ -15825,7 +16255,7 @@ SCHEDE = [
         ],
         "hashtags": ["#elkarhapsody", "#elka", "#stringmachine", "#genesis", "#storiadellamusica"],
         "reel_battute": [
-            ("ELETTROFONI · N. 102", "I Tangerine Dream la suonano. Nessuno sa quando è nata"),
+            ("ELETTROFONI · N. 104", "I Tangerine Dream la suonano. Nessuno sa quando è nata"),
             ("ELKA · ITALIA", "È la Elka Rhapsody 490: 49 tasti e 4 comandi in tutto."),
             ("TRE FONTI, TRE ANNI", "Wikipedia dice 1974, un museo svizzero 1972, chi le ripara 1975."),
             ("HOHNER STRINGVOX", "All'estero la vende la tedesca Hohner, bianca e col nome StringVox."),
@@ -15836,7 +16266,7 @@ SCHEDE = [
     },
     {
         "slug": "taurus",
-        "numero": 103,
+        "numero": 105,
         "serie": "I SINTETIZZATORI",
         "strumento": "Moog Taurus",
         "anno": "1975",
@@ -15922,7 +16352,7 @@ SCHEDE = [
         ],
         "hashtags": ["#moogtaurus", "#moog", "#sintetizzatore", "#genesis", "#storiadellamusica"],
         "reel_battute": [
-            ("ELETTROFONI · N. 103", "Il synth che Genesis e Rush suonano coi piedi"),
+            ("ELETTROFONI · N. 105", "Il synth che Genesis e Rush suonano coi piedi"),
             ("MOOG TAURUS", "13 pedali, 2 oscillatori e un filtro da 24 dB per ottava."),
             ("IL SISTEMA MAI USCITO", "È il terzo pezzo del Constellation, che non uscirà mai."),
             ("DA SOLA", "L'Apollo diventa la Polymoog. La pedaliera esce per conto suo."),
@@ -15933,7 +16363,7 @@ SCHEDE = [
     },
     {
         "slug": "echoplex",
-        "numero": 104,
+        "numero": 106,
         "serie": "GLI EFFETTI",
         "strumento": "Maestro Echoplex",
         "anno": "1959",
@@ -16022,7 +16452,7 @@ SCHEDE = [
         ],
         "hashtags": ["#echoplex", "#maestro", "#effettichitarra", "#ledzeppelin", "#storiadellamusica"],
         "reel_battute": [
-            ("ELETTROFONI · N. 104", "L'eco di Jimmy Page e Van Halen: un anello di nastro"),
+            ("ELETTROFONI · N. 106", "L'eco di Jimmy Page e Van Halen: un anello di nastro"),
             ("MAESTRO ECHOPLEX", "Nel 1959 se ne vendono i primi 500, a Chicago."),
             ("LA TESTINA", "Si sposta la testina, non la velocità: l'intonazione non cambia."),
             ("EP-3, 1970", "Mike Battle, l'inventore, non ama il transistor e lascia la ditta."),
@@ -16033,7 +16463,7 @@ SCHEDE = [
     },
     {
         "slug": "pianet",
-        "numero": 105,
+        "numero": 107,
         "serie": "GLI ELETTROMECCANICI",
         "strumento": "Hohner Pianet",
         "anno": "1962",
@@ -16118,7 +16548,7 @@ SCHEDE = [
         ],
         "hashtags": ["#pianet", "#hohner", "#pianoelettrico", "#beatles", "#storiadellamusica"],
         "reel_battute": [
-            ("ELETTROFONI · N. 105", "«She's Not There» degli Zombies: un Pianet da casa"),
+            ("ELETTROFONI · N. 107", "«She's Not There» degli Zombies: un Pianet da casa"),
             ("HOHNER · 1962", "Un pianoforte elettrico a lamelle, da casa, progettato da Ernst Zacharias."),
             ("COME SUONA", "Un tasto alza il cuscinetto, la lamella vibra, un pickup la amplifica."),
             ("IL GUAIO", "I cuscinetti invecchiano. Molti Pianet anni '60 sono rimasti muti."),
@@ -16127,7 +16557,7 @@ SCHEDE = [
         "reel_cta": "Mandalo a chi canta «She's Not There» in macchina",
         "verificata": True,
     },
-    # ---------------------------------------------------------------- 105
+    # ---------------------------------------------------------------- 107
     # Rifornimento del 20/10/2026. Audio: «inizio» è 0 perché il file è già
     # l'estratto tagliato (tratto scelto sullo spettrogramma, vedi sotto).
     # Scheda «ans» — sintetizzatore ANS di Evgenij Murzin (URSS, prototipo 1958).
