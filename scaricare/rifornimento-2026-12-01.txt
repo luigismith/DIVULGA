@@ -1,0 +1,6 @@
+assets/foto/mc505/principale.jpg https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/MC505a.jpg/1920px-MC505a.jpg
+assets/audio/mc505/originale.mp3 https://cdn.freesound.org/previews/202/202808_1235936-hq.mp3
+assets/foto/synthiaks/principale.jpg https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/EMS_Synthi_AKS_through_a_Phaser_Spiral-48.jpg/1280px-EMS_Synthi_AKS_through_a_Phaser_Spiral-48.jpg
+assets/foto/synthiaks/aperto.jpg https://upload.wikimedia.org/wikipedia/commons/a/a9/EMS_Synthi_AKS_%28opened%29.jpg
+assets/audio/synthiaks/originale.mp3 https://cdn.freesound.org/previews/119/119644_1708550-hq.mp3
+assets/audio/synthiaks/aks2010.mp3 https://cdn.freesound.org/previews/101/101388_1708550-hq.mp3
