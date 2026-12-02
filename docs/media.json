@@ -116,6 +116,10 @@
    "file": "tavole/jd800/reel2.jpg",
    "firma": "5cce9b2294fb5a81-1"
   },
+  "jp8000": {
+   "file": "tavole/jp8000/reel2.jpg",
+   "firma": "2de2f40a2299bb22-1"
+  },
   "juno106": {
    "file": "tavole/juno106/reel2.jpg",
    "firma": "28367bb1da7206de-1"
@@ -949,6 +953,26 @@
     ]
    },
    "firma": "9700473e4a93b69d-320-640-1280-1"
+  },
+  "jp8000": {
+   "1280": "foto/jp8000-1280.jpg",
+   "320": "foto/jp8000-320.jpg",
+   "640": "foto/jp8000-640.jpg",
+   "dimensioni": {
+    "1280": [
+     1280,
+     800
+    ],
+    "320": [
+     320,
+     200
+    ],
+    "640": [
+     640,
+     400
+    ]
+   },
+   "firma": "0981e0d774ee58f0-320-640-1280-1"
   },
   "juno106": {
    "1280": "foto/juno106-1280.jpg",
@@ -2301,6 +2325,11 @@
    "file": "suoni/jd800.mp3",
    "firma": "400b023227a08c29-0-45-1",
    "secondi": 44.0
+  },
+  "jp8000": {
+   "file": "suoni/jp8000.mp3",
+   "firma": "2deed51bfb4ad083-0-45-1",
+   "secondi": 45
   },
   "juno106": {
    "file": "suoni/juno106.mp3",
