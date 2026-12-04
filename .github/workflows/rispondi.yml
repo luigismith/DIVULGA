@@ -1,5 +1,6 @@
-# ELETTROFONI — pubblica le risposte ai commenti approvate dal proprietario
-# (risposte.json). Solo lancio manuale: le risposte non partono mai da sole.
+# ELETTROFONI — pubblica le risposte ai commenti
+# (risposte.json). Lancio manuale dalla sessione di presidio, che le scrive
+# senza aspettare il via dal 04/12/2026 («rispondi sempre»).
 name: Rispondi ai commenti
 
 on:

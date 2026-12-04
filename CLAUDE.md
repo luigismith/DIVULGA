@@ -701,9 +701,15 @@ degli artisti apre con «Chi ci ha suonato», non «L'hanno resa leggenda».
   solo quanti messaggi nuovi e in quante conversazioni, niente nomi né
   testo. Il contenuto lo legge il proprietario dall'app. Regola generale:
   nel log di un repo pubblico va solo ciò che si metterebbe in un post.
-- **Risposte ai commenti**: si scrivono in `risposte.json` SOLO dopo il via
-  del proprietario e le pubblica `rispondi.yml` (una ogni 2 minuti; le voci
-  fatte si segnano, un secondo lancio non risponde due volte).
+- **Risposte ai commenti**: si scrivono in `risposte.json` e le pubblica
+  `rispondi.yml` (una ogni 2 minuti; le voci fatte si segnano, un secondo
+  lancio non risponde due volte). **Senza aspettare il via** (04/12/2026, il
+  proprietario: «non aspettare piu il mio vai, rispondi sempre»): la rete
+  delle 18:20 risponde lei ai commenti nuovi, il giorno stesso, e al
+  proprietario dice cosa ha risposto. Restano le regole di sempre: nessun
+  fatto che non stia nella scheda (se il commento ne porta uno nuovo si
+  ringrazia e non lo si conferma), lo spam si nasconde, e si chiede prima
+  solo se un commento è una critica seria o tocca una persona o un marchio.
 - **Le didascalie dei post già usciti non si cambiano dall'API**
   (16/10/2026). Provato sul Minimoog con `didascalia.yml` (`--prova`
   rimanda la didascalia identica): `POST /{media-id}` con `caption`
@@ -822,8 +828,9 @@ degli artisti apre con «Chi ci ha suonato», non «L'hanno resa leggenda».
   soluzioni»): lo fa la rete delle 18:20, punto 3. Finché l'API li dà
   vuoti, si confronta `insights.comments` fra le metriche di oggi e di
   ieri e si dice al proprietario DOVE sono arrivati. Le soluzioni si
-  propongono e si decidono con lui: niente cambi da soli, niente
-  risposte senza il suo via. NON si risponde con template automatici: le
+  propongono e si decidono con lui: niente cambi da soli. Le risposte ai
+  commenti invece partono senza il suo via (dal 04/12/2026, vedi sopra).
+  NON si risponde con template automatici: le
   risposte le scrive la sessione di presidio, che ha letto il commento.
 - Un titolo dentro un flex viene compresso e l'autofit lo taglia:
   `flex:none` sui titoli (già nel CSS base).
