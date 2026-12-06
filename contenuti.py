@@ -4363,11 +4363,11 @@ SCHEDE = [
         ],
         "hashtags": ["#wurlitzer", "#pianoelettrico", "#queen", "#supertramp", "#anni70"],
         "reel_battute": [
-            ("ELETTROFONI · N. 052", "Freddie Mercury non lo voleva: «metallico e orribile»."),
-            ("25 KG SENZA GAMBE", "Il Wurlitzer non ha corde: dentro, martelletti e lamelle d'acciaio."),
-            ("QUEEN", "John Deacon invece se lo porta a casa e impara a suonarlo da solo."),
+            ("ELETTROFONI · N. 052", "Mercury non vuole il Wurlitzer: «metallico e orribile»."),
+            ("QUEEN", "John Deacon se lo porta a casa e impara a suonarlo da solo."),
             ("1975", "Mentre impara gli esce «You're My Best Friend». È per sua moglie."),
             ("SUL PALCO", "Dal vivo la suonano con Mercury al pianoforte vero e Deacon al basso."),
+            ("25 KG SENZA GAMBE", "Il Wurlitzer non ha corde: dentro, martelletti e lamelle d'acciaio."),
         ],
         "reel_cta": "Mandalo al tuo migliore amico",
         "reel_audio": {

@@ -190,6 +190,11 @@ jobs:
           # di 1 GB) non cresce di un reel per ogni rifacimento.
           git rm -q --ignore-unmatch "docs/tavole/$SLUG/reel.mp4"
           git add "docs/tavole/$SLUG/reel2.mp4"
+          # 06/12/2026: il reel del Clavinet era già nel repo identico (fatto
+          # da una passata notturna), «nothing to commit» ha fatto fallire il
+          # passo e il reel di mezzogiorno non è uscito. Niente da committare
+          # non è un errore: il file è già su Pages.
+          if git diff --cached --quiet; then echo "[reel] file già nel repo, niente da committare"; exit 0; fi
           git commit -m "reel: formato 2 per $SLUG"
           for i in 1 2 3 4 5; do
             git pull --rebase --autostash && git push && exit 0
@@ -210,6 +215,11 @@ jobs:
           fi
           python genera_reel_voce.py "$SLUG"
           git add "docs/tavole/$SLUG/reel3.mp4"
+          # 06/12/2026: il reel del Clavinet era già nel repo identico (fatto
+          # da una passata notturna), «nothing to commit» ha fatto fallire il
+          # passo e il reel di mezzogiorno non è uscito. Niente da committare
+          # non è un errore: il file è già su Pages.
+          if git diff --cached --quiet; then echo "[reel] file già nel repo, niente da committare"; exit 0; fi
           git commit -m "reel: formato 3 (parlato) per $SLUG"
           for i in 1 2 3 4 5; do
             git pull --rebase --autostash && git push && exit 0

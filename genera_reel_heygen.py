@@ -120,26 +120,39 @@ def piano(slug):
     # 0,2 s dopo una frase; la frase dopo parte 0,25 s dopo il taglio
     # (si allunga la pausa che la precede), così il cambio di clip cade
     # nel silenzio.
-    tagli = [SEC_INTRO]
-    k = 0
-    while True:
-        inizi, fine = inizi_da(pause)
-        fine_voce = inizi[-1] + durate[-1]
-        if fine_voce + 0.3 - tagli[-1] <= SEG_MAX:
+    # Il taglio è goloso (ogni pezzo il più lungo possibile), quindi può
+    # lasciare in coda un pezzo sotto i 5 s, che HeyGen non anima: il
+    # Wurlitzer, 06/12/2026, dava 15 + 13 + 4. Allora si riprova con un
+    # tetto più basso, così l'ultima frase scivola nel pezzo dopo.
+    pause0 = list(pause)
+    for tetto in range(SEG_MAX, 7, -1):
+        pause = list(pause0)
+        tagli = [SEC_INTRO]
+        k = 0
+        rotto = False
+        while True:
+            inizi, fine = inizi_da(pause)
+            fine_voce = inizi[-1] + durate[-1]
+            if fine_voce + 0.3 - tagli[-1] <= tetto:
+                break
+            # l'ultima frase che finisce entro il tetto dal taglio precedente
+            ok = [j for j in range(k, len(durate)) if inizi[j] + durate[j] + 0.2 - tagli[-1] <= tetto]
+            if not ok or ok[-1] == len(durate) - 1:
+                rotto = True
+                break
+            j = ok[-1]
+            quanto = math.ceil(inizi[j] + durate[j] + 0.2 - tagli[-1])
+            taglio = tagli[-1] + quanto
+            pause[j] = taglio + 0.25 - (inizi[j] + durate[j])
+            tagli.append(taglio)
+            k = j + 1
+        if rotto:
+            continue
+        tagli.append(tagli[-1] + math.ceil(fine_voce + 0.3 - tagli[-1]))
+        segmenti = [(a, int(round(b - a))) for a, b in zip(tagli, tagli[1:])]
+        if all(5 <= q <= SEG_MAX for _, q in segmenti):
             break
-        # l'ultima frase che finisce entro SEG_MAX dal taglio precedente
-        ok = [j for j in range(k, len(durate)) if inizi[j] + durate[j] + 0.2 - tagli[-1] <= SEG_MAX]
-        if not ok or ok[-1] == len(durate) - 1:
-            raise ValueError("una frase non sta in un pezzo da SEG_MAX secondi")
-        j = ok[-1]
-        quanto = math.ceil(inizi[j] + durate[j] + 0.2 - tagli[-1])
-        taglio = tagli[-1] + quanto
-        pause[j] = taglio + 0.25 - (inizi[j] + durate[j])
-        tagli.append(taglio)
-        k = j + 1
-    tagli.append(tagli[-1] + math.ceil(fine_voce + 0.3 - tagli[-1]))
-    segmenti = [(a, int(round(b - a))) for a, b in zip(tagli, tagli[1:])]
-    if any(not (5 <= q <= SEG_MAX) for _, q in segmenti):
+    else:
         raise ValueError(f"pezzi {segmenti}: HeyGen anima da 5 a {SEG_MAX} s")
     durata = fine_voce + SEC_PAUSA + SEC_OUTRO
 

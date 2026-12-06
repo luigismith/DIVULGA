@@ -1,0 +1,42 @@
+{
+ "voce": "ELETTROFONI Dinamo v3 (HeyGen, voice_id 5b3a82eb0fc5420a8f1ce8d9cf786c26)",
+ "verifica": "fatti e stile con due verificatori, 06/12/2026",
+ "frasi": [
+  {
+   "ruolo": "battuta1",
+   "scritta": "Freddie Mercury non vuole il Wurlitzer. Per lui suona metallico e orribile.",
+   "detta": "Frèddi Mèrcuri non vuole il Vùrlitzer. Per lui suona metallico e orribile."
+  },
+  {
+   "ruolo": "battuta2",
+   "scritta": "John Deacon se lo porta a casa e impara a suonarlo da solo.",
+   "detta": "Giòn Dìcon se lo porta a casa e impara a suonarlo da solo."
+  },
+  {
+   "ruolo": "battuta3",
+   "scritta": "Mentre impara gli esce You're My Best Friend, e la scrive per sua moglie Veronica.",
+   "detta": "Mentre impara gli esce iòr mai best frend, e la scrive per sua moglie Verònica."
+  },
+  {
+   "ruolo": "battuta4",
+   "scritta": "Dal vivo la suonano con Mercury al pianoforte vero e Deacon al basso.",
+   "detta": "Dal vivo la suonano con Mèrcuri al pianoforte vero e Dìcon al basso."
+  },
+  {
+   "ruolo": "battuta5",
+   "scritta": "Il Wurlitzer non ha corde: ogni martelletto colpisce una lamella d'acciaio.",
+   "detta": "Il Vùrlitzer non ha corde: ogni martelletto colpisce una lamella d'acciaio."
+  },
+  {
+   "ruolo": "cta",
+   "scritta": "Mandalo al tuo migliore amico.",
+   "detta": "Mandalo al tuo migliore amico."
+  },
+  {
+   "ruolo": "chiusura",
+   "scritta": "Le slide e le fonti sul profilo Elettrofoni.",
+   "detta": "Le slide e le fonti sul profilo Elettrofoni."
+  }
+ ],
+ "nomi_accettati": {}
+}
