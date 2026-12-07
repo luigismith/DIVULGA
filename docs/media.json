@@ -176,6 +176,10 @@
    "file": "tavole/minimoog/reel2.jpg",
    "firma": "90bdd5dfa185457b-1"
   },
+  "mirage": {
+   "file": "tavole/mirage/reel2.jpg",
+   "firma": "20fcb49389d987c9-1"
+  },
   "monotron": {
    "file": "tavole/monotron/reel2.jpg",
    "firma": "83c7c7561aa4a62c-1"
@@ -1257,6 +1261,26 @@
     ]
    },
    "firma": "d9dee4e8d66520de-320-640-1280-1"
+  },
+  "mirage": {
+   "1280": "foto/mirage-1280.jpg",
+   "320": "foto/mirage-320.jpg",
+   "640": "foto/mirage-640.jpg",
+   "dimensioni": {
+    "1280": [
+     1280,
+     854
+    ],
+    "320": [
+     320,
+     214
+    ],
+    "640": [
+     640,
+     427
+    ]
+   },
+   "firma": "ce1d22fa6fb6ef09-320-640-1280-1"
   },
   "monotron": {
    "1280": "foto/monotron-1280.jpg",
@@ -2414,6 +2438,11 @@
    "file": "suoni/minimoog.mp3",
    "firma": "ae650e916fe0d963-0-45-1",
    "secondi": 31.0
+  },
+  "mirage": {
+   "file": "suoni/mirage.mp3",
+   "firma": "a9b04b5c05ffd750-0-45-1",
+   "secondi": 45
   },
   "monotron": {
    "file": "suoni/monotron.mp3",
