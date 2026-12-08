@@ -272,6 +272,8 @@ VOCE_SCHEDA = {
     "tubescreamer": "studio", "grandmother": "sega", "doncamatic": "sega", "jp8000": "sega",
     # rifornimento del 24/11/2026
     "alphajuno": "sega", "mirage": "fm", "sideman": "organo", "prophet6": "sega",
+    # rifornimento del 08/12/2026
+    "kloncentaur": "studio", "voyager": "sega", "ob8": "sega",
     # rifornimento del 01/12/2026
     "mc505": "sega", "synthiaks": "studio",
     # elettronica da pochi soldi

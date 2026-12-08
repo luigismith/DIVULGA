@@ -278,3 +278,37 @@ Piste buone per le prossime volte (pagine lette il 01/12, file NON scaricati):
 Scartate: Binson Echorec (nessun audio libero), Welson Super-Matic (nessuna
 foto), Novation Bass Station II (nessuna foto), Kawai K4 (foto 800x600),
 Jupiter-6 e Polysix (note di prova o 13 s), Yamaha CS1x (nessuna storia).
+
+## Rifornimento del 08/12/2026 (automatico, coda da 11 a 14)
+
+Entrate in catalogo:
+- **Klon Centaur** (1994): Commons «Klon Centaur Telecaster.webm» (David
+  Fisher via Skimel, CC BY 3.0, 26 s, intera meno 0,75 s muti in testa;
+  -18,6 LUFS). Tre pedali su un selettore (due Centaur e un KTR): che suoni
+  il Centaur dorato lo dice la descrizione. Gli altri tagli dello stesso
+  video (Stratocaster 89 s, Les Paul 151 e 310 s) confrontano Centaur e KTR
+  e non dicono quali secondi sono di chi: da usare solo guardando il video.
+  L'originale .webm (17 MB) è passato da scarica-foto.yml ed è stato tolto
+  dal repo: resta solo l'mp3.
+- **Minimoog Voyager** (2002): Freesound 276930 (treygridley, CC0, 2:08),
+  primi 45 s. È un basso su 41 Hz: dal telefono era 16 dB sotto, quindi i
+  bassi sotto i 160 Hz sono attenuati di 12 dB e la scheda lo dichiara. Nel
+  reel: -16,5 LUFS pieni, -24,3 dal telefono. Altre registrazioni libere del
+  Voyager: nessuna sopra i 20 s senza pause.
+- **Oberheim OB-8** (1983): Freesound 115361 «arp 04» (ac.verbeck, CC BY 3.0,
+  3:00, catena dichiarata: OB-8, Mackie 1604, DAT), 45 s da 3,25 s, il tratto
+  senza effetti. Riserve: 115358-115360 dello stesso autore; Analogist (CC0)
+  453055, 449909 e altre cinque. Una sola foto libera su Commons.
+Freesound dal container ora risponde: la pagina dà l'indirizzo
+dell'anteprima (`cdn.freesound.org/previews/NNN/ID_UTENTE-hq.mp3`) e il file
+si scarica, lento (un minuto l'uno) ma senza 403.
+
+Scartato: **Elektron Machinedrum**. La Freesound 788962 è un Monomachine
+(«Live Elektron Monomachine pattern recording»); l'unico pattern libero di
+un Machinedrum sopra i 20 s è la 339830, la batteria di «Time of the
+Season»; 448767 sono i suoni di Autechre rilicenziati da un terzo. Fatti e
+foto ci sono (dossier del 08/12: Chalmers, SidStation, parameter lock, i
+sysex di Autechre del 2018): manca solo la registrazione.
+
+Piste rimaste dal 01/12: Korg Poly-61 (Freesound 453041), Ensoniq ESQ-1,
+Boss HM-2, Jen SX-1000. Il filone italiano resta senza registrazioni libere.

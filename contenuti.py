@@ -15848,713 +15848,681 @@ SCHEDE = [
     },
 
     # ---------------------------------------------------------------- 101
-    # Prima scheda dopo il 1988 (decisione del proprietario, 16/10/2026:
-    # «fino a oggi, Auto-Tune sì, una su quattro va bene»), messa avanti
-    # in coda su sua richiesta. Fatti con due fonti indipendenti; SCARTATI
-    # perché a fonte singola: prezzo di lancio, anno dell'ATR-1 (solo Sound
-    # On Sound), «un milione di moltiplicazioni ridotte a quattro», il
-    # produttore pagato 60.000 dollari, l'esempio di Eiffel 65 (era un
-    # harmonizer MIDI, non Auto-Tune), Radiohead (solo The Wire).
-    # Controverso e quindi taciuto: chi volle la velocità zero (Hildebrand
-    # «per gioco» secondo Priceonomics, il marketing secondo Ironic Sans).
-    # Nessuna registrazione libera dimostrabile di Auto-Tune VERO su
-    # Commons o Freesound: il reel usa la sigla.
+    # RIFORNIMENTO DEL 08/12/2026 (automatico, coda da 11 a 14). Tre schede,
+    # tutte con la registrazione vera: Klon Centaur, Minimoog Voyager (tutte e
+    # due dopo il 1988), Oberheim OB-8. Scartato l'Elektron Machinedrum: la
+    # Freesound 788962 è un Monomachine e l'unica registrazione libera di un
+    # Machinedrum è la batteria di «Time of the Season».
+    #
+    # KLON CENTAUR — fatti, ognuno su due fonti (lette il 08/12/2026)
+    # - Bill Finnegan, Boston; Telecaster in un Twin Reverb che nei locali
+    #   piccoli non si può alzare, il Tube Screamer scartato: Premier Guitar
+    #   (West Warren, 21/01/2014, intervista a Finnegan: «in smaller places
+    #   Finnegan could usually turn it up to only 3 1/2 or 4»); Guitar Player
+    #   (Dave Hunter, 29/06/2021); Guitar World (Amit Sharma, 04/05/2025).
+    # - 4 anni e mezzo di progetto, 1990-1994, con un amico appena laureato al
+    #   MIT e poi con Fred Fenning, anche lui del MIT: Premier Guitar («The
+    #   entire design process took four and a half years»); Guitar Player;
+    #   Guitar World; Christie's («between 1990 and 1994»).
+    # - circa 8.000, montati da lui su un tavolino pieghevole, per 15 anni:
+    #   Premier Guitar («around 8,000 in total—by hand, on a cheap folding
+    #   card table ... for 15 years»); Guitar Player; Christie's.
+    # - fine della produzione: 2008 (Guitar World, Wikipedia) o 2009 (Guitar
+    #   Player, Mixdown, Christie's). NON CONCORDANO, e la scheda lo dice.
+    # - 329 dollari negli ultimi anni: Premier Guitar (Finnegan); Decibelics.
+    # - resina sul circuito: Premier Guitar («the majority of the circuit
+    #   comes encased in epoxy»); Joe Gore su Premier Guitar («obscured their
+    #   circuitry with black epoxy»); Guitar Player; e si vede nella foto.
+    # - TL072 e due diodi al germanio 1N34A: Joe Gore; Decibelics.
+    # - pompa di carica, da 9 a 18 volt: Joe Gore; Mixdown (12/06/2024).
+    # - manopola GAIN doppia, che abbassa il pulito mentre alza la distorsione:
+    #   Guitar World (Chris Van Tassel della J. Rockett: «when you turn up the
+    #   gain you are simultaneously turning down the clean boost»); Mixdown.
+    # - KTR, 2012, con la scritta «Kindly remember: the ridiculous hype that
+    #   offends so many is not of my making»: Premier Guitar («limited debut in
+    #   October of 2012»); Guitar Player («released in 2012»). Guitar World e
+    #   Mixdown dicono 2014, che è quando arriva nei negozi: in scheda 2012.
+    # - il Klon di Jeff Beck (dorato, n. 3100) battuto da Christie's il
+    #   22/01/2025 a 13.860 sterline: pagina del lotto 67 (riletta da me:
+    #   «price_realised: GBP 13,860»); Guitar World (Chris Gill, anteprima
+    #   dell'asta). Beck lo usa dal vivo fino al tour del 2018: Christie's;
+    #   Guitar World.
+    # - Perry e Beck: Joe Perry a Total Guitar (ripreso da Guitar World,
+    #   10/02/2023) e a MusicRadar (Andrew Daly, 09/01/2025); e, indipendente
+    #   da Perry, il tecnico di Beck nel catalogo Christie's («given to him by
+    #   Aerosmith ... guitarist Joe Perry (in return for a pedal which had been
+    #   'lifted' decades ago from Jeff by one of Aerosmith's roadies)»).
+    # - Joe Perry lo usa dal vivo: Premier Guitar, rig rundown del 2012;
+    #   Guitar World (il tecnico Darren Hurst: «Joe's main Klon»).
+    # - Nels Cline: Premier Guitar (rig rundown dei Wilco; «I am one of those
+    #   Klon Centaur cultists»); EarthQuaker Devices («has kept one, a gold
+    #   one, on his Wilco board during his entire tenure with the band»).
+    # - John Mayer a Toronto il 03/05/2022: Guitar World (11/05/2022);
+    #   guitar.com (11/05/2022).
+    #
+    # FATTI SCARTATI (una fonte sola, o fonti in disaccordo)
+    # - prezzo di lancio (219, 225 o «più di 300» dollari: tre versioni).
+    # - Fenning morto in un incidente aereo; 12-14 settimane d'attesa; i diodi
+    #   trovati sul Thomas Register: solo l'intervista di Premier Guitar.
+    # - anno del modello argento, date dei tre disegni del centauro: una sola
+    #   famiglia di fonti (Decibelics), smentita da Christie's.
+    # - «fino a 20.000 dollari» usato: prezzi richiesti, nessuna vendita.
+    # - l'adesivo d'inventario degli Aerosmith sotto il pedale: solo MusicRadar.
+    # - quanti fuzz aveva Beck (6 in una versione, 4 o 5 nell'altra).
+    # - Ed O'Brien e i due dischi dei Radiohead: Guitar World riprende la
+    #   scheda del venditore, è una fonte sola. Niente «Da ascoltare»: nessun
+    #   brano regge su due fonti.
+    #
+    # HANDLE (riletti da me il 08/12/2026 sui siti ufficiali)
+    # - @johnmayer: link su johnmayer.com. @nelscline: link su nelscline.com.
+    #   @joeperryofficial: link su joeperry.com.
+    # - @klonllc NON taggato: lo citano Guitar World e MusicRadar, ma
+    #   klon-siberia.com è una sola immagine senza link. Manca la prova.
+    #
+    # FOTO (tutte di Art Bromage, «ArtBrom», CC BY-SA 2.0, 17/09/2008, lo
+    # stesso pedale: dorato, senza il disegno del centauro)
+    # principale: https://commons.wikimedia.org/wiki/File:Klon_Centaur.jpg
+    # interno:    https://commons.wikimedia.org/wiki/File:Klon_Centaur_-_Internal_view.jpg
+    #   (ritagliata in alto: resta la scatola aperta con la resina)
+    # fronte:     https://commons.wikimedia.org/wiki/File:Klon_Centaur_-_Front.jpg
+    # Su Commons non c'è una foto libera di un Klon COL centauro: la scheda
+    # non dice «guardate il disegno», perché nelle foto non c'è.
     {
-        "slug": "autotune",
+        "slug": "kloncentaur",
         "numero": 101,
         "serie": "GLI EFFETTI",
-        "strumento": "Antares Auto-Tune",
-        "anno": "1997",
-        "luogo": "Scotts Valley, California",
-        "costruttore": "Antares Audio Technologies",
+        "strumento": "Klon Centaur",
+        "anno": "1994",
+        "luogo": "Boston, Massachusetts",
+        "costruttore": "Klon (Bill Finnegan)",
         "specifiche": [
-            ("ANNO", "1997"),
-            ("COSTRUTTORE", "Antares"),
-            ("PRINCIPIO", "Autocorrelazione"),
-            ("FORMATO", "Plug-in per Pro Tools"),
+            ("USCITA", "1994"),
+            ("ESEMPLARI", "CIRCA 8.000"),
+            ("MANOPOLE", "3"),
+            ("DENTRO", "DA 9 A 18 VOLT"),
         ],
-        "gancio": "L'ha inventato un ingegnere che cercava il petrolio nei dati sismici",
-        "sottotitolo": "Doveva aggiustare le stonature senza farsi sentire. Lo conosciamo tutti per la volta che si è fatto sentire.",
-        "la_macchina": "Nel 1997 Auto-Tune è un programma, un plug-in per Pro Tools. Ascolta una voce, capisce che nota sta cantando e la sposta sulla più vicina della scala che gli avete indicato. Se la nota è già giusta la lascia stare. Prima, per avere una voce intonata, in studio si registravano decine di prese e si montavano i pezzi buoni. Da qui in poi si può tenere la prima, che spesso è la migliore. Secondo me è la macchina più odiata di tutto il catalogo, e anche quella che si sente di più alla radio.",
-        "inventore_nome": "Andy Hildebrand",
-        "inventore": "Harold «Andy» Hildebrand da ragazzo suona il flauto da professionista, poi nel 1976 prende un dottorato in ingegneria elettrica all'Università dell'Illinois. Va alla Exxon a leggere i dati sismici, cioè a capire dove trivellare, e per farlo usa l'autocorrelazione, una formula che trova il punto in cui un segnale si ripete. Verso i 40 anni smette con il petrolio e nel 1989 va a studiare composizione alla Rice di Houston. Nel 1990 fonda Jupiter Systems, che diventerà Antares. Il primo prodotto è un campionatore software, Infinity.",
-        "come_funziona": "La voce è un'onda che si ripete, e il tempo di una ripetizione è la nota. Auto-Tune lo misura con la stessa autocorrelazione dei dati sismici, lo confronta con la nota giusta e ricampiona l'onda quel tanto che basta. Si pensava che quel calcolo fosse troppo pesante per farlo mentre uno canta: Hildebrand ne ha tagliato quasi tutto. Poi c'è una manopola, Retune Speed, che decide quanto in fretta la nota viene spinta al suo posto. Lenta, non la sentite. A zero la nota salta di colpo da un gradino all'altro senza scivolare, e la voce diventa un robot.",
-        "richiami": [
-            ("FIG. 1", "Trova la nota (autocorrelazione)"),
-            ("FIG. 2", "La sposta sulla scala scelta"),
-            ("FIG. 3", "Retune Speed a zero: il robot"),
-        ],
-        "chi_lusata": [
-            {"artista": "Cher", "nota": "«Believe» (1998), da cui il nome «Cher effect»", "ig": None},
-            {"artista": "T-Pain", "nota": "«Rappa Ternt Sanga» (2005), e da lì il suo marchio", "ig": "tpain"},
-            {"artista": "Kanye West", "nota": "«808s & Heartbreak» (2008), quasi tutto cantato così", "ig": None},
-            {"artista": "Daft Punk", "nota": "la voce di Romanthony in «One More Time» (2000)", "ig": None},
-        ],
-        "menzioni_extra": [
-            {"ig": "autotune",
-             "riga": "Antares lo vende ancora, e il suo account si chiama come lui: @autotune."},
-        ],
-        "aneddoto": "A metà anni '90, a pranzo durante il NAMM, Hildebrand chiede agli amici cosa ci sarebbe ancora da inventare. Una donna risponde scherzando: una scatola che mi faccia cantare intonata. Nel 1998 Mark Taylor e Brian Rawling producono «Believe» di Cher e sulla sua voce mettono la Retune Speed a zero. La casa discografica vuole togliere quell'effetto, e Cher risponde che si cambia solo passando sul suo cadavere. A Sound On Sound, nel 1999, i produttori raccontano che è un pedale, un DigiTech Talker. Il disco va al primo posto nel Regno Unito e in America.",
-        "avvertenza": "Retune Speed a zero non corregge la voce: la trasforma. L'inventore pensava che nessuno sano di mente l'avrebbe girata fin lì.",
-        "da_ascoltare": {"brano": "Believe", "artista": "Cher",
-                          "anno": "1998",
-                          "cosa": "Nelle strofe la voce salta da una nota all'altra senza scivolare. È Auto-Tune con la Retune Speed a zero."},
-        "foto": {
-            "file": "assets/foto/autotune/principale.jpg",
-            "autore": "Georges Seguin (Okki), ritagliata",
-            "licenza": "CC BY-SA 3.0",
-            "fonte": "Wikimedia Commons",
-            "didascalia": "Un Antares AVP-1 in un rack da concerto: Auto-Tune sta qui dentro",
-        },
-        # Non esiste un'altra foto libera di hardware Antares: questa è un
-        # ritaglio verticale della stessa, sul logo e sul display, che nel
-        # reel riempie lo schermo invece di stare in una fascia.
-        "foto_extra": [
-            {"file": "assets/foto/autotune/display.jpg",
-             "autore": "Georges Seguin (Okki), ritagliata", "licenza": "CC BY-SA 3.0",
-             "fonte": "Wikimedia Commons", "posizione": "center",
-             "didascalia": "Il display dell'AVP-1, «antares vocal producer»"},
-        ],
-        "fonti": [
-            {"titolo": "«Instrumental Instruments: Auto-Tune» — RBMA Daily, 2017",
-             "url": "https://daily.redbullmusicacademy.com/2017/09/instrumental-instruments-auto-tune", "data": "2026-10-16"},
-            {"titolo": "«The Inventor of Auto-Tune» — Priceonomics",
-             "url": "https://priceonomics.com/the-inventor-of-auto-tune/", "data": "2026-10-16"},
-            {"titolo": "«Auto-Tune: Why Pop Music Sounds Perfect» — Time, 2009",
-             "url": "https://time.com/archive/6687593/auto-tune-why-pop-music-sounds-perfect/", "data": "2026-10-16"},
-            {"titolo": "Hildebrand fra gli ex studenti — ECE Illinois, 2016",
-             "url": "https://ece.illinois.edu/news/alumni-news/field-report/4430", "data": "2026-10-16"},
-            {"titolo": "«From Rocks to Rock» — AAPG Explorer, 2012",
-             "url": "https://www.aapg.org/news-and-media/details/explorer/articleid/2104/from-rocks-to-rock-his-ideas-sound-good", "data": "2026-10-16"},
-            {"titolo": "Il Grammy tecnico 2023 a Hildebrand — Grammy.com",
-             "url": "https://www.grammy.com/news/dr-andy-hildebrand-honored-recording-academy-special-merit-award", "data": "2026-10-16"},
-            {"titolo": "Brevetto US 5.973.252 — Google Patents",
-             "url": "https://patents.google.com/patent/US5973252A/en", "data": "2026-10-16"},
-            {"titolo": "«Recording Cher's 'Believe'» — Sound On Sound, febbraio 1999",
-             "url": "https://www.soundonsound.com/techniques/recording-cher-believe", "data": "2026-10-16"},
-            {"titolo": "«Antares Auto-tune» — Sound On Sound, agosto 2000",
-             "url": "https://www.soundonsound.com/reviews/antares-auto-tune", "data": "2026-10-16"},
-            {"titolo": "«Believe» e il ritorno di Cher — Mental Floss",
-             "url": "https://www.mentalfloss.com/posts/cher-believe-1990s-music-comeback", "data": "2026-10-16"},
-            {"titolo": "«Believe» 25 anni dopo — NPR, 2023",
-             "url": "https://www.cfpublic.org/2023-10-19/25-years-ago-cher-released-a-song-that-would-change-the-sound-of-pop-music", "data": "2026-10-16"},
-            {"titolo": "«808s & Heartbreak» — Spin, 2008",
-             "url": "https://www.spinmagazine.com/2008/11/album-review-kanye-wests-808s-and-heartbreak/", "data": "2026-10-16"},
-            {"titolo": "«Antares AVP-1» — Sound On Sound, 2002",
-             "url": "https://www.soundonsound.com/reviews/antares-avp1", "data": "2026-10-16"},
-            {"titolo": "«Discovery» 20 anni dopo — Grammy.com",
-             "url": "https://grammy.com/news/record-daft-punk-discovery-album-20-year-anniversary", "data": "2026-10-16"},
-        ],
-        "hashtags": ["#autotune", "#antares", "#effettiaudio", "#cher", "#storiadellamusica"],
-        "reel_battute": [
-            ("ELETTROFONI · N. 101", "La voce robot di Cher nasce da chi cercava il petrolio"),
-            ("EXXON · ANNI '70", "Andy Hildebrand legge i dati sismici con una formula, l'autocorrelazione."),
-            ("NAMM · ANNI '90", "A pranzo una donna gli chiede una scatola per cantare intonata."),
-            ("ANTARES · 1997", "Auto-Tune nasce dalla formula del petrolio, usata sulla voce."),
-            ("CHER · 1998", "In «Believe» la correzione è a zero: la voce salta di nota in nota."),
-        ],
-        "reel_cta": 'Mandalo a chi stona e dà la colpa al microfono',
-        "verificata": True,
-    },
-    {
-        "slug": "lowrey",
-        "numero": 102,
-        "serie": "GLI ORGANI",
-        "strumento": "Lowrey DSO",
-        "anno": "1965",
-        "luogo": "Chicago, USA",
-        "costruttore": "Lowrey Organ Company",
-        "specifiche": [
-            ("PRIMO ORGANO", "1955"),
-            ("MODELLO DSO", "1965"),
-            ("MANUALI", "2 + pedaliera"),
-            ("GENERAZIONE", "valvole"),
-        ],
-        "gancio": "L'organo da salotto americano, e le otto note che aprono «Lucy in the Sky with Diamonds»",
-        "sottotitolo": "Lowrey costruiva organi per le case, non per i palchi, e non ha mai avuto una ruota fonica: tutto elettronico dal primo giorno.",
+        "gancio": "Circa 8.000 pedali, tutti montati da un uomo solo su un tavolino pieghevole",
+        "sottotitolo": "Un overdrive per chitarra. Nuovo costava 329 dollari, e nel 2025 quello di Jeff Beck è stato battuto a 13.860 sterline.",
         "la_macchina": (
-            "Un mobile di legno con due tastiere, la pedaliera sotto e il leggio "
-            "sopra, fatto per stare in un soggiorno americano. I registri sono "
-            "tabulatori bianchi e rossi a sinistra di ogni manuale, con sopra "
-            "scritto il nome dello strumento da imitare. Negli anni Sessanta e "
-            "Settanta Lowrey era il più grande costruttore di organi elettronici "
-            "del mondo, e li vendeva a gente che non sapeva suonare: c'era "
-            "l'accompagnamento automatico, e dal 1968 anche i ritmi. "
-            "All'esemplare in copertina qualcuno ha avvitato sotto la tastiera una "
-            "scatola di ritmi comprata a parte, che non è roba Lowrey."
+            "Bill Finnegan suona una Telecaster in un Fender Twin Reverb. Nei "
+            "locali piccoli di Boston il volume del Twin non può passare 4. Il "
+            "Tube Screamer, che allora usano tutti, non gli piace. Dice che gli "
+            "toglie i bassi e gli schiaccia l'attacco. Allora si fa un pedale "
+            "suo, che non deve suonare come un distorsore. Deve spingere "
+            "l'ampli come se fosse più alto. Ha 3 manopole, GAIN, TREBLE e "
+            "OUTPUT, e una scatola di metallo fusa apposta. A me fa sorridere "
+            "che un pedale pagato così tanto sia nato per farsi notare poco."
         ),
-        "inventore_nome": "Frederick Lowrey",
+        "inventore_nome": "Bill Finnegan",
         "inventore": (
-            "Lowrey era un industriale di Chicago, non un musicista. La ditta "
-            "parte da un'idea pratica: si attacca al pianoforte di casa un "
-            "aggeggio che gli aggiunge i registri d'organo su 60 note e lo lascia "
-            "pianoforte. Si chiama Organo, esce nel 1949 e serve a contendere a "
-            "Hammond il mercato del Solovox. Il primo organo vero arriva nel "
-            "1955, il Model S Berkshire. La differenza con Hammond sta alla "
-            "radice e non cambierà mai: in un Hammond il suono lo fanno delle "
-            "ruote dentate che girano davanti a delle calamite, in un Lowrey non "
-            "si muove niente."
+            "Finnegan ci lavora dal 1990, prima con un amico appena laureato al "
+            "MIT e poi con Fred Fenning, un altro del MIT. Ci mettono 4 anni e "
+            "mezzo. Dalla fine del 1994 Finnegan monta, prova e spedisce ogni "
+            "pedale da solo, per 15 anni. Poi smette. Le fonti non concordano "
+            "sull'anno, per alcune è il 2008 e per altre il 2009. Nel 2012 esce "
+            "il successore, il KTR, con una frase stampata sopra: «Vi prego di "
+            "ricordare che l'esagerazione ridicola che offende tanti non è "
+            "opera mia»."
         ),
         "come_funziona": (
-            "Oscillatori a valvola e divisori, e i tabulatori aprono filtri che "
-            "colorano quello che esce: flauto, oboe, clarinetto, arpa. Il punto è "
-            "che potete tenerne premuti quattro insieme. Nessuno dei quattro "
-            "somiglia davvero allo strumento che ha scritto sopra, e quattro "
-            "imitazioni mediocri sovrapposte danno un timbro che in natura non "
-            "esiste. Un organo da casa fa male il mestiere che dichiara, e "
-            "proprio per questo ne ha trovato un altro. Se ne provate uno, non "
-            "cercate il flauto: provate ad aprirne quattro a caso."
+            "Entrano 9 volt, e un integrato li raddoppia. Il circuito lavora a "
+            "18, quindi ha più margine prima di schiacciare il suono. "
+            "L'amplificazione la fa un operazionale TL072. Poi ci sono 2 diodi "
+            "al germanio, gli 1N34A, che tagliano le creste dell'onda. La "
+            "manopola GAIN è doppia: mentre alza la distorsione abbassa il "
+            "segnale pulito che le corre accanto. Finnegan copre il circuito di "
+            "resina nera perché nessuno lo copi. Non è servito, lo schema si "
+            "trova in rete da anni. Joe Gore, che ha messo il Klon accanto alle "
+            "copie, scrive che i diodi contano molto meno di quanto si dice."
         ),
         "richiami": [
-            ("FIG. 1", "2 manuali e pedaliera"),
-            ("FIG. 2", "Tabulatori dei registri"),
-            ("FIG. 3", "Ritmi automatici, dal 1968"),
+            ("FIG. 1", "Da 9 a 18 volt"),
+            ("FIG. 2", "2 diodi al germanio 1N34A"),
+            ("FIG. 3", "Resina nera sul circuito"),
         ],
         "chi_lusata": [
-            {"artista": "Paul McCartney", "nota": "l'introduzione di «Lucy in the Sky with Diamonds» (1967)", "ig": None},
-            {"artista": "I Beatles", "nota": "e ancora un Lowrey su «Being for the Benefit of Mr. Kite!», stesso disco", "ig": None},
-        ],
-        "menzioni_extra": [],
-        "da_ascoltare": {"brano": "Lucy in the Sky with Diamonds", "artista": "The Beatles", "anno": "1967",
-                         "cosa": "Le prime otto note. Non è un clavicembalo: è un organo da salotto con quattro registri aperti tutti insieme."},
-        "aneddoto": (
-            "Il 1° marzo 1967 McCartney si mette al Lowrey che stava ad Abbey "
-            "Road e cerca il suono per l'attacco del pezzo. Non ne apre uno, ne "
-            "apre quattro: clavicembalo, vibrafono, carillon e chitarra. Quelle "
-            "otto note le riconoscono tutti e quasi nessuno sa che escono da un "
-            "mobile che si comprava a rate, con l'accompagnamento automatico "
-            "incluso e il leggio di legno sopra. Se ne trovate uno in un "
-            "mercatino, i tabulatori ci sono ancora e si chiamano ancora così."
-        ),
-        "avvertenza": "Dentro ci sono valvole e un alimentatore vecchio di sessant'anni. Un DSO rimasto in cantina non si accende e basta: prima i condensatori.",
-        "foto": {
-            "file": "assets/foto/lowrey/principale.jpg",
-            "autore": "Human-potato hybrid",
-            "licenza": "CC BY-SA 4.0",
-            "fonte": "Wikimedia Commons",
-        },
-        "foto_extra": [
-            {"file": "assets/foto/lowrey/acceso.jpg",
-             "autore": "Brokephotography7D", "licenza": "CC BY-SA 4.0", "fonte": "Wikimedia Commons",
-             "didascalia": "Un Lowrey Citation acceso: i tabulatori colorati sono i registri"},
-            {"file": "assets/foto/lowrey/c500.jpg",
-             "autore": "Emily Harrison", "licenza": "CC BY-SA 2.0", "fonte": "Wikimedia Commons",
-             "didascalia": "Un modello del 1977: mobile, panca, pedaliera"},
-        ],
-        "fonti": [
-            {"titolo": "«Lowrey organ» — Wikipedia (EN)",
-             "url": "https://en.wikipedia.org/wiki/Lowrey_organ", "data": "2026-10-05"},
-            {"titolo": "«Lucy In The Sky With Diamonds» — The Beatles Bible: il Lowrey DSO-1 Heritage Deluxe e i quattro registri aperti insieme",
-             "url": "https://www.beatlesbible.com/songs/lucy-in-the-sky-with-diamonds/", "data": "2026-10-05"},
-            {"titolo": "«Lucy in the Sky with Diamonds» — Wikipedia (EN)",
-             "url": "https://en.wikipedia.org/wiki/Lucy_in_the_Sky_with_Diamonds", "data": "2026-10-05"},
-        ],
-        "hashtags": ["#lowreyorgan", "#lowrey", "#organo", "#beatles", "#storiadellamusica"],
-        "reel_battute": [
-            ("ELETTROFONI · N. 102", "Quel clavicembalo dei Beatles è un organo da salotto"),
-            ("ABBEY ROAD · 1° MARZO 1967", "McCartney cerca l'attacco di «Lucy in the Sky with Diamonds»."),
-            ("LOWREY DSO · CHICAGO", "Il Lowrey si compra a rate, accompagnamento automatico incluso."),
-            ("4 REGISTRI INSIEME", "McCartney ne apre 4: clavicembalo, vibrafono, carillon e chitarra."),
-            ("LE PRIME 8 NOTE", "4 imitazioni mediocri sommate: un timbro che in natura non esiste."),
-        ],
-        "reel_cta": 'Mandalo a chi giurava che era un clavicembalo',
-        "verificata": True,
-    },
-    {
-        "slug": "wasp",
-        "numero": 103,
-        "serie": "I SINTETIZZATORI",
-        "strumento": "EDP Wasp",
-        "anno": "1978",
-        "luogo": "Inghilterra",
-        "costruttore": "Electronic Dream Plant",
-        "specifiche": [
-            ("USCITA", "1978"),
-            ("PREZZO", "199 £"),
-            ("TASTIERA", "stampata, 2 ottave"),
-            ("FILTRO", "CMOS, 12 dB"),
-        ],
-        "gancio": "La tastiera è un adesivo. Sotto ci sono piastrine di rame, e tutto costava 199 sterline",
-        "sottotitolo": "Nero e giallo come l'insetto, con l'altoparlante dentro e le pile: due inglesi tagliano tutto quello che non è il suono.",
-        "la_macchina": (
-            "Una scatola di plastica nera e gialla, grande come un libro grosso. "
-            "Dove dovrebbe esserci la tastiera c'è un adesivo di vinile "
-            "serigrafato e sotto l'adesivo delle piastrine di rame piatte: si "
-            "suona toccando il disegno dei tasti, che sono due ottave. Dentro ci "
-            "stanno due oscillatori digitali, due inviluppi, un filtro "
-            "commutabile, un altoparlante da 4 pollici per 2 e il posto per sei "
-            "pile mezza torcia. Sul pannello, in basso a destra, c'è scritto "
-            "Electronic Dream Plant Limited, England."
-        ),
-        "inventore_nome": "Adrian Wagner e Chris Huggett",
-        "inventore": (
-            "Wagner faceva il musicista, Huggett progettava elettronica. Nel 1977 "
-            "aprono la ditta con 10.000 sterline prestate da un negozio di "
-            "strumenti di Londra e decidono una cosa sola, tagliare tutto quello "
-            "che non è il suono. Via la tastiera meccanica, via il mobile, via le "
-            "rifiniture. Huggett costruisce gli oscillatori con logica TTL, che è "
-            "roba da computer e non da sintetizzatori, e grazie a quella restano "
-            "accordati meglio di tanti analogici dell'epoca. È lo stesso uomo "
-            "che pochi anni dopo progetterà l'OSCar."
-        ),
-        "come_funziona": (
-            "Due oscillatori digitali e un filtro analogico fatto con chip CMOS, "
-            "cioè componenti logici messi a fare un mestiere per cui non erano "
-            "nati. Il filtro taglia 12 dB per ottava e si commuta fra passa-basso, "
-            "passa-banda e passa-alto; il passa-banda è quello che dà al Wasp il "
-            "suono stretto e nasale da cui lo riconoscete. Due prese DIN a 7 poli "
-            "sul fianco si chiamano LINK e servono a collegarne due fra loro, "
-            "anni prima che esistesse il MIDI. La tastiera stampata non ha né "
-            "dinamica né corsa: o tocchi o non tocchi."
-        ),
-        "richiami": [
-            ("FIG. 1", "Tastiera a piastrine di rame"),
-            ("FIG. 2", "2 oscillatori digitali"),
-            ("FIG. 3", "Prese LINK, prima del MIDI"),
-        ],
-        "chi_lusata": [
-            {"artista": "Robert Rental e Thomas Leer", "nota": "due Wasp per tastiere e percussioni su «The Bridge» (1979)", "ig": None},
-            {"artista": "Chris Carter", "nota": "dei Throbbing Gristle: ne comprò uno dopo aver sentito «The Bridge»", "ig": None},
-            {"artista": "Dave Stewart", "nota": "degli Eurythmics, registrava col microfono davanti all'altoparlante interno", "ig": None},
-        ],
-        "menzioni_extra": [],
-        "da_ascoltare": {"brano": "The Bridge", "artista": "Robert Rental e Thomas Leer", "anno": "1979",
-                         "cosa": "Le tastiere e buona parte delle percussioni escono da due Wasp, non da una batteria elettronica."},
-        "aneddoto": (
-            "Gerald Casale dei Devo raccontava che col sudore delle dita il Wasp "
-            "si metteva a suonare da solo: le piastrine sotto l'adesivo leggono "
-            "il contatto, e il sudore è un contatto. La ditta non è durata molto "
-            "di più. Nel 1980 Electronic Dream Plant fallisce, schiacciata dai "
-            "debiti coi fornitori, e chiude nel 1982. Dell'ultimo modello, il "
-            "Wasp Deluxe con la tastiera vera, ne erano usciti circa 80. Wagner "
-            "prova ad andare avanti da solo con un marchio chiamato Wasp "
-            "Synthesizers e non arriva all'anno."
-        ),
-        "avvertenza": "La tastiera è un adesivo su piastrine di rame. Non si gratta e non si pulisce con l'alcol: sotto non c'è un contatto di ricambio.",
-        "foto": {
-            "file": "assets/foto/wasp/principale.jpg",
-            "autore": "R. Bartz",
-            "licenza": "CC BY-SA 2.5",
-            "fonte": "Wikimedia Commons",
-            "ritaglio": True,
-        },
-        "foto_extra": [
-            {"file": "assets/foto/wasp/pannello.jpg",
-             "autore": "Julian Fincham", "licenza": "CC BY-SA 3.0", "fonte": "Wikimedia Commons",
-             "didascalia": "Il pannello giallo su nero, e i tasti che sono solo disegnati"},
-            {"file": "assets/foto/wasp/deluxe.jpg",
-             "autore": "Julian Fincham", "licenza": "CC BY-SA 3.0", "fonte": "Wikimedia Commons",
-             "didascalia": "Il Wasp Deluxe, l'ultimo modello: qui la tastiera è vera"},
-        ],
-        "fonti": [
-            {"titolo": "«Electronic Dream Plant» — Wikipedia (EN)",
-             "url": "https://en.wikipedia.org/wiki/Electronic_Dream_Plant", "data": "2026-10-05"},
-            {"titolo": "«EDP Wasp» — Sound On Sound: altoparlante, pile, prese LINK e «The Bridge» di Rental e Leer",
-             "url": "https://www.soundonsound.com/reviews/edp-wasp", "data": "2026-10-05"},
-        ],
-        "hashtags": ["#edpwasp", "#edp", "#sintetizzatore", "#eurythmics", "#storiadellamusica"],
-        "reel_battute": [
-            ("ELETTROFONI · N. 103", "Casale dei Devo: col sudore delle dita suona da solo"),
-            ("1977 · 10.000 STERLINE", "Wagner suona, Huggett progetta. Presta i soldi un negozio di Londra."),
-            ("1978 · 199 STERLINE", "Il Wasp taglia tutto: al posto dei tasti, un adesivo sopra il rame."),
-            ("GERALD CASALE · DEVO", "Le piastrine leggono il contatto, e il sudore è un contatto."),
-            ("ELECTRONIC DREAM PLANT", "Anche la ditta dura poco: nel 1980 fallisce, schiacciata dai debiti."),
-        ],
-        "reel_cta": 'Mandalo a chi ha sempre le mani sudate',
-        "verificata": True,
-    },
-    {
-        "slug": "elkarhapsody",
-        "numero": 104,
-        "serie": "GLI ORGANI",
-        "strumento": "Elka Rhapsody 490",
-        "anno": "1975 circa",
-        "luogo": "Italia",
-        "costruttore": "Elka",
-        "specifiche": [
-            ("PRODUZIONE", "1972-80?"),
-            ("TASTI", "49"),
-            ("SUONI", "2"),
-            ("COMANDI", "4"),
-        ],
-        "gancio": "Due pulsanti e due manopole. Non c'è nient'altro da toccare, e non serve",
-        "sottotitolo": "Una string machine italiana con quattro comandi in tutto: violoncello, archi, quanto dura la nota, quanto forte.",
-        "la_macchina": (
-            "Un parallelepipedo nero su gambe, 49 tasti, e a sinistra un "
-            "pannellino grande come una mano. Sopra ci sono due pulsanti, "
-            "VIOLONCELLO e STRINGS, e due manopole, SUSTAIN e VOLUME. Fine. "
-            "Niente filtro da aprire, niente inviluppo da regolare, niente "
-            "memorie da salvare. Si sceglie il registro basso o quello alto o "
-            "tutti e due, si decide quanto le note restano appese dopo che hai "
-            "tolto il dito, e si suona. La sorella maggiore, la 610, ha 61 tasti "
-            "e quattro suoni."
-        ),
-        "inventore_nome": "Elka",
-        "inventore": (
-            "Elka era un costruttore italiano di organi e strumenti elettronici, "
-            "e la Rhapsody è il prodotto con cui esce dai confini. In mezza "
-            "Europa non si chiamava nemmeno Rhapsody: fuori dall'Italia la "
-            "vendeva la tedesca Hohner col proprio marchio, bianca invece che "
-            "nera, e sopra c'era scritto StringVox. All'epoca lo facevano tutti e "
-            "serviva ad avere una rete di negozi senza costruirsela. Spiega anche "
-            "perché certe macchine di quegli anni sembrano due modelli diversi e "
-            "sono lo stesso identico strumento."
-        ),
-        "come_funziona": (
-            "Lavora come un organo, non come un sintetizzatore. In cima c'è un "
-            "oscillatore solo che fa le dodici note più acute, e una catena di "
-            "divisori le porta giù di ottava in ottava, quindi potete premere "
-            "tutti e 49 i tasti insieme e suonano tutti. Ogni tasto ha poi la sua "
-            "scheda, che gli dà forma e inviluppo, e il filtraggio cambia man "
-            "mano che si sale lungo la tastiera. Sopra a tutto c'è il coro, che "
-            "sdoppia il segnale e lo stona appena. È quello, più che le forme "
-            "d'onda, a far sembrare archi una cosa che archi non è."
-        ),
-        "richiami": [
-            ("FIG. 1", "Oscillatore unico e divisori"),
-            ("FIG. 2", "2 registri: violoncello e archi"),
-            ("FIG. 3", "4 comandi in tutto"),
-        ],
-        "chi_lusata": [
-            {"artista": "Christopher Franke", "nota": "dei Tangerine Dream: in concerto dal 1975 ai primi anni Ottanta", "ig": None},
-            {"artista": "Peter Baumann", "nota": "sempre Tangerine Dream, nel 1976 e nel 1977", "ig": None},
-            {"artista": "Klaus Schulze", "nota": "per un paio di tournée a metà anni Settanta", "ig": None},
-            {"artista": "Tony Banks", "nota": "dei Genesis", "ig": None},
+            {"artista": "Jeff Beck", "nota": "sulla pedaliera dal vivo, fino al tour del 2018", "ig": None},
+            {"artista": "Joe Perry (Aerosmith)", "nota": "nel rack dei concerti degli Aerosmith", "ig": "joeperryofficial"},
+            {"artista": "Nels Cline (Wilco)", "nota": "uno dorato sulla pedaliera dei Wilco, da quando è nel gruppo", "ig": "nelscline"},
+            {"artista": "John Mayer", "nota": "a Toronto, nel 2022, copia le sue regolazioni sul Klon di un fan", "ig": "johnmayer"},
         ],
         "menzioni_extra": [],
         "aneddoto": (
-            "Non si riesce a stabilire di che anno sia. Wikipedia dice che la "
-            "produzione comincia nel 1974. Il museo svizzero degli strumenti "
-            "elettronici, che ne ha una in vetrina, scrive 1972. Till Kopper, che "
-            "ripara queste macchine da decenni e tiene una delle schede tecniche "
-            "più consultate, scrive 1975. Tre fonti serie, tre anni diversi, e "
-            "nessun ufficio a cui telefonare per chiedere. Succede spesso con "
-            "l'elettronica musicale italiana di quegli anni, e ogni volta mi "
-            "dispiace: le macchine sono rimaste, la memoria di chi le ha fatte no."
+            "All'inizio degli anni '70 Joe Perry va a sentire Jeff Beck. In "
+            "macchina, tornando, il road manager degli Aerosmith tira fuori "
+            "dalla giacca un fuzz Colorsound preso dal palco. Tanto Beck ne "
+            "aveva diversi. Perry gli dice che loro queste cose non le fanno. "
+            "Però il pedale non lo rimanda indietro, e dopo 3 settimane lo "
+            "rubano a lui. Nel 2009 Beck entra nella Rock and Roll Hall of "
+            "Fame. Dopo le prove Perry gli racconta tutto e gli mette in mano "
+            "uno dei suoi Klon, per sistemare il karma. La storia la conferma "
+            "il tecnico di Beck, nel catalogo dell'asta di Christie's."
         ),
-        "avvertenza": "I comandi sono quattro e nessuno dei quattro è un filtro. Il timbro non si corregge, si prende: ascoltatela prima di comprarla.",
+        "avvertenza": "GAIN è una manopola doppia: alzandola cala il segnale pulito. A fine corsa il pulito non c'è più, non cercatelo.",
         "foto": {
-            "file": "assets/foto/elkarhapsody/principale.jpg",
-            "autore": "Alison Cassidy",
-            "licenza": "CC BY-SA 4.0",
-            "fonte": "Wikimedia Commons",
-            "ritaglio": True,
-        },
-        "foto_extra": [
-            {"file": "assets/foto/elkarhapsody/r610.jpg",
-             "autore": "Dominik Müller", "licenza": "CC BY-SA 3.0", "fonte": "Wikimedia Commons",
-             "didascalia": "La sorella maggiore, la 610, appoggiata su un Rhodes"},
-        ],
-        "fonti": [
-            {"titolo": "«Elka Rhapsody» — Wikipedia (EN): produzione 1974-1980, i due modelli e i loro registri",
-             "url": "https://en.wikipedia.org/wiki/Elka_Rhapsody", "data": "2026-10-05"},
-            {"titolo": "«Elka Rhapsody 490» — SMEM, museo svizzero degli strumenti elettronici: datazione 1972-1980 e il marchio Hohner StringVox",
-             "url": "https://www.smemmusic.ch/en/elka-rhapsody-490-analog-string-synthesizer", "data": "2026-10-05"},
-            {"titolo": "«ELKA Rhapsody 610» — Till Kopper: datazione 1975-1980, i divisori, e chi la usava dal vivo",
-             "url": "http://www.till-kopper.de/elka.html", "data": "2026-10-05"},
-        ],
-        "hashtags": ["#elkarhapsody", "#elka", "#stringmachine", "#genesis", "#storiadellamusica"],
-        "reel_battute": [
-            ("ELETTROFONI · N. 104", "I Tangerine Dream la suonano. Nessuno sa quando è nata"),
-            ("ELKA · ITALIA", "È la Elka Rhapsody 490: 49 tasti e 4 comandi in tutto."),
-            ("TRE FONTI, TRE ANNI", "Wikipedia dice 1974, un museo svizzero 1972, chi le ripara 1975."),
-            ("HOHNER STRINGVOX", "All'estero la vende la tedesca Hohner, bianca e col nome StringVox."),
-            ("GENESIS · KLAUS SCHULZE", "Ci suonano Tony Banks dei Genesis e Klaus Schulze."),
-        ],
-        "reel_cta": 'Mandalo a chi si addormenta coi Tangerine Dream',
-        "verificata": True,
-    },
-    {
-        "slug": "taurus",
-        "numero": 105,
-        "serie": "I SINTETIZZATORI",
-        "strumento": "Moog Taurus",
-        "anno": "1975",
-        "luogo": "Stati Uniti",
-        "costruttore": "Moog Music",
-        "specifiche": [
-            ("PRODUZIONE", "1975-81"),
-            ("PEDALI", "13"),
-            ("OSCILLATORI", "2"),
-            ("FILTRO", "24 dB/ott."),
-        ],
-        "gancio": "Un sintetizzatore senza tastiera. Si suona con i piedi, e doveva essere solo un pezzo di un sistema più grande",
-        "sottotitolo": "13 pedali di legno e plastica, due slider da muovere con la scarpa e una sola nota alla volta.",
-        "la_macchina": (
-            "Una pedaliera con sopra un pannello nero. I pedali sono 13, "
-            "cioè le note di un'ottava più una. A sinistra lo slider LOUDNESS, "
-            "a destra FILTER: li spostate col piede mentre suonate. Sul "
-            "pannello 7 pulsanti, quattro per scegliere il suono (VARIABLE, "
-            "TAURUS, TUBA, BASS, e uno è quello che programmate voi) e tre "
-            "che si chiamano GLIDE, DECAY e OCTAVE. Dentro, due oscillatori e "
-            "un filtro da 24 dB per ottava. Una nota sola per volta, quindi "
-            "niente accordi."
-        ),
-        "inventore_nome": "Moog Music",
-        "inventore": (
-            "La Taurus doveva essere il terzo pezzo di un sistema chiamato "
-            "Constellation, con altre due macchine a tastiera, Apollo e Lyra. "
-            "Il sistema non è mai uscito. Secondo Wikipedia ne è stata usata una "
-            "versione su Brain Salad Surgery di Emerson, Lake & Palmer, nel "
-            "1973. L'Apollo diventa poi la Polymoog, che sta in un'altra scheda, "
-            "e la pedaliera esce da sola, con un nome da toro. Anche sull'anno "
-            "le fonti non vanno d'accordo: 1975 per quasi tutte, 1976 per una."
-        ),
-        "come_funziona": (
-            "Ogni pedale chiude un contatto e manda una tensione diversa, e "
-            "quella tensione dice agli oscillatori quale nota fare. Non c'è "
-            "niente di digitale. I due oscillatori fanno onde diverse a seconda "
-            "della fonte: Vintage Synth Explorer scrive quadra e dente di "
-            "sega, Wikipedia un solo dente di sega distorto, e io non so dire "
-            "chi ha ragione. Poi c'è il filtro, con taglio, contorno e "
-            "risonanza, e un amplificatore controllato in tensione che decide "
-            "il volume."
-        ),
-        "richiami": [
-            ("FIG. 1", "13 pedali, 2 oscillatori"),
-            ("FIG. 2", "LOUDNESS e FILTER sotto il piede"),
-            ("FIG. 3", "Taurus III del 2010, con display"),
-        ],
-        "chi_lusata": [
-            {"artista": "Mike Rutherford", "nota": "dei Genesis: ha messo da parte le sue vecchie pedaliere Dewtron", "ig": None},
-            {"artista": "Geddy Lee", "nota": "dei Rush, fra i nomi che le fonti fanno per primi", "ig": None},
-        ],
-        "menzioni_extra": [],
-        "aneddoto": (
-            "La Taurus I esce di produzione nel 1981 e la sostituisce la II, con "
-            "18 pedali invece di 13 e in più un'onda a impulso. Poi il silenzio "
-            "per quasi trent'anni. Nel 2010 Moog rimette in produzione la III, "
-            "e il suo capo dice che la farà solo se ne arrivano 250 ordini. "
-            "Arrivano, e ne escono in tutto 1.000, con 52 memorie e un display "
-            "che sulla vecchia nemmeno si immaginava. Chi ne ha una della prima "
-            "serie, secondo me, la tenga dove si vede."
-        ),
-        "avvertenza": "Una nota alla volta, e due slider da muovere con la scarpa. Se pensavate di suonarci un accordo, cercate un altro strumento.",
-        "foto": {
-            "file": "assets/foto/taurus/principale.jpg",
-            "autore": "glacial23",
+            "file": "assets/foto/kloncentaur/principale.jpg",
+            "autore": "Art Bromage",
             "licenza": "CC BY-SA 2.0",
             "fonte": "Wikimedia Commons",
-            "ritaglio": True,
+            "didascalia": "Un Klon Centaur dorato visto da sopra. Le 3 manopole sono GAIN, TREBLE e OUTPUT",
         },
+        # L'ordine conta: la i-esima foto extra va sulla tavola i+1. L'interno
+        # sta per terzo perché la tavola 4 è «Cosa c'è dentro», con la legenda.
+        # La foto delle prese ha le scritte del pannello capovolte: sulla
+        # tavola c'è la didascalia, nel reel sembrerebbe un errore.
         "foto_extra": [
-            {"file": "assets/foto/taurus/pedali3.jpg",
-             "autore": "glacial23", "licenza": "CC BY-SA 2.0", "fonte": "Wikimedia Commons",
-             "didascalia": "La Taurus III del 2010: più comandi, e sopra un display"},
+            {"file": "assets/foto/kloncentaur/fronte.jpg",
+             "autore": "Art Bromage (ritagliata)",
+             "licenza": "CC BY-SA 2.0",
+             "fonte": "Wikimedia Commons",
+             "posizione": "center",
+             "didascalia": "La scatola è fusa apposta per lui, con i bordi a gradino"},
+            {"file": "assets/foto/kloncentaur/prese.jpg",
+             "autore": "Art Bromage",
+             "licenza": "CC BY-SA 2.0",
+             "fonte": "Wikimedia Commons",
+             "posizione": "center 60%",
+             "nel_reel": False,
+             "didascalia": "Visto da dietro. Le prese sono 3: ingresso, uscita e i 9 volt"},
+            {"file": "assets/foto/kloncentaur/interno.jpg",
+             "autore": "Art Bromage (ritagliata)",
+             "licenza": "CC BY-SA 2.0",
+             "fonte": "Wikimedia Commons",
+             "posizione": "center 60%",
+             "didascalia": "Il pedale aperto. Il circuito è sotto la resina nera"},
         ],
         "fonti": [
-            {"titolo": "«Moog Taurus» — Wikipedia (EN): modelli, pedali, oscillatori, Constellation, la serie del 2010",
-             "url": "https://en.wikipedia.org/wiki/Moog_Taurus", "data": "2026-10-13"},
-            {"titolo": "«Moog Taurus I» — Vintage Synth Explorer: 13 pedali, 2 oscillatori, filtro, slider, memorie",
-             "url": "https://www.vintagesynth.com/moog/taurus-i", "data": "2026-10-13"},
-            {"titolo": "«Moog Model 205A Taurus Bass Pedal Synthesizer» — SMEM, museo svizzero degli strumenti elettronici",
-             "url": "https://www.smemmusic.ch/fr/node/1972", "data": "2026-10-13"},
+            {"titolo": "West Warren — Premier Guitar, 21/01/2014",
+             "url": "https://www.premierguitar.com/gear/bill-finnegan-klon", "data": "2026-12-08"},
+            {"titolo": "«Klon vs. Klone», Joe Gore — Premier Guitar, 2020",
+             "url": "https://www.premierguitar.com/gear/reviews/best-klon-clone", "data": "2026-12-08"},
+            {"titolo": "Dave Hunter — Guitar Player, 29/06/2021",
+             "url": "https://www.guitarplayer.com/gear/classic-gear-klon-centaur-overdrive-pedal", "data": "2026-12-08"},
+            {"titolo": "Amit Sharma — Guitar World, 04/05/2025",
+             "url": "https://www.guitarworld.com/gear/effects-pedals/klon-centaur-explainer", "data": "2026-12-08"},
+            {"titolo": "Mixdown, 12/06/2024",
+             "url": "https://mixdownmag.com.au/features/klon-centaur-what-makes-it-so-special/", "data": "2026-12-08"},
+            {"titolo": "Christie's, lotto 67, 22/01/2025",
+             "url": "https://www.christies.com/en/lot/lot-6520059", "data": "2026-12-08"},
+            {"titolo": "«The Klon Guide» — Decibelics",
+             "url": "https://decibelics.com/klon-guide/", "data": "2026-12-08"},
+            {"titolo": "Joe Perry — Guitar World, 10/02/2023",
+             "url": "https://www.guitarworld.com/news/joe-perry-jeff-beck-klon-centaur", "data": "2026-12-08"},
+            {"titolo": "Joe Perry — MusicRadar, 09/01/2025",
+             "url": "https://www.musicradar.com/artists/i-said-we-dont-do-that-we-dont-steal-stuff-i-always-felt-bad-about-it-how-aerosmith-guitarist-joe-perry-acquired-jeff-becks-fuzz-pedal-and-what-he-did-to-pay-him-back", "data": "2026-12-08"},
+            {"titolo": "Chris Gill — Guitar World, l'asta di Beck",
+             "url": "https://www.guitarworld.com/gear/highlights-from-the-jeff-beck-gear-auction", "data": "2026-12-08"},
+            {"titolo": "«Rig Rundown: Aerosmith» — Premier Guitar",
+             "url": "https://www.premierguitar.com/gear/rig-rundown-aerosmiths-joe-perry-and-brad-whitford", "data": "2026-12-08"},
+            {"titolo": "«Rig Rundown: Nels Cline» — Premier Guitar",
+             "url": "https://www.premierguitar.com/gear/rig-rundown-wilcos-nels-cline", "data": "2026-12-08"},
+            {"titolo": "EarthQuaker Devices su Nels Cline",
+             "url": "https://www.earthquakerdevices.com/blog-posts/nels-cline-gear-accumulator", "data": "2026-12-08"},
+            {"titolo": "Guitar World, 11/05/2022",
+             "url": "https://www.guitarworld.com/news/john-mayer-klon-centaur-settings", "data": "2026-12-08"},
+            {"titolo": "guitar.com, 11/05/2022",
+             "url": "https://www.guitar.com/news/music-news/watch-john-mayer-copies-settings-onto-fans-klon-centaur/", "data": "2026-12-08"},
         ],
-        "hashtags": ["#moogtaurus", "#moog", "#sintetizzatore", "#genesis", "#storiadellamusica"],
+        "hashtags": ["#kloncentaur", "#klon", "#effettichitarra", "#jeffbeck", "#storiadellamusica"],
         "reel_battute": [
-            ("ELETTROFONI · N. 105", "Il synth che Genesis e Rush suonano coi piedi"),
-            ("MOOG TAURUS", "13 pedali, 2 oscillatori e un filtro da 24 dB per ottava."),
-            ("IL SISTEMA MAI USCITO", "È il terzo pezzo del Constellation, che non uscirà mai."),
-            ("DA SOLA", "L'Apollo diventa la Polymoog. La pedaliera esce per conto suo."),
-            ("GENESIS · RUSH", "Ci suonano Mike Rutherford dei Genesis e Geddy Lee dei Rush."),
+            ("ELETTROFONI · N. 101", "8.000 pedali, tutti montati da un uomo solo su un tavolino"),
+            ("KLON CENTAUR · 1994", "Il pedale è il Klon Centaur, un overdrive. Lo fa Bill Finnegan, a Boston."),
+            ("1990-1994", "Bill Finnegan ci mette 4 anni e mezzo a progettarlo, con due amici del MIT."),
+            ("PER 15 ANNI", "Finnegan monta, prova e spedisce ogni Klon da solo. Poi smette."),
+            ("CHRISTIE'S · 2025", "Nuovo costa 329 dollari. Quello di Jeff Beck va all'asta a 13.860 sterline."),
         ],
-        "reel_cta": "Mandalo all'amico fissato coi Genesis",
+        "reel_cta": "Mandalo a chi ha più pedali che accordi",
+        "reel_audio": {
+            # Tutto il taglio «Telecaster» che Skimel ha ricavato dal video di
+            # David Fisher (2012, 36 minuti, con Bill Finnegan presente; la
+            # licenza CC BY 3.0 del video intero è stata rivista su Commons il
+            # 13/02/2020). Tolti 0,75 s muti in testa, dissolvenza di 1,2 s in
+            # coda. MISURATA il 08/12/2026: 25,4 s, -18,6 LUFS, LRA 4,7, nessun
+            # silenzio; dal telefono (passa-alto a 300 Hz) -19,7 LUFS. Non
+            # ascoltata da un orecchio: allo spettrogramma è chitarra continua,
+            # senza i formanti di una voce. Nei fotogrammi ci sono tre pedali
+            # collegati a un selettore (Centaur argento, KTR rosso, Centaur
+            # dorato col centauro): i due Centaur hanno il led acceso, il KTR
+            # no. Che suoni il dorato lo dice la descrizione, non l'immagine.
+            "file": "assets/audio/kloncentaur/registrazione.mp3", "inizio": 0,
+            "autore": "David Fisher (taglio caricato su Commons da Skimel)", "licenza": "CC BY 3.0",
+            "fonte": "Wikimedia Commons",
+            "url": "https://commons.wikimedia.org/wiki/File:Klon_Centaur_Telecaster.webm",
+            "cosa": "un Klon Centaur vero, quello dorato secondo la descrizione del video, fra una Telecaster e un ampli Two-Rock; registrato nel 2012 con Bill Finnegan presente",
+        },
         "verificata": True,
     },
+
+    # ---------------------------------------------------------------- 102
+    # MINIMOOG VOYAGER — fatti, ognuno su due fonti (lette il 08/12/2026)
+    # - Bob Moog lascia la Moog Music (della Norlin) nel 1977: Wikipedia
+    #   «Robert Moog»; Encyclopedia.com, profilo «Moog Music, Inc.».
+    # - 1978, Carolina del Nord, Big Briar: North Carolina DNCR («On June 9,
+    #   1978, Robert Moog incorporated Big Briar»); Bob Moog Foundation,
+    #   cronologia; Indy Week (Angie Carlson, 21/08/2002).
+    # - 2002, il nome torna a lui e Big Briar diventa Moog Music: Bob Moog
+    #   Foundation («Bob regains the legal rights to the Moog name after a
+    #   lengthy legal battle»); Sonic State, 24/06/2002; NC DNCR.
+    # - l'altra parte è Don Martin: Sound On Sound (Joe Silva, marzo 2003,
+    #   parole di Moog: «Don Martin, who was my main adversary in the process,
+    #   and I settled»); Wikipedia «Moog Music». COME è finita NON CONCORDA:
+    #   Moog dice «there was never a lawsuit», Sonic State parla di «court
+    #   decision». La scheda riporta tutte e due le versioni.
+    # - Voyager, 2002, disegnato da Bob Moog, primo Minimoog nuovo dopo 30
+    #   anni: Wikipedia «Minimoog Voyager»; Sound On Sound (Gordon Reid,
+    #   giugno 2011); Sonic State («the first new Minimoog synthesizer in
+    #   thirty years»); Vintage Synth Explorer.
+    # - costruito ad Asheville: MusicRadar, 01/10/2015; Indy Week.
+    # - 3 oscillatori, 2 filtri (due passa-basso oppure passa-alto più
+    #   passa-basso), superficie tattile a 3 segnali, 128 memorie, MIDI, 44
+    #   tasti con dinamica e aftertouch: Sound On Sound (Gordon Reid, giugno
+    #   2003); Vintage Synth Explorer; Wikipedia.
+    # - 2.995 dollari il modello normale, 3.495 la Signature Edition:
+    #   Wikipedia; Vintage Synth Explorer.
+    # - Signature Edition, 600 esemplari firmati, casse di legno, tutti
+    #   prenotati prima di uscire: Indy Week («All 600 of the signature edition
+    #   models, signed by Moog»); Sound On Sound, marzo 2003 («all 600 produced
+    #   are already completely sold out»); Vintage Synth Explorer.
+    # - Old School, 2008, senza memorie, MIDI e superficie tattile: Sound On
+    #   Sound (Paul Nagle, dicembre 2008); Wikipedia.
+    # - Moog muore il 21/08/2005 ad Asheville, a 71 anni: Wikipedia; Bob Moog
+    #   Foundation.
+    # - fine della produzione annunciata il 30/09/2015, dopo 13 anni e circa
+    #   14.000 strumenti; «the last synthesizer that Bob Moog designed from
+    #   start to finish»: comunicato Moog (su Matrixsynth, 30/09/2015);
+    #   MusicRadar, 01/10/2015. L'origine è UNA, la Moog: in scheda «dice la
+    #   Moog».
+    # - J Dilla e il Voyager su misura, oggi allo Smithsonian: The FADER,
+    #   21/07/2014; Mixdown (Will Brewster, 15/04/2025).
+    # - Trent Reznor nel filmato «Archetype of a Synthesizer»: MMR Magazine,
+    #   30/09/2015; FACT, 30/09/2015.
+    #
+    # FATTI SCARTATI (una fonte sola)
+    # - Don Martin compra il marchio scaduto nel 1994 (solo Wikipedia).
+    # - spedito il 31/08/2002; il n. 002 venduto a David Mash (solo la
+    #   Foundation). 7 dipendenti e 10 synth al giorno (solo Indy Week).
+    # - J Dilla: «mandato da Bob Moog in persona», il brano «E=MC2» (solo
+    #   Mixdown). Niente «Da ascoltare»: nessun brano regge su due fonti.
+    # - le casse di birra agli avvocati: è una battuta di Moog a Sound On
+    #   Sound, una fonte sola. In scheda è una sua frase fra virgolette, non
+    #   un fatto.
+    # - Rick Wakeman, Herbie Hancock, Dr. Dre con un disco preciso: niente.
+    #
+    # HANDLE
+    # - @moogsynthesizers: link nella pagina iniziale di moogmusic.com
+    #   (riletto da me il 08/12/2026).
+    #
+    # FOTO
+    # principale: https://commons.wikimedia.org/wiki/File:Minimoog_Voyager_setups.jpg
+    #   GeschnittenBrot, CC BY-SA 2.0, 3872x2592 (scaricata a 1280, ritagliata
+    #   sullo strumento: a destra restavano un mixer e dei pedali).
+    # pannello: https://commons.wikimedia.org/wiki/File:Minimoog_Voyagers_Limited_Edition_-_Aluminum_Minimoog_Voyager_(limited_100_pieces_production)_-_Jam_Syntotek,_Stockholm,_2014-09-09_(photo_by_Henning_Klokkeråsen).jpg
+    #   Henning Klokkeråsen, CC BY 2.0, 5376x3024. È l'edizione in alluminio,
+    #   e la didascalia lo dice. Si legge «MINIMOOG VOYAGER · EST. 2002».
+    # Scartata la foto nel negozio Moog di Asheville (David Hilowitz): sulle
+    # cuffie appese si legge «SHURE», più grande del marchio giusto.
     {
-        "slug": "echoplex",
-        "numero": 106,
-        "serie": "GLI EFFETTI",
-        "strumento": "Maestro Echoplex",
-        "anno": "1959",
-        "luogo": "Stati Uniti",
-        "costruttore": "Market Electronics, per Maestro",
+        "slug": "voyager",
+        "numero": 102,
+        "serie": "I SINTETIZZATORI",
+        "strumento": "Moog Minimoog Voyager",
+        "anno": "2002",
+        "luogo": "Asheville, Carolina del Nord",
+        "costruttore": "Moog Music (già Big Briar)",
         "specifiche": [
-            ("PRIMA SERIE", "1959"),
-            ("PRIMI VENDUTI", "500"),
-            ("EP-3", "1970-91"),
-            ("TESTINA", "scorrevole"),
+            ("USCITA", "2002"),
+            ("OSCILLATORI", "3"),
+            ("FILTRI", "2"),
+            ("MEMORIE", "128"),
         ],
-        "gancio": "Un anello di nastro e una testina che scorre. L'eco si regola spostando un pezzo di metallo",
-        "sottotitolo": "L'inventore non amava il modello che è rimasto in catalogo più a lungo, e lasciò la ditta.",
+        "gancio": "Per più di 20 anni Bob Moog non può scrivere «Moog» sui suoi strumenti. Nel 2002 si riprende il nome",
+        "sottotitolo": "Il primo Minimoog nuovo dopo 30 anni. Esce nell'estate in cui Bob Moog torna padrone del suo cognome.",
         "la_macchina": (
-            "Una scatola nera con un coperchio che si alza. Sotto, un nastro "
-            "chiuso a cerchio e due ruote di plastica bianca. Sul pannello "
-            "ECHO REPEATS, quante volte l'eco si ripete, e un cursore che va da "
-            "SHORT a LONG, cioè da eco corta a eco lunga. Due prese per i "
-            "pedali, una per il playback e una per accendere e spegnere l'eco. "
-            "Il primo modello è a valvole; l'EP-3 del 1970 è a transistor."
+            "Da lontano è un Minimoog: il pannello che si alza, il legno, le "
+            "rotelle a sinistra, una nota alla volta. Da vicino ci sono cose "
+            "che nel 1970 non c'erano. I filtri sono 2. Le memorie sono 128, "
+            "e chi ha avuto un Model D sa cosa vuol dire ritrovare un suono "
+            "senza segnarsi le manopole su un foglio. C'è il MIDI. I 44 tasti sentono "
+            "la forza e la pressione, anche se Gordon Reid, su Sound On Sound, "
+            "scrive che la pressione gli sembrava un interruttore. In mezzo al "
+            "pannello c'è un rettangolo nero che si suona col dito. Nel 2002 "
+            "costa 2.995 dollari. Secondo me è il Minimoog che Moog avrebbe "
+            "fatto nel 1970, potendo."
         ),
-        "inventore_nome": "Mike Battle",
+        "inventore_nome": "Bob Moog",
         "inventore": (
-            "Mike Battle lavorava alla Goodyear di Akron, Ohio, e vendeva un "
-            "registratore con due testine. Don Dixon, un chitarrista che "
-            "provava a fare l'eco col nastro, gli telefona per quello. Il "
-            "primo prototipo è fatto con pezzi di un volano e di un motorino "
-            "da ventilatore, in una scatola di latta: «piuttosto grezzo, ma "
-            "funziona bene». Battle voleva una testina che si spostasse. Nel 1959, "
-            "racconta, i primi 500 esemplari vanno alla Chicago Musical "
-            "Instruments, che li vende col marchio Maestro. La Market "
-            "Electronics di Cleveland ne compra il brevetto nel 1962 per "
-            "Wikipedia e nel 1964 per Battle: le date non tornano."
+            "Nel 1977 Bob Moog lascia la Moog Music, che da anni non è più "
+            "sua. L'anno dopo va a vivere in Carolina del Nord e apre "
+            "un'altra ditta, la Big Briar. Il Voyager lo disegna lui e si "
+            "costruisce ad Asheville. I primi 600 sono la Signature Edition, "
+            "con la cassa di legno pregiato e la sua firma. Nell'agosto del "
+            "2002, quando partono i primi, sono già tutti prenotati. Moog "
+            "muore ad Asheville il 21 agosto 2005, a 71 anni. La Moog dice "
+            "che il Voyager è l'ultimo synth che ha disegnato dall'inizio "
+            "alla fine, e nel 2015 lo toglie dal catalogo dopo circa 14.000 "
+            "esemplari."
         ),
         "come_funziona": (
-            "Il nastro è un anello e gira sempre. Una testina registra quello "
-            "che suonate, un'altra, più avanti, lo rilegge qualche istante "
-            "dopo, ed ecco l'eco. Il ritardo dipende da quanto sono lontane le "
-            "due testine e da quanto è veloce il nastro. Qui il nastro va sempre "
-            "alla stessa velocità e si sposta la testina, quindi cambiare tempo "
-            "non cambia l'intonazione. Per fare ripetere l'eco, parte del suono "
-            "riletto torna alla testina che registra e rifà il giro."
+            "I 3 oscillatori sono quelli di un Minimoog, analogici, più il "
+            "rumore. I 2 filtri si usano in due modi. Possono essere due "
+            "passa-basso, uno per l'uscita sinistra e uno per la destra, e "
+            "allora il suono si apre in stereo. Oppure un passa-alto e un "
+            "passa-basso in fila, che lasciano passare solo una fetta. La "
+            "superficie tattile manda 3 segnali insieme: dove sta il dito in "
+            "orizzontale, dove sta in verticale e quanta pelle appoggiate. "
+            "Li mandate dove volete. Nel 2008 esce l'Old School, un Voyager "
+            "senza memorie, senza MIDI e senza superficie tattile, per chi "
+            "trovava che fosse già troppo."
         ),
         "richiami": [
-            ("FIG. 1", "Nastro in anello, due ruote"),
-            ("FIG. 2", "Cursore ECHO DELAY: da corta a lunga"),
-            ("FIG. 3", "Manopola ECHO REPEATS"),
+            ("FIG. 1", "Superficie tattile al centro"),
+            ("FIG. 2", "3 oscillatori e il rumore"),
+            ("FIG. 3", "2 filtri, anche in stereo"),
         ],
         "chi_lusata": [
-            {"artista": "Jimmy Page", "nota": "dei Led Zeppelin: l'eco corta, quasi un rimbalzo, sulle chitarre soliste", "ig": None},
-            {"artista": "Brian May", "nota": "dei Queen: a quanto si legge ne ha modificati, per le armonie di «Brighton Rock»", "ig": None},
-            {"artista": "Eddie Van Halen", "nota": "con l'EP-3", "ig": None},
+            {"artista": "J Dilla", "nota": "ne aveva uno fatto su misura, oggi allo Smithsonian di Washington", "ig": None},
+            {"artista": "Trent Reznor (Nine Inch Nails)", "nota": "lo racconta nel filmato con cui la Moog lo saluta, nel 2015", "ig": None},
         ],
-        "menzioni_extra": [],
+        "menzioni_extra": [
+            {"ig": "moogsynthesizers",
+             "riga": "La ditta di Asheville oggi è @moogsynthesizers."},
+        ],
         "aneddoto": (
-            "Nel 1970 Market Electronics chiede a Battle un Echoplex a "
-            "transistor, e lui lo costruisce: è l'EP-3. Poi lo dice chiaro: "
-            "quella direzione non gli piaceva, e lasciò la ditta. Preferiva le "
-            "valvole, perché secondo i musicisti scaldano di più il suono. "
-            "L'EP-3 invece resta in produzione fino al 1991, più di qualsiasi "
-            "altro modello. Quale dei due suoni meglio non so dirlo. Se ne "
-            "trovate uno a valvole e uno a transistor, provateli uno dopo "
-            "l'altro."
+            "Quando Moog se ne va, il nome resta alla ditta. I suoi strumenti "
+            "escono col marchio Big Briar, e «Moog Music» intanto finisce a un "
+            "certo Don Martin. Moog lo rivuole. Nel giugno del 2002 arriva "
+            "l'annuncio: Big Briar si chiama di nuovo Moog Music. Come ci si è "
+            "arrivati non è chiaro. La notizia di allora parla di una decisione "
+            "del tribunale. Moog, l'anno dopo, dice a Sound On Sound che una "
+            "causa non c'è mai stata, che lui e Martin si sono accordati, e che "
+            "la faccenda è durata 3 o 4 anni. «Parecchi avvocati ci hanno "
+            "guadagnato qualche cassa di birra. O di champagne»."
         ),
-        "avvertenza": "Il tempo dell'eco sta su un cursore che sposta davvero una testina. Guardate che scorra, prima di comprarlo.",
+        "avvertenza": "La superficie tattile sente anche quanta pelle la tocca. Di punta o di piatto, lo stesso dito dà due suoni diversi.",
         "foto": {
-            "file": "assets/foto/echoplex/principale.jpg",
-            "autore": "evan p. cordes",
-            "licenza": "CC BY 2.0",
+            "file": "assets/foto/voyager/principale.jpg",
+            "autore": "GeschnittenBrot (ritagliata)",
+            "licenza": "CC BY-SA 2.0",
             "fonte": "Wikimedia Commons",
-            "ritaglio": True,
+            "didascalia": "Un Voyager con la cassa di legno. Al centro del pannello il display e la superficie tattile",
         },
         "foto_extra": [
-            {"file": "assets/foto/echoplex/ep4.jpg",
-             "autore": "Drunem2010", "licenza": "CC BY 3.0", "fonte": "Wikimedia Commons",
-             "didascalia": "Il cursore ECHO DELAY e le manopole, visti dall'alto",
-             "ritaglio": True},
+            {"file": "assets/foto/voyager/pannello.jpg",
+             "autore": "Henning Klokkeråsen",
+             "licenza": "CC BY 2.0",
+             "fonte": "Wikimedia Commons",
+             "posizione": "center 35%",
+             "didascalia": "Il pannello di un'edizione in alluminio. Sotto il display verde, il rettangolo della superficie tattile"},
         ],
         "fonti": [
-            {"titolo": "«Echoplex» — Wikipedia (EN): Battle, Market Electronics, Maestro, i modelli EP-2, EP-3, EP-4",
-             "url": "https://en.wikipedia.org/wiki/Echoplex", "data": "2026-10-13"},
-            {"titolo": "«Mike Battle» — Looper's Delight: i primi 500 del 1959, il brevetto, il registratore dell'amico, EP-3",
-             "url": "https://loopersdelight.com/musings/Mike_Battle/Mike_Battle.html", "data": "2026-10-13"},
-            {"titolo": "«Echoplex, Part I: Pre-Echoplex Days» — Vintage Guitar: Dixon, Battle, Market Electronics",
-             "url": "https://www.vintageguitar.com/1950/echoplex-part-i-pre-echoplex-days", "data": "2026-10-13"},
+            {"titolo": "Joe Silva — Sound On Sound, marzo 2003",
+             "url": "https://www.soundonsound.com/people/bob-moog", "data": "2026-12-08"},
+            {"titolo": "Sonic State, 24/06/2002",
+             "url": "https://sonicstate.com/news/2002/06/24/moog-name-back-with-drbob/", "data": "2026-12-08"},
+            {"titolo": "Bob Moog Foundation, cronologia",
+             "url": "https://moogfoundation.org/bob-moog-timeline/", "data": "2026-12-08"},
+            {"titolo": "North Carolina DNCR, 09/06/2016",
+             "url": "https://dncr.nc.gov/blog/2016/06/09/ashevilles-robert-moog-father-synthesizer", "data": "2026-12-08"},
+            {"titolo": "Angie Carlson — Indy Week, 21/08/2002",
+             "url": "https://indyweek.com/archives/archives-news/analog-rhythms/", "data": "2026-12-08"},
+            {"titolo": "Wikipedia: Robert Moog",
+             "url": "https://en.wikipedia.org/wiki/Robert_Moog", "data": "2026-12-08"},
+            {"titolo": "Wikipedia: Moog Music",
+             "url": "https://en.wikipedia.org/wiki/Moog_Music", "data": "2026-12-08"},
+            {"titolo": "Wikipedia: Minimoog Voyager",
+             "url": "https://en.wikipedia.org/wiki/Minimoog_Voyager", "data": "2026-12-08"},
+            {"titolo": "Encyclopedia.com: Moog Music, Inc.",
+             "url": "https://www.encyclopedia.com/books/politics-and-business-magazines/moog-music-inc", "data": "2026-12-08"},
+            {"titolo": "Vintage Synth Explorer",
+             "url": "https://www.vintagesynth.com/moog/voyager.php", "data": "2026-12-08"},
+            {"titolo": "Gordon Reid — Sound On Sound, giugno 2011",
+             "url": "https://www.soundonsound.com/reviews/moog-minimoog-voyager-xl", "data": "2026-12-08"},
+            {"titolo": "Paul Nagle — Sound On Sound, dicembre 2008",
+             "url": "https://www.soundonsound.com/reviews/moog-voyager-old-school", "data": "2026-12-08"},
+            {"titolo": "MusicRadar, 01/10/2015",
+             "url": "https://musicradar.com/news/tech/moog-to-end-production-of-the-voyager-bob-moogs-last-synth-628819", "data": "2026-12-08"},
+            {"titolo": "Comunicato Moog — Matrixsynth, 30/09/2015",
+             "url": "https://www.matrixsynth.com/2015/09/the-end-of-era-moog-voyager-to-be.html", "data": "2026-12-08"},
+            {"titolo": "MMR Magazine, 30/09/2015",
+             "url": "https://mmrmagazine.com/trent-reznor-and-the-last-days-of-an-iconic-synthesizer", "data": "2026-12-08"},
+            {"titolo": "The FADER, 21/07/2014",
+             "url": "https://www.thefader.com/2014/07/21/j-dillas-equipment-finds-a-new-home-at-the-smithsonian", "data": "2026-12-08"},
+            {"titolo": "Will Brewster — Mixdown, 15/04/2025",
+             "url": "https://mixdownmag.com.au/features/gear-rundown-j-dilla/", "data": "2026-12-08"},
         ],
-        "hashtags": ["#echoplex", "#maestro", "#effettichitarra", "#ledzeppelin", "#storiadellamusica"],
+        "hashtags": ["#minimoogvoyager", "#moog", "#sintetizzatore", "#jdilla", "#storiadellamusica"],
         "reel_battute": [
-            ("ELETTROFONI · N. 106", "L'eco di Jimmy Page e Van Halen: un anello di nastro"),
-            ("MAESTRO ECHOPLEX", "Nel 1959 se ne vendono i primi 500, a Chicago."),
-            ("LA TESTINA", "Si sposta la testina, non la velocità: l'intonazione non cambia."),
-            ("EP-3, 1970", "Mike Battle, l'inventore, non ama il transistor e lascia la ditta."),
-            ("RESTA IN CATALOGO", "Quell'EP-3 si fa fino al 1991. Più di ogni altro modello."),
+            ("ELETTROFONI · N. 102", "Per più di 20 anni Bob Moog non può firmarsi Moog"),
+            ("1977", "Nel 1977 Bob Moog lascia la Moog Music, e il nome resta alla ditta."),
+            ("BIG BRIAR · 1978", "Bob Moog riparte in Carolina del Nord con un altro marchio, Big Briar."),
+            ("GIUGNO 2002", "Nel 2002 Moog riprende il suo nome, e Big Briar diventa Moog Music."),
+            ("MINIMOOG VOYAGER · 2002", "Quell'estate esce il Minimoog Voyager, il primo Minimoog nuovo in 30 anni."),
         ],
-        "reel_cta": 'Mandalo al chitarrista con dieci pedali',
+        "reel_cta": "Mandalo a chi ha un Moog nella lista dei desideri",
+        "reel_audio": {
+            # Primi 45 s dell'anteprima hq di Freesound (il file intero dura
+            # 2:08; da 64 a 100 s il filtro è chiuso e il volume scende di 15
+            # dB). È una sequenza di basso su mi1, cioè 41 Hz: MISURATA il
+            # 08/12/2026, a -9,7 LUFS pieni corrispondevano -25,6 dal telefono
+            # (passa-alto a 300 Hz), e nel reel a -16 LUFS sarebbe rimasta
+            # quasi muta. Quindi i bassi sotto i 160 Hz sono attenuati di 12 dB
+            # (shelving) e «cosa» lo dice: ora -17,8 LUFS pieni e -25,8 dal
+            # telefono, cioè circa -24 a volume di reel. Resta un suono grave:
+            # se dal telefono non convince, la riserva non c'è (le altre
+            # registrazioni libere del Voyager sono sotto i 20 s o con pause).
+            # Nessun silenzio, LRA 2,6. Non ascoltata da un orecchio: la stima
+            # delle altezze dà un arpeggio di mi minore che gira ogni 8 s,
+            # nessuna melodia riconoscibile. Che sia un Voyager vero lo dice
+            # l'autore («Midi sequence playing through a moog voyager»).
+            "file": "assets/audio/voyager/registrazione.mp3", "inizio": 0,
+            "autore": "treygridley", "licenza": "CC0",
+            "fonte": "Freesound",
+            "url": "https://freesound.org/people/treygridley/sounds/276930/",
+            "cosa": "una sequenza di basso mandata via MIDI a un Voyager, con l'autore che muove qualche manopola; registrata nel 2015, qui con i bassi più profondi attenuati perché si senta anche dal telefono",
+        },
         "verificata": True,
     },
+
+    # ---------------------------------------------------------------- 103
+    # OBERHEIM OB-8 — fatti, ognuno su due fonti (lette il 08/12/2026). La
+    # storia di Tom Oberheim prima del 1979 sta nella scheda del Four Voice.
+    # - 1983-1985: Wikipedia «Oberheim OB-8»; Sound On Sound (Simon Lowther,
+    #   settembre 1998: «OB8 £2995 (1983-85)»); la pubblicità di lancio è su
+    #   Keyboard di febbraio 1983 (RetroSynthAds).
+    # - 4.395 dollari: pubblicità Oberheim su Polyphony, agosto 1983 («OB-8
+    #   Polyphonic Programmable Synthesizer $4395.00 Suggested retail»);
+    #   Wikipedia.
+    # - 8 voci, 2 VCO per voce, 61 tasti senza dinamica, filtro a 2 o 4 poli,
+    #   120 programmi: Wikipedia; Vintage Synth Explorer; «120 PROGRAMS» si
+    #   legge sul pannello nella foto.
+    # - oscillatori CEM3340, filtri CEM3320: MusicRadar (28/10/2021);
+    #   Sound On Sound (Gordon Reid, ottobre 2022); sequencer.de.
+    # - LFO fatti dal software: Marcus Ryle a KVR (23/03/2023: «With the OB-8,
+    #   we had gone to software LFOs»); Sound On Sound, ottobre 2022.
+    # - Page 2, col tasto CHORD premuto due volte; sui primi esemplari senza
+    #   scritte: Sound On Sound 1998 («pressing the chord button twice in quick
+    #   succession ... On earlier OB8s none of these Page Two features were
+    #   labelled»); Vintage Synth Explorer; MusicRadar 2021.
+    # - MIDI assente sui primi: Sound On Sound 1998; MusicRadar 2021.
+    # - arpeggiatore con clock esterno ma non MIDI; split e double: Sound On
+    #   Sound 1998; MusicRadar 2021.
+    # - «The System» con DSX e DMX, connettore a 37 poli: MIDI Association;
+    #   Polyphony, agosto 1983; Sound On Sound 1998.
+    # - Marcus Ryle, assunto a 19 anni nel 1980, scrive il software: KVR;
+    #   MusicRadar (Ben Rogerson, 13/05/2022: «Tom hired me when I was 19»).
+    # - 1985 fallimento, 1988 il nome alla Gibson: Wikipedia «Oberheim
+    #   Electronics»; Sound On Sound 2022; oberheim.com.
+    # - 2019 il nome torna a Tom Oberheim, 2022 OB-X8: Sound On Sound 2022;
+    #   MIDI Association; oberheim.com; MusicRadar 13/05/2022.
+    # - l'OB-8 di Matt «Dr.» Fink all'asta da Propstore, Londra, 15/11/2024,
+    #   stima 62.500-125.000 dollari: MusicRadar (Ben Rogerson, 14/11/2024);
+    #   Gearnews (Marcus Schmahl, 15/11/2024). I dischi in cui avrebbe suonato
+    #   («Purple Rain» e seguenti) vengono tutti e due dal catalogo del
+    #   venditore: in scheda «secondo il catalogo».
+    # - Jimmy Jam e Terry Lewis: MusicRadar (Daniel Griffiths, 09/07/2021:
+    #   «this is our OB-8 from The Time days»); Vintage Synth Explorer mette
+    #   The Time fra chi l'ha usato.
+    #
+    # FATTI SCARTATI
+    # - «circa 3.000 costruiti»: solo Wikipedia.
+    # - l'errore di due byte nella tabella del portamento, scoperto da Ryle
+    #   40 anni dopo: la storia migliore, ma la racconta solo lui (KVR).
+    # - anno dell'OB-Xa: 1980 per Wikipedia, 1981 per Sound On Sound. Taciuto.
+    # - «Rhythm Nation 1814» scritto sull'OB-8 (Reverb: pagina non aperta),
+    #   Jack Antonoff e «Midnights» (solo MusicRadar), Daft Punk (solo Sound
+    #   On Sound), «Radio Ga Ga» (le fonti buone dicono Jupiter-8).
+    # - il prezzo a cui è stato battuto l'OB-8 di Fink: non trovato.
+    # Niente «Da ascoltare»: nessun brano regge su due fonti indipendenti.
+    #
+    # HANDLE
+    # - @oberheim_electronics: link nel piede di oberheim.com (riletto da me
+    #   il 08/12/2026).
+    #
+    # FOTO
+    # principale: https://commons.wikimedia.org/wiki/File:Oberheim_OB-8.jpg
+    #   Alison Cassidy («Alison»), CC BY-SA 4.0, 1440x910 (scaricata a 1280,
+    #   ritagliata: in basso c'erano i piedi di chi fotografa). È l'UNICA foto
+    #   libera utilizzabile di un OB-8 su Commons: niente foto extra, le
+    #   tavole 2 e 3 la riprendono con i RITAGLI.
     {
-        "slug": "pianet",
-        "numero": 107,
-        "serie": "GLI ELETTROMECCANICI",
-        "strumento": "Hohner Pianet",
-        "anno": "1962",
-        "luogo": "Trossingen, Germania",
-        "costruttore": "Hohner",
+        "slug": "ob8",
+        "numero": 103,
+        "serie": "I SINTETIZZATORI",
+        "strumento": "Oberheim OB-8",
+        "anno": "1983",
+        "luogo": "California, Stati Uniti",
+        "costruttore": "Oberheim Electronics",
         "specifiche": [
-            ("PRIMO MODELLO", "1962"),
-            ("TASTI", "61"),
-            ("SUONO", "ance d'acciaio"),
-            ("PROGETTISTA", "E. Zacharias"),
+            ("USCITA", "1983"),
+            ("VOCI", "8"),
+            ("PROGRAMMI", "120"),
+            ("PREZZO", "4.395 $"),
         ],
-        "gancio": "Dentro ci sono delle lamelle d'acciaio e dei cuscinetti che si appiccicano. Con l'età i cuscinetti si sfaldano",
-        "sottotitolo": "Il pianoforte elettrico a lamelle di «She's Not There» degli Zombies.",
+        "gancio": "Premete due volte CHORD e le manopole fanno altro. Sui primi esemplari non c'è scritto da nessuna parte",
+        "sottotitolo": "Dopo l'OB-X e l'OB-Xa, nel 1983 arriva l'OB-8. Fuori è quasi uguale a quello di prima.",
         "la_macchina": (
-            "Il Pianet è un pianoforte elettrico a lamelle. Ogni tasto alza "
-            "un cuscinetto da sopra una lamella d'acciaio accordata, la "
-            "lamella vibra e un pickup porta la vibrazione all'amplificatore. "
-            "Senza amplificatore non lo sentite. I tasti sono 61, da Fa a Fa. "
-            "Ci sono una decina di versioni (C, L, N, il Combo, T, M…) e fra l'una "
-            "e l'altra cambiano i cuscinetti, le lamelle e il pickup."
+            "Ha 8 voci, e ogni voce ha 2 oscillatori e un filtro che potete "
+            "mettere a 2 o a 4 poli. La tastiera è di 61 tasti e non sente "
+            "quanto forte suonate. Si può dividere in due, con un suono per "
+            "mano, oppure sovrapporne due sullo stesso tasto. L'arpeggiatore "
+            "segue un clock esterno, ma non quello del MIDI. I primi esemplari "
+            "il MIDI non ce l'hanno proprio, arriva dopo. Per me la cosa "
+            "migliore sono le 120 memorie. Un polifonico analogico che si "
+            "ricorda i suoni, nel 1983, non era da tutti i portafogli. E "
+            "infatti costa 4.395 dollari."
         ),
-        "inventore_nome": "Ernst Zacharias",
+        "inventore_nome": "Tom Oberheim e Marcus Ryle",
         "inventore": (
-            "Lo disegna Ernst Zacharias, ingegnere tedesco, che alla Hohner di "
-            "Trossingen lavora dal 1954 e che prima aveva fatto il Cembalet. Il "
-            "Pianet è un parente stretto del Cembalet, che era pensato per le "
-            "case. Dopo, Zacharias disegnerà anche il "
-            "Clavinet, che è arrivato nel 1964. Le date del Pianet non sono "
-            "uguali ovunque: Wikipedia dà 1962-1983 per l'intera famiglia, "
-            "altre fonti parlano di fine anni '50 per il Cembalet."
+            "Di Tom Oberheim racconta la scheda del Four Voice. Qui c'è "
+            "anche Marcus Ryle, che Oberheim assume nel 1980 a 19 anni e che "
+            "scrive il software dei synth e del sequencer DSX. L'OB-8 dura "
+            "poco. Nel 1985 la ditta fallisce, e nel 1988 il nome Oberheim "
+            "finisce alla Gibson. Tom Oberheim resta per più di 30 anni "
+            "senza poter usare il proprio cognome su una tastiera. Lo "
+            "riottiene nel 2019. Nel 2022 esce l'OB-X8, che rimette insieme "
+            "OB-X, OB-Xa e OB-8, e a lavorarci c'è di nuovo Ryle."
         ),
         "come_funziona": (
-            "Fino al 1977 la lamella è d'acciaio inox lavorato, il pickup è "
-            "capacitivo e il cuscinetto è di pelle. Dopo il 1977, secondo "
-            "Wikipedia, le lamelle sono d'acciaio arrotolato, il pickup è "
-            "elettromagnetico e il cuscinetto è di gomma siliconica. Quello "
-            "di pelle con la schiuma sotto invecchia e smette di funzionare: "
-            "molti Pianet degli anni '60 sono rimasti muti finché non si è "
-            "tornati a produrre i ricambi."
+            "Oscillatori e filtri sono integrati Curtis, i CEM3340 e i CEM3320. "
+            "Il microprocessore fa il resto. Legge le manopole, ricorda i "
+            "programmi e genera lui gli LFO, che non sono più circuiti ma "
+            "software. Per questo le manopole possono avere una seconda vita: "
+            "con PAGE 2 quasi ogni comando del pannello ne regola un altro. C'è "
+            "anche una presa a 37 poli. Ci si attaccano il sequencer DSX e la "
+            "batteria DMX, e Oberheim vende i tre pezzi insieme come «The "
+            "System». Nella pubblicità del 1983 l'OB-8 è il più caro dei tre."
         ),
         "richiami": [
-            ("FIG. 1", "Tastiera da 61 tasti"),
-            ("FIG. 2", "Lamella accordata sotto ogni tasto"),
-            ("FIG. 3", "Cuscinetto che si stacca dalla lamella"),
+            ("FIG. 1", "8 voci, 2 oscillatori l'una"),
+            ("FIG. 2", "PAGE 2 sotto il tasto CHORD"),
+            ("FIG. 3", "120 programmi in memoria"),
         ],
         "chi_lusata": [
-            {"artista": "The Zombies", "nota": "Rod Argent su «She's Not There», 1964", "ig": None},
-            {"artista": "Beatles", "nota": "su «I Am the Walrus», 1967", "ig": None},
-            {"artista": "Bryan Ferry", "nota": "nei primi dischi dei Roxy Music, per esempio «Editions of You»", "ig": None},
+            {"artista": "Matt «Dr.» Fink (Prince and The Revolution)",
+             "nota": "il suo, secondo il catalogo dell'asta, è in «Purple Rain» (1984) e nei dischi dopo", "ig": None},
+            {"artista": "Jimmy Jam e Terry Lewis",
+             "nota": "nel 2021 mostrano a MusicRadar «il nostro OB-8 dei tempi dei Time»", "ig": None},
         ],
-        "menzioni_extra": [],
+        "menzioni_extra": [
+            {"ig": "oberheim_electronics",
+             "riga": "Dal 2019 il nome è di nuovo di Tom Oberheim: @oberheim_electronics."},
+        ],
         "aneddoto": (
-            "Il Pianet T, quello del 1977, non ha bisogno di corrente: il pickup "
-            "elettromagnetico si arrangia con la vibrazione delle lamelle. E le sue ventose di plastica, per Wikipedia, "
-            "sono state brevettate dalla NASA. Questa non l'ho trovata "
-            "in nessun'altra parte, quindi prendetela come una cosa da "
-            "verificare. Quello che dicono tutti è che a un certo punto "
-            "il Pianet è sparito dai cataloghi e il Clavinet gli è passato "
-            "davanti."
+            "Il 15 novembre 2024, a Londra, la casa d'aste Propstore mette in "
+            "vendita un OB-8. È quello di Matt Fink, per tutti Dr. Fink, il "
+            "tastierista dei Revolution di Prince. Il catalogo dice che ha "
+            "suonato in «Purple Rain» e nei tre dischi dopo, e che in tour "
+            "faceva da riserva. La stima va da 62.500 a 125.000 dollari. A "
+            "quanto sia stato battuto non l'ho trovato. Una cosa però si può "
+            "controllare da soli. Ogni tanto si legge che i synth di «1999» "
+            "sono un OB-8. Il disco è del 1982 e l'OB-8 esce nel 1983."
         ),
-        "avvertenza": "Il cuscinetto di pelle del Pianet N si sfalda con gli anni. Prima di comprarne uno, premete ogni tasto e controllate che la lamella suoni.",
+        "avvertenza": "PAGE 2 si apre premendo CHORD due volte in fretta. Se le manopole fanno cose strane, controllate di esserne usciti.",
         "foto": {
-            "file": "assets/foto/pianet/pianet.jpg",
-            "autore": "Formication (derivato: Vonvon)",
-            "licenza": "CC BY 2.0",
+            "file": "assets/foto/ob8/principale.jpg",
+            "autore": "Alison Cassidy (ritagliata)",
+            "licenza": "CC BY-SA 4.0",
             "fonte": "Wikimedia Commons",
-            "ritaglio": True,
+            "didascalia": "Un OB-8 nella sua custodia da viaggio. Il pannello è blu a righine, la sigla in alto a sinistra",
         },
-        "foto_extra": [
-            {"file": "assets/foto/pianet/combo.jpg",
-             "autore": "Docrobbie", "licenza": "CC BY-SA 3.0", "fonte": "Wikimedia Commons",
-             "ritaglio": True,
-             "didascalia": "Un Combo Pianet, prodotto dal 1972, non restaurato"},
-        ],
         "fonti": [
-            {"titolo": "«Hohner Pianet» — Wikipedia (EN): Zacharias, modelli, lamelle e cuscinetti, chi lo ha usato",
-             "url": "https://en.wikipedia.org/wiki/Hohner_Pianet", "data": "2026-10-16"},
-            {"titolo": "«Clavinet» — Wikipedia (EN): Ernst Zacharias, Hohner dal 1954, Cembalet e Pianet",
-             "url": "https://en.wikipedia.org/wiki/Clavinet", "data": "2026-10-16"},
-            {"titolo": "«She's Not There» — Wikipedia (EN): Rod Argent suona un Hohner Pianet, sessione del 22 giugno 1964",
-             "url": "https://en.wikipedia.org/wiki/She%27s_Not_There", "data": "2026-10-16"},
+            {"titolo": "Simon Lowther — Sound On Sound, settembre 1998",
+             "url": "https://www.soundonsound.com/reviews/oberheim-obx-obxa-ob8", "data": "2026-12-08"},
+            {"titolo": "Wikipedia: Oberheim OB-8",
+             "url": "https://en.wikipedia.org/wiki/Oberheim_OB-8", "data": "2026-12-08"},
+            {"titolo": "Vintage Synth Explorer",
+             "url": "https://www.vintagesynth.com/oberheim/ob-8", "data": "2026-12-08"},
+            {"titolo": "Polyphony, agosto 1983",
+             "url": "https://worldradiohistory.com/Archive-All-Audio/Polyphony/1983/Polyphony-1983-08.pdf", "data": "2026-12-08"},
+            {"titolo": "RetroSynthAds",
+             "url": "https://retrosynthads.blogspot.com/2010/10/oberheim-ob-8-synthesizer-keyboard-1983.html", "data": "2026-12-08"},
+            {"titolo": "MusicRadar, 28/10/2021",
+             "url": "https://www.musicradar.com/news/vintage-music-tech-icons-oberheim-ob-8", "data": "2026-12-08"},
+            {"titolo": "Gordon Reid — Sound On Sound, ottobre 2022",
+             "url": "https://www.soundonsound.com/reviews/oberheim-ob-x8", "data": "2026-12-08"},
+            {"titolo": "Marcus Ryle — KVR Audio, 23/03/2023",
+             "url": "https://www.kvraudio.com/news-print.php?id=57310", "data": "2026-12-08"},
+            {"titolo": "Ben Rogerson — MusicRadar, 13/05/2022",
+             "url": "https://www.musicradar.com/news/oberheim-ob-x8-synth-launched", "data": "2026-12-08"},
+            {"titolo": "MIDI Association",
+             "url": "https://midi.org/tom-oberheim-and-oberheim-electronics", "data": "2026-12-08"},
+            {"titolo": "Wikipedia: Oberheim Electronics",
+             "url": "https://en.wikipedia.org/wiki/Oberheim_Electronics", "data": "2026-12-08"},
+            {"titolo": "oberheim.com, agosto 2021",
+             "url": "https://oberheim.com/news/worldwide-rights-to-oberheim-trademark-returned-to-its-founder/", "data": "2026-12-08"},
+            {"titolo": "Ben Rogerson — MusicRadar, 14/11/2024",
+             "url": "https://www.musicradar.com/artists/lots-go-crazy-an-oberheim-ob-8-synth-from-the-purple-rain-sessions-and-the-amek-mixing-board-that-prince-used-to-record-dirty-mind-in-his-home-studio-are-both-up-for-auction", "data": "2026-12-08"},
+            {"titolo": "Marcus Schmahl — Gearnews, 15/11/2024",
+             "url": "https://www.gearnews.com/prince-auction-guitar-synth-studio", "data": "2026-12-08"},
+            {"titolo": "Daniel Griffiths — MusicRadar, 09/07/2021",
+             "url": "https://musicradar.com/news/jam-and-lewis-prince-synths", "data": "2026-12-08"},
         ],
-        "hashtags": ["#pianet", "#hohner", "#pianoelettrico", "#beatles", "#storiadellamusica"],
+        "hashtags": ["#oberheimob8", "#oberheim", "#sintetizzatore", "#prince", "#storiadellamusica"],
         "reel_battute": [
-            ("ELETTROFONI · N. 107", "«She's Not There» degli Zombies: un Pianet da casa"),
-            ("HOHNER · 1962", "Un pianoforte elettrico a lamelle, da casa, progettato da Ernst Zacharias."),
-            ("COME SUONA", "Un tasto alza il cuscinetto, la lamella vibra, un pickup la amplifica."),
-            ("IL GUAIO", "I cuscinetti invecchiano. Molti Pianet anni '60 sono rimasti muti."),
-            ("1964", "Rod Argent lo suona su «She's Not There» degli Zombies."),
+            ("ELETTROFONI · N. 103", "Questo synth del 1983 ha un secondo pannello che non si vede"),
+            ("OBERHEIM OB-8 · 1983", "L'Oberheim OB-8 ha 8 voci analogiche e costa 4.395 dollari."),
+            ("PAGE 2", "Premi due volte il tasto CHORD e le manopole dell'OB-8 cambiano mestiere."),
+            ("I PRIMI ESEMPLARI", "Sui primi OB-8 quelle funzioni nascoste non sono scritte sul pannello."),
+            ("LONDRA · 2024", "Nel 2024 l'OB-8 di Dr. Fink, tastierista di Prince, va all'asta a Londra."),
         ],
-        "reel_cta": "Mandalo a chi canta «She's Not There» in macchina",
+        "reel_cta": "Mandalo a chi mette «Purple Rain» a ogni festa",
+        "reel_audio": {
+            # «arp 04.wav»: 45 s dell'anteprima hq da 3,25 s (i primi 3,3 s
+            # sono muti), dissolvenza di 1,5 s in coda. È il tratto che
+            # l'autore chiama «base version (no effects)»; le variazioni col
+            # riverbero Lexicon vengono dopo. MISURATA il 08/12/2026: -23,2
+            # LUFS, LRA 1,8, nessun silenzio; dal telefono (passa-alto a 300
+            # Hz) -27,0, cioè 4 dB sotto: si sente. Non ascoltata da un
+            # orecchio: è l'arpeggiatore che gira su un accordo col filtro che
+            # si muove, nessuna melodia. Riserve dello stesso autore: 115358
+            # (3:54), 115359, 115360; di Analogist (CC0): 453055, accordi col
+            # filtro, 89 s senza pause.
+            "file": "assets/audio/ob8/registrazione.mp3", "inizio": 0,
+            "autore": "ac.verbeck", "licenza": "CC BY 3.0",
+            "fonte": "Freesound",
+            "url": "https://freesound.org/people/ac.verbeck/sounds/115361/",
+            "cosa": "l'arpeggiatore di un OB-8 vero col filtro che si apre e si chiude, registrato nel 1996 dall'uscita della macchina, senza effetti; estratto",
+        },
         "verificata": True,
     },
     # ---------------------------------------------------------------- 107
@@ -16873,6 +16841,716 @@ SCHEDE = [
     # - Michael Allen Harrison col VFX-SD: solo la foto di Commons.
 
 
+    # ---------------------------------------------------------------- 104
+    # Prima scheda dopo il 1988 (decisione del proprietario, 16/10/2026:
+    # «fino a oggi, Auto-Tune sì, una su quattro va bene»), messa avanti
+    # in coda su sua richiesta. Fatti con due fonti indipendenti; SCARTATI
+    # perché a fonte singola: prezzo di lancio, anno dell'ATR-1 (solo Sound
+    # On Sound), «un milione di moltiplicazioni ridotte a quattro», il
+    # produttore pagato 60.000 dollari, l'esempio di Eiffel 65 (era un
+    # harmonizer MIDI, non Auto-Tune), Radiohead (solo The Wire).
+    # Controverso e quindi taciuto: chi volle la velocità zero (Hildebrand
+    # «per gioco» secondo Priceonomics, il marketing secondo Ironic Sans).
+    # Nessuna registrazione libera dimostrabile di Auto-Tune VERO su
+    # Commons o Freesound: il reel usa la sigla.
+    {
+        "slug": "autotune",
+        "numero": 104,
+        "serie": "GLI EFFETTI",
+        "strumento": "Antares Auto-Tune",
+        "anno": "1997",
+        "luogo": "Scotts Valley, California",
+        "costruttore": "Antares Audio Technologies",
+        "specifiche": [
+            ("ANNO", "1997"),
+            ("COSTRUTTORE", "Antares"),
+            ("PRINCIPIO", "Autocorrelazione"),
+            ("FORMATO", "Plug-in per Pro Tools"),
+        ],
+        "gancio": "L'ha inventato un ingegnere che cercava il petrolio nei dati sismici",
+        "sottotitolo": "Doveva aggiustare le stonature senza farsi sentire. Lo conosciamo tutti per la volta che si è fatto sentire.",
+        "la_macchina": "Nel 1997 Auto-Tune è un programma, un plug-in per Pro Tools. Ascolta una voce, capisce che nota sta cantando e la sposta sulla più vicina della scala che gli avete indicato. Se la nota è già giusta la lascia stare. Prima, per avere una voce intonata, in studio si registravano decine di prese e si montavano i pezzi buoni. Da qui in poi si può tenere la prima, che spesso è la migliore. Secondo me è la macchina più odiata di tutto il catalogo, e anche quella che si sente di più alla radio.",
+        "inventore_nome": "Andy Hildebrand",
+        "inventore": "Harold «Andy» Hildebrand da ragazzo suona il flauto da professionista, poi nel 1976 prende un dottorato in ingegneria elettrica all'Università dell'Illinois. Va alla Exxon a leggere i dati sismici, cioè a capire dove trivellare, e per farlo usa l'autocorrelazione, una formula che trova il punto in cui un segnale si ripete. Verso i 40 anni smette con il petrolio e nel 1989 va a studiare composizione alla Rice di Houston. Nel 1990 fonda Jupiter Systems, che diventerà Antares. Il primo prodotto è un campionatore software, Infinity.",
+        "come_funziona": "La voce è un'onda che si ripete, e il tempo di una ripetizione è la nota. Auto-Tune lo misura con la stessa autocorrelazione dei dati sismici, lo confronta con la nota giusta e ricampiona l'onda quel tanto che basta. Si pensava che quel calcolo fosse troppo pesante per farlo mentre uno canta: Hildebrand ne ha tagliato quasi tutto. Poi c'è una manopola, Retune Speed, che decide quanto in fretta la nota viene spinta al suo posto. Lenta, non la sentite. A zero la nota salta di colpo da un gradino all'altro senza scivolare, e la voce diventa un robot.",
+        "richiami": [
+            ("FIG. 1", "Trova la nota (autocorrelazione)"),
+            ("FIG. 2", "La sposta sulla scala scelta"),
+            ("FIG. 3", "Retune Speed a zero: il robot"),
+        ],
+        "chi_lusata": [
+            {"artista": "Cher", "nota": "«Believe» (1998), da cui il nome «Cher effect»", "ig": None},
+            {"artista": "T-Pain", "nota": "«Rappa Ternt Sanga» (2005), e da lì il suo marchio", "ig": "tpain"},
+            {"artista": "Kanye West", "nota": "«808s & Heartbreak» (2008), quasi tutto cantato così", "ig": None},
+            {"artista": "Daft Punk", "nota": "la voce di Romanthony in «One More Time» (2000)", "ig": None},
+        ],
+        "menzioni_extra": [
+            {"ig": "autotune",
+             "riga": "Antares lo vende ancora, e il suo account si chiama come lui: @autotune."},
+        ],
+        "aneddoto": "A metà anni '90, a pranzo durante il NAMM, Hildebrand chiede agli amici cosa ci sarebbe ancora da inventare. Una donna risponde scherzando: una scatola che mi faccia cantare intonata. Nel 1998 Mark Taylor e Brian Rawling producono «Believe» di Cher e sulla sua voce mettono la Retune Speed a zero. La casa discografica vuole togliere quell'effetto, e Cher risponde che si cambia solo passando sul suo cadavere. A Sound On Sound, nel 1999, i produttori raccontano che è un pedale, un DigiTech Talker. Il disco va al primo posto nel Regno Unito e in America.",
+        "avvertenza": "Retune Speed a zero non corregge la voce: la trasforma. L'inventore pensava che nessuno sano di mente l'avrebbe girata fin lì.",
+        "da_ascoltare": {"brano": "Believe", "artista": "Cher",
+                          "anno": "1998",
+                          "cosa": "Nelle strofe la voce salta da una nota all'altra senza scivolare. È Auto-Tune con la Retune Speed a zero."},
+        "foto": {
+            "file": "assets/foto/autotune/principale.jpg",
+            "autore": "Georges Seguin (Okki), ritagliata",
+            "licenza": "CC BY-SA 3.0",
+            "fonte": "Wikimedia Commons",
+            "didascalia": "Un Antares AVP-1 in un rack da concerto: Auto-Tune sta qui dentro",
+        },
+        # Non esiste un'altra foto libera di hardware Antares: questa è un
+        # ritaglio verticale della stessa, sul logo e sul display, che nel
+        # reel riempie lo schermo invece di stare in una fascia.
+        "foto_extra": [
+            {"file": "assets/foto/autotune/display.jpg",
+             "autore": "Georges Seguin (Okki), ritagliata", "licenza": "CC BY-SA 3.0",
+             "fonte": "Wikimedia Commons", "posizione": "center",
+             "didascalia": "Il display dell'AVP-1, «antares vocal producer»"},
+        ],
+        "fonti": [
+            {"titolo": "«Instrumental Instruments: Auto-Tune» — RBMA Daily, 2017",
+             "url": "https://daily.redbullmusicacademy.com/2017/09/instrumental-instruments-auto-tune", "data": "2026-10-16"},
+            {"titolo": "«The Inventor of Auto-Tune» — Priceonomics",
+             "url": "https://priceonomics.com/the-inventor-of-auto-tune/", "data": "2026-10-16"},
+            {"titolo": "«Auto-Tune: Why Pop Music Sounds Perfect» — Time, 2009",
+             "url": "https://time.com/archive/6687593/auto-tune-why-pop-music-sounds-perfect/", "data": "2026-10-16"},
+            {"titolo": "Hildebrand fra gli ex studenti — ECE Illinois, 2016",
+             "url": "https://ece.illinois.edu/news/alumni-news/field-report/4430", "data": "2026-10-16"},
+            {"titolo": "«From Rocks to Rock» — AAPG Explorer, 2012",
+             "url": "https://www.aapg.org/news-and-media/details/explorer/articleid/2104/from-rocks-to-rock-his-ideas-sound-good", "data": "2026-10-16"},
+            {"titolo": "Il Grammy tecnico 2023 a Hildebrand — Grammy.com",
+             "url": "https://www.grammy.com/news/dr-andy-hildebrand-honored-recording-academy-special-merit-award", "data": "2026-10-16"},
+            {"titolo": "Brevetto US 5.973.252 — Google Patents",
+             "url": "https://patents.google.com/patent/US5973252A/en", "data": "2026-10-16"},
+            {"titolo": "«Recording Cher's 'Believe'» — Sound On Sound, febbraio 1999",
+             "url": "https://www.soundonsound.com/techniques/recording-cher-believe", "data": "2026-10-16"},
+            {"titolo": "«Antares Auto-tune» — Sound On Sound, agosto 2000",
+             "url": "https://www.soundonsound.com/reviews/antares-auto-tune", "data": "2026-10-16"},
+            {"titolo": "«Believe» e il ritorno di Cher — Mental Floss",
+             "url": "https://www.mentalfloss.com/posts/cher-believe-1990s-music-comeback", "data": "2026-10-16"},
+            {"titolo": "«Believe» 25 anni dopo — NPR, 2023",
+             "url": "https://www.cfpublic.org/2023-10-19/25-years-ago-cher-released-a-song-that-would-change-the-sound-of-pop-music", "data": "2026-10-16"},
+            {"titolo": "«808s & Heartbreak» — Spin, 2008",
+             "url": "https://www.spinmagazine.com/2008/11/album-review-kanye-wests-808s-and-heartbreak/", "data": "2026-10-16"},
+            {"titolo": "«Antares AVP-1» — Sound On Sound, 2002",
+             "url": "https://www.soundonsound.com/reviews/antares-avp1", "data": "2026-10-16"},
+            {"titolo": "«Discovery» 20 anni dopo — Grammy.com",
+             "url": "https://grammy.com/news/record-daft-punk-discovery-album-20-year-anniversary", "data": "2026-10-16"},
+        ],
+        "hashtags": ["#autotune", "#antares", "#effettiaudio", "#cher", "#storiadellamusica"],
+        "reel_battute": [
+            ("ELETTROFONI · N. 104", "La voce robot di Cher nasce da chi cercava il petrolio"),
+            ("EXXON · ANNI '70", "Andy Hildebrand legge i dati sismici con una formula, l'autocorrelazione."),
+            ("NAMM · ANNI '90", "A pranzo una donna gli chiede una scatola per cantare intonata."),
+            ("ANTARES · 1997", "Auto-Tune nasce dalla formula del petrolio, usata sulla voce."),
+            ("CHER · 1998", "In «Believe» la correzione è a zero: la voce salta di nota in nota."),
+        ],
+        "reel_cta": 'Mandalo a chi stona e dà la colpa al microfono',
+        "verificata": True,
+    },
+    {
+        "slug": "lowrey",
+        "numero": 105,
+        "serie": "GLI ORGANI",
+        "strumento": "Lowrey DSO",
+        "anno": "1965",
+        "luogo": "Chicago, USA",
+        "costruttore": "Lowrey Organ Company",
+        "specifiche": [
+            ("PRIMO ORGANO", "1955"),
+            ("MODELLO DSO", "1965"),
+            ("MANUALI", "2 + pedaliera"),
+            ("GENERAZIONE", "valvole"),
+        ],
+        "gancio": "L'organo da salotto americano, e le otto note che aprono «Lucy in the Sky with Diamonds»",
+        "sottotitolo": "Lowrey costruiva organi per le case, non per i palchi, e non ha mai avuto una ruota fonica: tutto elettronico dal primo giorno.",
+        "la_macchina": (
+            "Un mobile di legno con due tastiere, la pedaliera sotto e il leggio "
+            "sopra, fatto per stare in un soggiorno americano. I registri sono "
+            "tabulatori bianchi e rossi a sinistra di ogni manuale, con sopra "
+            "scritto il nome dello strumento da imitare. Negli anni Sessanta e "
+            "Settanta Lowrey era il più grande costruttore di organi elettronici "
+            "del mondo, e li vendeva a gente che non sapeva suonare: c'era "
+            "l'accompagnamento automatico, e dal 1968 anche i ritmi. "
+            "All'esemplare in copertina qualcuno ha avvitato sotto la tastiera una "
+            "scatola di ritmi comprata a parte, che non è roba Lowrey."
+        ),
+        "inventore_nome": "Frederick Lowrey",
+        "inventore": (
+            "Lowrey era un industriale di Chicago, non un musicista. La ditta "
+            "parte da un'idea pratica: si attacca al pianoforte di casa un "
+            "aggeggio che gli aggiunge i registri d'organo su 60 note e lo lascia "
+            "pianoforte. Si chiama Organo, esce nel 1949 e serve a contendere a "
+            "Hammond il mercato del Solovox. Il primo organo vero arriva nel "
+            "1955, il Model S Berkshire. La differenza con Hammond sta alla "
+            "radice e non cambierà mai: in un Hammond il suono lo fanno delle "
+            "ruote dentate che girano davanti a delle calamite, in un Lowrey non "
+            "si muove niente."
+        ),
+        "come_funziona": (
+            "Oscillatori a valvola e divisori, e i tabulatori aprono filtri che "
+            "colorano quello che esce: flauto, oboe, clarinetto, arpa. Il punto è "
+            "che potete tenerne premuti quattro insieme. Nessuno dei quattro "
+            "somiglia davvero allo strumento che ha scritto sopra, e quattro "
+            "imitazioni mediocri sovrapposte danno un timbro che in natura non "
+            "esiste. Un organo da casa fa male il mestiere che dichiara, e "
+            "proprio per questo ne ha trovato un altro. Se ne provate uno, non "
+            "cercate il flauto: provate ad aprirne quattro a caso."
+        ),
+        "richiami": [
+            ("FIG. 1", "2 manuali e pedaliera"),
+            ("FIG. 2", "Tabulatori dei registri"),
+            ("FIG. 3", "Ritmi automatici, dal 1968"),
+        ],
+        "chi_lusata": [
+            {"artista": "Paul McCartney", "nota": "l'introduzione di «Lucy in the Sky with Diamonds» (1967)", "ig": None},
+            {"artista": "I Beatles", "nota": "e ancora un Lowrey su «Being for the Benefit of Mr. Kite!», stesso disco", "ig": None},
+        ],
+        "menzioni_extra": [],
+        "da_ascoltare": {"brano": "Lucy in the Sky with Diamonds", "artista": "The Beatles", "anno": "1967",
+                         "cosa": "Le prime otto note. Non è un clavicembalo: è un organo da salotto con quattro registri aperti tutti insieme."},
+        "aneddoto": (
+            "Il 1° marzo 1967 McCartney si mette al Lowrey che stava ad Abbey "
+            "Road e cerca il suono per l'attacco del pezzo. Non ne apre uno, ne "
+            "apre quattro: clavicembalo, vibrafono, carillon e chitarra. Quelle "
+            "otto note le riconoscono tutti e quasi nessuno sa che escono da un "
+            "mobile che si comprava a rate, con l'accompagnamento automatico "
+            "incluso e il leggio di legno sopra. Se ne trovate uno in un "
+            "mercatino, i tabulatori ci sono ancora e si chiamano ancora così."
+        ),
+        "avvertenza": "Dentro ci sono valvole e un alimentatore vecchio di sessant'anni. Un DSO rimasto in cantina non si accende e basta: prima i condensatori.",
+        "foto": {
+            "file": "assets/foto/lowrey/principale.jpg",
+            "autore": "Human-potato hybrid",
+            "licenza": "CC BY-SA 4.0",
+            "fonte": "Wikimedia Commons",
+        },
+        "foto_extra": [
+            {"file": "assets/foto/lowrey/acceso.jpg",
+             "autore": "Brokephotography7D", "licenza": "CC BY-SA 4.0", "fonte": "Wikimedia Commons",
+             "didascalia": "Un Lowrey Citation acceso: i tabulatori colorati sono i registri"},
+            {"file": "assets/foto/lowrey/c500.jpg",
+             "autore": "Emily Harrison", "licenza": "CC BY-SA 2.0", "fonte": "Wikimedia Commons",
+             "didascalia": "Un modello del 1977: mobile, panca, pedaliera"},
+        ],
+        "fonti": [
+            {"titolo": "«Lowrey organ» — Wikipedia (EN)",
+             "url": "https://en.wikipedia.org/wiki/Lowrey_organ", "data": "2026-10-05"},
+            {"titolo": "«Lucy In The Sky With Diamonds» — The Beatles Bible: il Lowrey DSO-1 Heritage Deluxe e i quattro registri aperti insieme",
+             "url": "https://www.beatlesbible.com/songs/lucy-in-the-sky-with-diamonds/", "data": "2026-10-05"},
+            {"titolo": "«Lucy in the Sky with Diamonds» — Wikipedia (EN)",
+             "url": "https://en.wikipedia.org/wiki/Lucy_in_the_Sky_with_Diamonds", "data": "2026-10-05"},
+        ],
+        "hashtags": ["#lowreyorgan", "#lowrey", "#organo", "#beatles", "#storiadellamusica"],
+        "reel_battute": [
+            ("ELETTROFONI · N. 105", "Quel clavicembalo dei Beatles è un organo da salotto"),
+            ("ABBEY ROAD · 1° MARZO 1967", "McCartney cerca l'attacco di «Lucy in the Sky with Diamonds»."),
+            ("LOWREY DSO · CHICAGO", "Il Lowrey si compra a rate, accompagnamento automatico incluso."),
+            ("4 REGISTRI INSIEME", "McCartney ne apre 4: clavicembalo, vibrafono, carillon e chitarra."),
+            ("LE PRIME 8 NOTE", "4 imitazioni mediocri sommate: un timbro che in natura non esiste."),
+        ],
+        "reel_cta": 'Mandalo a chi giurava che era un clavicembalo',
+        "verificata": True,
+    },
+    {
+        "slug": "wasp",
+        "numero": 106,
+        "serie": "I SINTETIZZATORI",
+        "strumento": "EDP Wasp",
+        "anno": "1978",
+        "luogo": "Inghilterra",
+        "costruttore": "Electronic Dream Plant",
+        "specifiche": [
+            ("USCITA", "1978"),
+            ("PREZZO", "199 £"),
+            ("TASTIERA", "stampata, 2 ottave"),
+            ("FILTRO", "CMOS, 12 dB"),
+        ],
+        "gancio": "La tastiera è un adesivo. Sotto ci sono piastrine di rame, e tutto costava 199 sterline",
+        "sottotitolo": "Nero e giallo come l'insetto, con l'altoparlante dentro e le pile: due inglesi tagliano tutto quello che non è il suono.",
+        "la_macchina": (
+            "Una scatola di plastica nera e gialla, grande come un libro grosso. "
+            "Dove dovrebbe esserci la tastiera c'è un adesivo di vinile "
+            "serigrafato e sotto l'adesivo delle piastrine di rame piatte: si "
+            "suona toccando il disegno dei tasti, che sono due ottave. Dentro ci "
+            "stanno due oscillatori digitali, due inviluppi, un filtro "
+            "commutabile, un altoparlante da 4 pollici per 2 e il posto per sei "
+            "pile mezza torcia. Sul pannello, in basso a destra, c'è scritto "
+            "Electronic Dream Plant Limited, England."
+        ),
+        "inventore_nome": "Adrian Wagner e Chris Huggett",
+        "inventore": (
+            "Wagner faceva il musicista, Huggett progettava elettronica. Nel 1977 "
+            "aprono la ditta con 10.000 sterline prestate da un negozio di "
+            "strumenti di Londra e decidono una cosa sola, tagliare tutto quello "
+            "che non è il suono. Via la tastiera meccanica, via il mobile, via le "
+            "rifiniture. Huggett costruisce gli oscillatori con logica TTL, che è "
+            "roba da computer e non da sintetizzatori, e grazie a quella restano "
+            "accordati meglio di tanti analogici dell'epoca. È lo stesso uomo "
+            "che pochi anni dopo progetterà l'OSCar."
+        ),
+        "come_funziona": (
+            "Due oscillatori digitali e un filtro analogico fatto con chip CMOS, "
+            "cioè componenti logici messi a fare un mestiere per cui non erano "
+            "nati. Il filtro taglia 12 dB per ottava e si commuta fra passa-basso, "
+            "passa-banda e passa-alto; il passa-banda è quello che dà al Wasp il "
+            "suono stretto e nasale da cui lo riconoscete. Due prese DIN a 7 poli "
+            "sul fianco si chiamano LINK e servono a collegarne due fra loro, "
+            "anni prima che esistesse il MIDI. La tastiera stampata non ha né "
+            "dinamica né corsa: o tocchi o non tocchi."
+        ),
+        "richiami": [
+            ("FIG. 1", "Tastiera a piastrine di rame"),
+            ("FIG. 2", "2 oscillatori digitali"),
+            ("FIG. 3", "Prese LINK, prima del MIDI"),
+        ],
+        "chi_lusata": [
+            {"artista": "Robert Rental e Thomas Leer", "nota": "due Wasp per tastiere e percussioni su «The Bridge» (1979)", "ig": None},
+            {"artista": "Chris Carter", "nota": "dei Throbbing Gristle: ne comprò uno dopo aver sentito «The Bridge»", "ig": None},
+            {"artista": "Dave Stewart", "nota": "degli Eurythmics, registrava col microfono davanti all'altoparlante interno", "ig": None},
+        ],
+        "menzioni_extra": [],
+        "da_ascoltare": {"brano": "The Bridge", "artista": "Robert Rental e Thomas Leer", "anno": "1979",
+                         "cosa": "Le tastiere e buona parte delle percussioni escono da due Wasp, non da una batteria elettronica."},
+        "aneddoto": (
+            "Gerald Casale dei Devo raccontava che col sudore delle dita il Wasp "
+            "si metteva a suonare da solo: le piastrine sotto l'adesivo leggono "
+            "il contatto, e il sudore è un contatto. La ditta non è durata molto "
+            "di più. Nel 1980 Electronic Dream Plant fallisce, schiacciata dai "
+            "debiti coi fornitori, e chiude nel 1982. Dell'ultimo modello, il "
+            "Wasp Deluxe con la tastiera vera, ne erano usciti circa 80. Wagner "
+            "prova ad andare avanti da solo con un marchio chiamato Wasp "
+            "Synthesizers e non arriva all'anno."
+        ),
+        "avvertenza": "La tastiera è un adesivo su piastrine di rame. Non si gratta e non si pulisce con l'alcol: sotto non c'è un contatto di ricambio.",
+        "foto": {
+            "file": "assets/foto/wasp/principale.jpg",
+            "autore": "R. Bartz",
+            "licenza": "CC BY-SA 2.5",
+            "fonte": "Wikimedia Commons",
+            "ritaglio": True,
+        },
+        "foto_extra": [
+            {"file": "assets/foto/wasp/pannello.jpg",
+             "autore": "Julian Fincham", "licenza": "CC BY-SA 3.0", "fonte": "Wikimedia Commons",
+             "didascalia": "Il pannello giallo su nero, e i tasti che sono solo disegnati"},
+            {"file": "assets/foto/wasp/deluxe.jpg",
+             "autore": "Julian Fincham", "licenza": "CC BY-SA 3.0", "fonte": "Wikimedia Commons",
+             "didascalia": "Il Wasp Deluxe, l'ultimo modello: qui la tastiera è vera"},
+        ],
+        "fonti": [
+            {"titolo": "«Electronic Dream Plant» — Wikipedia (EN)",
+             "url": "https://en.wikipedia.org/wiki/Electronic_Dream_Plant", "data": "2026-10-05"},
+            {"titolo": "«EDP Wasp» — Sound On Sound: altoparlante, pile, prese LINK e «The Bridge» di Rental e Leer",
+             "url": "https://www.soundonsound.com/reviews/edp-wasp", "data": "2026-10-05"},
+        ],
+        "hashtags": ["#edpwasp", "#edp", "#sintetizzatore", "#eurythmics", "#storiadellamusica"],
+        "reel_battute": [
+            ("ELETTROFONI · N. 106", "Casale dei Devo: col sudore delle dita suona da solo"),
+            ("1977 · 10.000 STERLINE", "Wagner suona, Huggett progetta. Presta i soldi un negozio di Londra."),
+            ("1978 · 199 STERLINE", "Il Wasp taglia tutto: al posto dei tasti, un adesivo sopra il rame."),
+            ("GERALD CASALE · DEVO", "Le piastrine leggono il contatto, e il sudore è un contatto."),
+            ("ELECTRONIC DREAM PLANT", "Anche la ditta dura poco: nel 1980 fallisce, schiacciata dai debiti."),
+        ],
+        "reel_cta": 'Mandalo a chi ha sempre le mani sudate',
+        "verificata": True,
+    },
+    {
+        "slug": "elkarhapsody",
+        "numero": 107,
+        "serie": "GLI ORGANI",
+        "strumento": "Elka Rhapsody 490",
+        "anno": "1975 circa",
+        "luogo": "Italia",
+        "costruttore": "Elka",
+        "specifiche": [
+            ("PRODUZIONE", "1972-80?"),
+            ("TASTI", "49"),
+            ("SUONI", "2"),
+            ("COMANDI", "4"),
+        ],
+        "gancio": "Due pulsanti e due manopole. Non c'è nient'altro da toccare, e non serve",
+        "sottotitolo": "Una string machine italiana con quattro comandi in tutto: violoncello, archi, quanto dura la nota, quanto forte.",
+        "la_macchina": (
+            "Un parallelepipedo nero su gambe, 49 tasti, e a sinistra un "
+            "pannellino grande come una mano. Sopra ci sono due pulsanti, "
+            "VIOLONCELLO e STRINGS, e due manopole, SUSTAIN e VOLUME. Fine. "
+            "Niente filtro da aprire, niente inviluppo da regolare, niente "
+            "memorie da salvare. Si sceglie il registro basso o quello alto o "
+            "tutti e due, si decide quanto le note restano appese dopo che hai "
+            "tolto il dito, e si suona. La sorella maggiore, la 610, ha 61 tasti "
+            "e quattro suoni."
+        ),
+        "inventore_nome": "Elka",
+        "inventore": (
+            "Elka era un costruttore italiano di organi e strumenti elettronici, "
+            "e la Rhapsody è il prodotto con cui esce dai confini. In mezza "
+            "Europa non si chiamava nemmeno Rhapsody: fuori dall'Italia la "
+            "vendeva la tedesca Hohner col proprio marchio, bianca invece che "
+            "nera, e sopra c'era scritto StringVox. All'epoca lo facevano tutti e "
+            "serviva ad avere una rete di negozi senza costruirsela. Spiega anche "
+            "perché certe macchine di quegli anni sembrano due modelli diversi e "
+            "sono lo stesso identico strumento."
+        ),
+        "come_funziona": (
+            "Lavora come un organo, non come un sintetizzatore. In cima c'è un "
+            "oscillatore solo che fa le dodici note più acute, e una catena di "
+            "divisori le porta giù di ottava in ottava, quindi potete premere "
+            "tutti e 49 i tasti insieme e suonano tutti. Ogni tasto ha poi la sua "
+            "scheda, che gli dà forma e inviluppo, e il filtraggio cambia man "
+            "mano che si sale lungo la tastiera. Sopra a tutto c'è il coro, che "
+            "sdoppia il segnale e lo stona appena. È quello, più che le forme "
+            "d'onda, a far sembrare archi una cosa che archi non è."
+        ),
+        "richiami": [
+            ("FIG. 1", "Oscillatore unico e divisori"),
+            ("FIG. 2", "2 registri: violoncello e archi"),
+            ("FIG. 3", "4 comandi in tutto"),
+        ],
+        "chi_lusata": [
+            {"artista": "Christopher Franke", "nota": "dei Tangerine Dream: in concerto dal 1975 ai primi anni Ottanta", "ig": None},
+            {"artista": "Peter Baumann", "nota": "sempre Tangerine Dream, nel 1976 e nel 1977", "ig": None},
+            {"artista": "Klaus Schulze", "nota": "per un paio di tournée a metà anni Settanta", "ig": None},
+            {"artista": "Tony Banks", "nota": "dei Genesis", "ig": None},
+        ],
+        "menzioni_extra": [],
+        "aneddoto": (
+            "Non si riesce a stabilire di che anno sia. Wikipedia dice che la "
+            "produzione comincia nel 1974. Il museo svizzero degli strumenti "
+            "elettronici, che ne ha una in vetrina, scrive 1972. Till Kopper, che "
+            "ripara queste macchine da decenni e tiene una delle schede tecniche "
+            "più consultate, scrive 1975. Tre fonti serie, tre anni diversi, e "
+            "nessun ufficio a cui telefonare per chiedere. Succede spesso con "
+            "l'elettronica musicale italiana di quegli anni, e ogni volta mi "
+            "dispiace: le macchine sono rimaste, la memoria di chi le ha fatte no."
+        ),
+        "avvertenza": "I comandi sono quattro e nessuno dei quattro è un filtro. Il timbro non si corregge, si prende: ascoltatela prima di comprarla.",
+        "foto": {
+            "file": "assets/foto/elkarhapsody/principale.jpg",
+            "autore": "Alison Cassidy",
+            "licenza": "CC BY-SA 4.0",
+            "fonte": "Wikimedia Commons",
+            "ritaglio": True,
+        },
+        "foto_extra": [
+            {"file": "assets/foto/elkarhapsody/r610.jpg",
+             "autore": "Dominik Müller", "licenza": "CC BY-SA 3.0", "fonte": "Wikimedia Commons",
+             "didascalia": "La sorella maggiore, la 610, appoggiata su un Rhodes"},
+        ],
+        "fonti": [
+            {"titolo": "«Elka Rhapsody» — Wikipedia (EN): produzione 1974-1980, i due modelli e i loro registri",
+             "url": "https://en.wikipedia.org/wiki/Elka_Rhapsody", "data": "2026-10-05"},
+            {"titolo": "«Elka Rhapsody 490» — SMEM, museo svizzero degli strumenti elettronici: datazione 1972-1980 e il marchio Hohner StringVox",
+             "url": "https://www.smemmusic.ch/en/elka-rhapsody-490-analog-string-synthesizer", "data": "2026-10-05"},
+            {"titolo": "«ELKA Rhapsody 610» — Till Kopper: datazione 1975-1980, i divisori, e chi la usava dal vivo",
+             "url": "http://www.till-kopper.de/elka.html", "data": "2026-10-05"},
+        ],
+        "hashtags": ["#elkarhapsody", "#elka", "#stringmachine", "#genesis", "#storiadellamusica"],
+        "reel_battute": [
+            ("ELETTROFONI · N. 107", "I Tangerine Dream la suonano. Nessuno sa quando è nata"),
+            ("ELKA · ITALIA", "È la Elka Rhapsody 490: 49 tasti e 4 comandi in tutto."),
+            ("TRE FONTI, TRE ANNI", "Wikipedia dice 1974, un museo svizzero 1972, chi le ripara 1975."),
+            ("HOHNER STRINGVOX", "All'estero la vende la tedesca Hohner, bianca e col nome StringVox."),
+            ("GENESIS · KLAUS SCHULZE", "Ci suonano Tony Banks dei Genesis e Klaus Schulze."),
+        ],
+        "reel_cta": 'Mandalo a chi si addormenta coi Tangerine Dream',
+        "verificata": True,
+    },
+    {
+        "slug": "taurus",
+        "numero": 108,
+        "serie": "I SINTETIZZATORI",
+        "strumento": "Moog Taurus",
+        "anno": "1975",
+        "luogo": "Stati Uniti",
+        "costruttore": "Moog Music",
+        "specifiche": [
+            ("PRODUZIONE", "1975-81"),
+            ("PEDALI", "13"),
+            ("OSCILLATORI", "2"),
+            ("FILTRO", "24 dB/ott."),
+        ],
+        "gancio": "Un sintetizzatore senza tastiera. Si suona con i piedi, e doveva essere solo un pezzo di un sistema più grande",
+        "sottotitolo": "13 pedali di legno e plastica, due slider da muovere con la scarpa e una sola nota alla volta.",
+        "la_macchina": (
+            "Una pedaliera con sopra un pannello nero. I pedali sono 13, "
+            "cioè le note di un'ottava più una. A sinistra lo slider LOUDNESS, "
+            "a destra FILTER: li spostate col piede mentre suonate. Sul "
+            "pannello 7 pulsanti, quattro per scegliere il suono (VARIABLE, "
+            "TAURUS, TUBA, BASS, e uno è quello che programmate voi) e tre "
+            "che si chiamano GLIDE, DECAY e OCTAVE. Dentro, due oscillatori e "
+            "un filtro da 24 dB per ottava. Una nota sola per volta, quindi "
+            "niente accordi."
+        ),
+        "inventore_nome": "Moog Music",
+        "inventore": (
+            "La Taurus doveva essere il terzo pezzo di un sistema chiamato "
+            "Constellation, con altre due macchine a tastiera, Apollo e Lyra. "
+            "Il sistema non è mai uscito. Secondo Wikipedia ne è stata usata una "
+            "versione su Brain Salad Surgery di Emerson, Lake & Palmer, nel "
+            "1973. L'Apollo diventa poi la Polymoog, che sta in un'altra scheda, "
+            "e la pedaliera esce da sola, con un nome da toro. Anche sull'anno "
+            "le fonti non vanno d'accordo: 1975 per quasi tutte, 1976 per una."
+        ),
+        "come_funziona": (
+            "Ogni pedale chiude un contatto e manda una tensione diversa, e "
+            "quella tensione dice agli oscillatori quale nota fare. Non c'è "
+            "niente di digitale. I due oscillatori fanno onde diverse a seconda "
+            "della fonte: Vintage Synth Explorer scrive quadra e dente di "
+            "sega, Wikipedia un solo dente di sega distorto, e io non so dire "
+            "chi ha ragione. Poi c'è il filtro, con taglio, contorno e "
+            "risonanza, e un amplificatore controllato in tensione che decide "
+            "il volume."
+        ),
+        "richiami": [
+            ("FIG. 1", "13 pedali, 2 oscillatori"),
+            ("FIG. 2", "LOUDNESS e FILTER sotto il piede"),
+            ("FIG. 3", "Taurus III del 2010, con display"),
+        ],
+        "chi_lusata": [
+            {"artista": "Mike Rutherford", "nota": "dei Genesis: ha messo da parte le sue vecchie pedaliere Dewtron", "ig": None},
+            {"artista": "Geddy Lee", "nota": "dei Rush, fra i nomi che le fonti fanno per primi", "ig": None},
+        ],
+        "menzioni_extra": [],
+        "aneddoto": (
+            "La Taurus I esce di produzione nel 1981 e la sostituisce la II, con "
+            "18 pedali invece di 13 e in più un'onda a impulso. Poi il silenzio "
+            "per quasi trent'anni. Nel 2010 Moog rimette in produzione la III, "
+            "e il suo capo dice che la farà solo se ne arrivano 250 ordini. "
+            "Arrivano, e ne escono in tutto 1.000, con 52 memorie e un display "
+            "che sulla vecchia nemmeno si immaginava. Chi ne ha una della prima "
+            "serie, secondo me, la tenga dove si vede."
+        ),
+        "avvertenza": "Una nota alla volta, e due slider da muovere con la scarpa. Se pensavate di suonarci un accordo, cercate un altro strumento.",
+        "foto": {
+            "file": "assets/foto/taurus/principale.jpg",
+            "autore": "glacial23",
+            "licenza": "CC BY-SA 2.0",
+            "fonte": "Wikimedia Commons",
+            "ritaglio": True,
+        },
+        "foto_extra": [
+            {"file": "assets/foto/taurus/pedali3.jpg",
+             "autore": "glacial23", "licenza": "CC BY-SA 2.0", "fonte": "Wikimedia Commons",
+             "didascalia": "La Taurus III del 2010: più comandi, e sopra un display"},
+        ],
+        "fonti": [
+            {"titolo": "«Moog Taurus» — Wikipedia (EN): modelli, pedali, oscillatori, Constellation, la serie del 2010",
+             "url": "https://en.wikipedia.org/wiki/Moog_Taurus", "data": "2026-10-13"},
+            {"titolo": "«Moog Taurus I» — Vintage Synth Explorer: 13 pedali, 2 oscillatori, filtro, slider, memorie",
+             "url": "https://www.vintagesynth.com/moog/taurus-i", "data": "2026-10-13"},
+            {"titolo": "«Moog Model 205A Taurus Bass Pedal Synthesizer» — SMEM, museo svizzero degli strumenti elettronici",
+             "url": "https://www.smemmusic.ch/fr/node/1972", "data": "2026-10-13"},
+        ],
+        "hashtags": ["#moogtaurus", "#moog", "#sintetizzatore", "#genesis", "#storiadellamusica"],
+        "reel_battute": [
+            ("ELETTROFONI · N. 108", "Il synth che Genesis e Rush suonano coi piedi"),
+            ("MOOG TAURUS", "13 pedali, 2 oscillatori e un filtro da 24 dB per ottava."),
+            ("IL SISTEMA MAI USCITO", "È il terzo pezzo del Constellation, che non uscirà mai."),
+            ("DA SOLA", "L'Apollo diventa la Polymoog. La pedaliera esce per conto suo."),
+            ("GENESIS · RUSH", "Ci suonano Mike Rutherford dei Genesis e Geddy Lee dei Rush."),
+        ],
+        "reel_cta": "Mandalo all'amico fissato coi Genesis",
+        "verificata": True,
+    },
+    {
+        "slug": "echoplex",
+        "numero": 109,
+        "serie": "GLI EFFETTI",
+        "strumento": "Maestro Echoplex",
+        "anno": "1959",
+        "luogo": "Stati Uniti",
+        "costruttore": "Market Electronics, per Maestro",
+        "specifiche": [
+            ("PRIMA SERIE", "1959"),
+            ("PRIMI VENDUTI", "500"),
+            ("EP-3", "1970-91"),
+            ("TESTINA", "scorrevole"),
+        ],
+        "gancio": "Un anello di nastro e una testina che scorre. L'eco si regola spostando un pezzo di metallo",
+        "sottotitolo": "L'inventore non amava il modello che è rimasto in catalogo più a lungo, e lasciò la ditta.",
+        "la_macchina": (
+            "Una scatola nera con un coperchio che si alza. Sotto, un nastro "
+            "chiuso a cerchio e due ruote di plastica bianca. Sul pannello "
+            "ECHO REPEATS, quante volte l'eco si ripete, e un cursore che va da "
+            "SHORT a LONG, cioè da eco corta a eco lunga. Due prese per i "
+            "pedali, una per il playback e una per accendere e spegnere l'eco. "
+            "Il primo modello è a valvole; l'EP-3 del 1970 è a transistor."
+        ),
+        "inventore_nome": "Mike Battle",
+        "inventore": (
+            "Mike Battle lavorava alla Goodyear di Akron, Ohio, e vendeva un "
+            "registratore con due testine. Don Dixon, un chitarrista che "
+            "provava a fare l'eco col nastro, gli telefona per quello. Il "
+            "primo prototipo è fatto con pezzi di un volano e di un motorino "
+            "da ventilatore, in una scatola di latta: «piuttosto grezzo, ma "
+            "funziona bene». Battle voleva una testina che si spostasse. Nel 1959, "
+            "racconta, i primi 500 esemplari vanno alla Chicago Musical "
+            "Instruments, che li vende col marchio Maestro. La Market "
+            "Electronics di Cleveland ne compra il brevetto nel 1962 per "
+            "Wikipedia e nel 1964 per Battle: le date non tornano."
+        ),
+        "come_funziona": (
+            "Il nastro è un anello e gira sempre. Una testina registra quello "
+            "che suonate, un'altra, più avanti, lo rilegge qualche istante "
+            "dopo, ed ecco l'eco. Il ritardo dipende da quanto sono lontane le "
+            "due testine e da quanto è veloce il nastro. Qui il nastro va sempre "
+            "alla stessa velocità e si sposta la testina, quindi cambiare tempo "
+            "non cambia l'intonazione. Per fare ripetere l'eco, parte del suono "
+            "riletto torna alla testina che registra e rifà il giro."
+        ),
+        "richiami": [
+            ("FIG. 1", "Nastro in anello, due ruote"),
+            ("FIG. 2", "Cursore ECHO DELAY: da corta a lunga"),
+            ("FIG. 3", "Manopola ECHO REPEATS"),
+        ],
+        "chi_lusata": [
+            {"artista": "Jimmy Page", "nota": "dei Led Zeppelin: l'eco corta, quasi un rimbalzo, sulle chitarre soliste", "ig": None},
+            {"artista": "Brian May", "nota": "dei Queen: a quanto si legge ne ha modificati, per le armonie di «Brighton Rock»", "ig": None},
+            {"artista": "Eddie Van Halen", "nota": "con l'EP-3", "ig": None},
+        ],
+        "menzioni_extra": [],
+        "aneddoto": (
+            "Nel 1970 Market Electronics chiede a Battle un Echoplex a "
+            "transistor, e lui lo costruisce: è l'EP-3. Poi lo dice chiaro: "
+            "quella direzione non gli piaceva, e lasciò la ditta. Preferiva le "
+            "valvole, perché secondo i musicisti scaldano di più il suono. "
+            "L'EP-3 invece resta in produzione fino al 1991, più di qualsiasi "
+            "altro modello. Quale dei due suoni meglio non so dirlo. Se ne "
+            "trovate uno a valvole e uno a transistor, provateli uno dopo "
+            "l'altro."
+        ),
+        "avvertenza": "Il tempo dell'eco sta su un cursore che sposta davvero una testina. Guardate che scorra, prima di comprarlo.",
+        "foto": {
+            "file": "assets/foto/echoplex/principale.jpg",
+            "autore": "evan p. cordes",
+            "licenza": "CC BY 2.0",
+            "fonte": "Wikimedia Commons",
+            "ritaglio": True,
+        },
+        "foto_extra": [
+            {"file": "assets/foto/echoplex/ep4.jpg",
+             "autore": "Drunem2010", "licenza": "CC BY 3.0", "fonte": "Wikimedia Commons",
+             "didascalia": "Il cursore ECHO DELAY e le manopole, visti dall'alto",
+             "ritaglio": True},
+        ],
+        "fonti": [
+            {"titolo": "«Echoplex» — Wikipedia (EN): Battle, Market Electronics, Maestro, i modelli EP-2, EP-3, EP-4",
+             "url": "https://en.wikipedia.org/wiki/Echoplex", "data": "2026-10-13"},
+            {"titolo": "«Mike Battle» — Looper's Delight: i primi 500 del 1959, il brevetto, il registratore dell'amico, EP-3",
+             "url": "https://loopersdelight.com/musings/Mike_Battle/Mike_Battle.html", "data": "2026-10-13"},
+            {"titolo": "«Echoplex, Part I: Pre-Echoplex Days» — Vintage Guitar: Dixon, Battle, Market Electronics",
+             "url": "https://www.vintageguitar.com/1950/echoplex-part-i-pre-echoplex-days", "data": "2026-10-13"},
+        ],
+        "hashtags": ["#echoplex", "#maestro", "#effettichitarra", "#ledzeppelin", "#storiadellamusica"],
+        "reel_battute": [
+            ("ELETTROFONI · N. 109", "L'eco di Jimmy Page e Van Halen: un anello di nastro"),
+            ("MAESTRO ECHOPLEX", "Nel 1959 se ne vendono i primi 500, a Chicago."),
+            ("LA TESTINA", "Si sposta la testina, non la velocità: l'intonazione non cambia."),
+            ("EP-3, 1970", "Mike Battle, l'inventore, non ama il transistor e lascia la ditta."),
+            ("RESTA IN CATALOGO", "Quell'EP-3 si fa fino al 1991. Più di ogni altro modello."),
+        ],
+        "reel_cta": 'Mandalo al chitarrista con dieci pedali',
+        "verificata": True,
+    },
+    {
+        "slug": "pianet",
+        "numero": 110,
+        "serie": "GLI ELETTROMECCANICI",
+        "strumento": "Hohner Pianet",
+        "anno": "1962",
+        "luogo": "Trossingen, Germania",
+        "costruttore": "Hohner",
+        "specifiche": [
+            ("PRIMO MODELLO", "1962"),
+            ("TASTI", "61"),
+            ("SUONO", "ance d'acciaio"),
+            ("PROGETTISTA", "E. Zacharias"),
+        ],
+        "gancio": "Dentro ci sono delle lamelle d'acciaio e dei cuscinetti che si appiccicano. Con l'età i cuscinetti si sfaldano",
+        "sottotitolo": "Il pianoforte elettrico a lamelle di «She's Not There» degli Zombies.",
+        "la_macchina": (
+            "Il Pianet è un pianoforte elettrico a lamelle. Ogni tasto alza "
+            "un cuscinetto da sopra una lamella d'acciaio accordata, la "
+            "lamella vibra e un pickup porta la vibrazione all'amplificatore. "
+            "Senza amplificatore non lo sentite. I tasti sono 61, da Fa a Fa. "
+            "Ci sono una decina di versioni (C, L, N, il Combo, T, M…) e fra l'una "
+            "e l'altra cambiano i cuscinetti, le lamelle e il pickup."
+        ),
+        "inventore_nome": "Ernst Zacharias",
+        "inventore": (
+            "Lo disegna Ernst Zacharias, ingegnere tedesco, che alla Hohner di "
+            "Trossingen lavora dal 1954 e che prima aveva fatto il Cembalet. Il "
+            "Pianet è un parente stretto del Cembalet, che era pensato per le "
+            "case. Dopo, Zacharias disegnerà anche il "
+            "Clavinet, che è arrivato nel 1964. Le date del Pianet non sono "
+            "uguali ovunque: Wikipedia dà 1962-1983 per l'intera famiglia, "
+            "altre fonti parlano di fine anni '50 per il Cembalet."
+        ),
+        "come_funziona": (
+            "Fino al 1977 la lamella è d'acciaio inox lavorato, il pickup è "
+            "capacitivo e il cuscinetto è di pelle. Dopo il 1977, secondo "
+            "Wikipedia, le lamelle sono d'acciaio arrotolato, il pickup è "
+            "elettromagnetico e il cuscinetto è di gomma siliconica. Quello "
+            "di pelle con la schiuma sotto invecchia e smette di funzionare: "
+            "molti Pianet degli anni '60 sono rimasti muti finché non si è "
+            "tornati a produrre i ricambi."
+        ),
+        "richiami": [
+            ("FIG. 1", "Tastiera da 61 tasti"),
+            ("FIG. 2", "Lamella accordata sotto ogni tasto"),
+            ("FIG. 3", "Cuscinetto che si stacca dalla lamella"),
+        ],
+        "chi_lusata": [
+            {"artista": "The Zombies", "nota": "Rod Argent su «She's Not There», 1964", "ig": None},
+            {"artista": "Beatles", "nota": "su «I Am the Walrus», 1967", "ig": None},
+            {"artista": "Bryan Ferry", "nota": "nei primi dischi dei Roxy Music, per esempio «Editions of You»", "ig": None},
+        ],
+        "menzioni_extra": [],
+        "aneddoto": (
+            "Il Pianet T, quello del 1977, non ha bisogno di corrente: il pickup "
+            "elettromagnetico si arrangia con la vibrazione delle lamelle. E le sue ventose di plastica, per Wikipedia, "
+            "sono state brevettate dalla NASA. Questa non l'ho trovata "
+            "in nessun'altra parte, quindi prendetela come una cosa da "
+            "verificare. Quello che dicono tutti è che a un certo punto "
+            "il Pianet è sparito dai cataloghi e il Clavinet gli è passato "
+            "davanti."
+        ),
+        "avvertenza": "Il cuscinetto di pelle del Pianet N si sfalda con gli anni. Prima di comprarne uno, premete ogni tasto e controllate che la lamella suoni.",
+        "foto": {
+            "file": "assets/foto/pianet/pianet.jpg",
+            "autore": "Formication (derivato: Vonvon)",
+            "licenza": "CC BY 2.0",
+            "fonte": "Wikimedia Commons",
+            "ritaglio": True,
+        },
+        "foto_extra": [
+            {"file": "assets/foto/pianet/combo.jpg",
+             "autore": "Docrobbie", "licenza": "CC BY-SA 3.0", "fonte": "Wikimedia Commons",
+             "ritaglio": True,
+             "didascalia": "Un Combo Pianet, prodotto dal 1972, non restaurato"},
+        ],
+        "fonti": [
+            {"titolo": "«Hohner Pianet» — Wikipedia (EN): Zacharias, modelli, lamelle e cuscinetti, chi lo ha usato",
+             "url": "https://en.wikipedia.org/wiki/Hohner_Pianet", "data": "2026-10-16"},
+            {"titolo": "«Clavinet» — Wikipedia (EN): Ernst Zacharias, Hohner dal 1954, Cembalet e Pianet",
+             "url": "https://en.wikipedia.org/wiki/Clavinet", "data": "2026-10-16"},
+            {"titolo": "«She's Not There» — Wikipedia (EN): Rod Argent suona un Hohner Pianet, sessione del 22 giugno 1964",
+             "url": "https://en.wikipedia.org/wiki/She%27s_Not_There", "data": "2026-10-16"},
+        ],
+        "hashtags": ["#pianet", "#hohner", "#pianoelettrico", "#beatles", "#storiadellamusica"],
+        "reel_battute": [
+            ("ELETTROFONI · N. 110", "«She's Not There» degli Zombies: un Pianet da casa"),
+            ("HOHNER · 1962", "Un pianoforte elettrico a lamelle, da casa, progettato da Ernst Zacharias."),
+            ("COME SUONA", "Un tasto alza il cuscinetto, la lamella vibra, un pickup la amplifica."),
+            ("IL GUAIO", "I cuscinetti invecchiano. Molti Pianet anni '60 sono rimasti muti."),
+            ("1964", "Rod Argent lo suona su «She's Not There» degli Zombies."),
+        ],
+        "reel_cta": "Mandalo a chi canta «She's Not There» in macchina",
+        "verificata": True,
+    },
 ]
 
 
