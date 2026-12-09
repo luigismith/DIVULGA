@@ -109,6 +109,13 @@ def main(slug):
         if slug in gia_pubblicati(stato, FORMATO_HEYGEN):
             print(f"[stop] il reel HeyGen di '{slug}' risulta già pubblicato: non lo rifaccio.")
             return 0
+    elif formato == FORMATO_VOCE:
+        # Dal 10/12/2026 il parlato esce anche come RIFACIMENTO di mezzogiorno
+        # (proprietario, 09/12/2026: «sì, prova il parlato a mezzogiorno»):
+        # una scheda che ha già il formato 2 può avere il suo parlato, uno.
+        if slug in gia_pubblicati(stato, FORMATO_VOCE):
+            print(f"[stop] il reel parlato di '{slug}' risulta già pubblicato: non lo rifaccio.")
+            return 0
     elif (any(slug in gia_pubblicati(stato, f) for f in (FORMATO, FORMATO_VOCE))
           and not (formato == FORMATO and da_rifare_col_ritmo(stato, slug))):
         print(f"[stop] il reel di '{slug}' (formato 2 o 3) risulta già pubblicato: non lo rifaccio.")
@@ -337,6 +344,40 @@ def candidati_rifacimento(stato=None):
     return [s["slug"] for s in sorted(primi, key=chiave) + sorted(secondi, key=chiave)]
 
 
+def candidati_parlato(stato=None):
+    """I rifacimenti PARLATI di mezzogiorno (prova dal 10/12/2026, due
+    settimane, poi si confrontano i numeri col proprietario). Il 09/12 i
+    rifacimenti scritti a mezzogiorno erano scesi a 200-300 account
+    raggiunti contro i 500-2.100 di fine novembre; il parlato (formato 3)
+    sulle schede uscite col solo formato 2 è un video diverso, con Dinamo
+    che racconta.
+
+    Entrano le schede già uscite, che hanno un reel, le frasi di Dinamo
+    (`reel_voce`) e il suono vero (`contenuti.parlato`), e non hanno ancora
+    né il parlato né l'HeyGen. Ordine: dalla scheda andata meglio
+    nell'ultima fotografia delle metriche (stesso punteggio di
+    scegli_heygen.py), poi le altre in ordine di uscita. Resta fuori la
+    prima della classifica HeyGen, che la domenica ha già il suo reel: la
+    stessa scheda due volte nella stessa settimana no."""
+    import scegli_heygen
+    stato = stato or P.leggi_stato()
+    fatti = gia_pubblicati(stato, FORMATO_VOCE) | gia_pubblicati(stato, FORMATO_HEYGEN)
+    con_reel = gia_pubblicati(stato)
+    schede = {s["slug"]: s for s in contenuti.SCHEDE}
+    uscite = [p["slug"] for p in stato["pubblicati"]]
+    try:
+        _, cl = scegli_heygen.classifica()
+        ordine = [s for s, _, _ in cl]
+    except Exception as e:          # niente metriche: si va in ordine di uscita, e il log lo dice
+        print(f"[reel] classifica non disponibile ({e}): parlato in ordine di uscita", file=sys.stderr)
+        ordine = []
+    riserva = ordine[0] if ordine else None
+    ordine += [s for s in uscite if s not in ordine]
+    return [s for s in ordine
+            if s in schede and s in con_reel and s not in fatti and s != riserva
+            and s in uscite and contenuti.parlato(schede[s])]
+
+
 def prossimo_rifacimento(stato=None):
     """Il primo rifacimento possibile (vedi candidati_rifacimento)."""
     c = candidati_rifacimento(stato)
@@ -358,6 +399,13 @@ def rifacimento_di_oggi(stato=None):
         return None
     if errore_di_oggi(stato, oggi, "mezzogiorno"):
         return None
+    # Prima il parlato (dal 10/12/2026); se non c'è nessuna scheda con le
+    # frasi pronte, il rifacimento scritto di prima: mezzogiorno non resta
+    # vuoto perché manca una frase, ma il log lo dice.
+    parlati = candidati_parlato(stato)
+    if parlati:
+        return parlati[0]
+    print("[reel] nessuna scheda con le frasi del parlato pronte: rifacimento scritto", file=sys.stderr)
     return prossimo_rifacimento(stato)
 
 

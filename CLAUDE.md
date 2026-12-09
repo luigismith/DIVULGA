@@ -182,6 +182,19 @@ l'automazione vive su GitHub Actions, i segreti nei GitHub secrets.
   ritmo di lettura (reel.yml ricostruisce il reel2.mp4); dentro ciascun
   gruppo prima quelle col suono vero. Il 20/11 erano 24, cioè fino a metà
   dicembre: prima che finiscano si decide col proprietario cosa viene dopo.
+  **Dal 10/12/2026 il mezzogiorno è PARLATO** (proprietario, 09/12/2026:
+  «sì, prova il parlato a mezzogiorno»; due settimane, poi si confrontano
+  `reel3` e `reel2l` col proprietario). Il 09/12 i rifacimenti scritti a
+  mezzogiorno raggiungevano 200-300 account contro i 500-2.100 di fine
+  novembre, e i follower crescevano di 1-2 al giorno. `candidati_parlato`
+  in pubblica_reel.py: schede già uscite con `reel_voce` e `reel_audio`,
+  senza parlato né HeyGen, dalla migliore della classifica di
+  scegli_heygen.py (tolta la prima, che ha l'HeyGen di domenica). Se
+  nessuna ha le frasi pronte, esce il rifacimento scritto. Le frasi
+  (`reel_voce`) si scrivono a gruppi di una settimana, con i due
+  verificatori, e ogni scheda nuova si prova sul runner (`reel.yml`,
+  input `prova`) prima che tocchi a lei: un nome che Whisper non capisce
+  ferma il reel prima dell'API e il mezzogiorno resta vuoto.
   Le due passate sono indipendenti (`calendario.fascia`, confine alle 16):
   il reel di mezzogiorno non toglie il posto a quello delle 18, e un errore
   a mezzogiorno non blocca la sera. Dopo le 16 il mezzogiorno non pubblica.
