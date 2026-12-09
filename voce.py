@@ -236,6 +236,7 @@ NOMI = {
     # Day» (provato il 28/10/2026); gli altri nomi di questo gruppo sono
     # passati in FONEMI.
     "Deep Blue Day": "Dip Blu Dèi",
+    "Pierre": "Pièr", "Eminent": "Èminent",   # 09/12/2026, TB-303 e Solina: da provare col riascolto
     "Casio": "Càsio",
     # NON riscrivere Depeche Mode: da solo si capisce, «Depèsc Mod» diventa «The Pesce Mod».
     "Kraftwerk": "Kràftverk",
@@ -297,6 +298,24 @@ FONEMI = {
     "Cry Baby": "kɹˈaɪ bˈeɪbi",
     "Voodoo Child": "vˈuːduː tʃˈaɪld",
     "Noel Davey": "nˈoʊəl dˈeɪvi",
+    # Parlato di mezzogiorno (09/12/2026): proposte dal verificatore dello
+    # stile per TB-303, Leslie, Solina, TR-909, Big Muff e SH-101. Si
+    # tengono solo se la prova sul runner (reel.yml, input `prova`) passa
+    # il riascolto; quelle che peggiorano si tolgono e si scrive qui perché.
+    "acid house": "ˈæsɪd hˈaʊs",
+    "Phuture": "fjˈuːtʃɚ",
+    "Chicago": "ʃɪkˈɑːɡoʊ",
+    "Beatles": "bˈiːtəlz",
+    "Tomorrow Never Knows": "təmˈɑːɹoʊ nˈɛvɚ nˈoʊz",
+    "Richard Wright": "ɹˈɪtʃɚd ɹˈaɪt",
+    "Atsushi Hoshiai": "atsˈuʃi hoʃiˈai",
+    "Zildjian": "zˈɪldʒən",
+    "Daft Punk": "dˈæft pˈʌŋk",
+    "Big Muff": "bˈɪɡ mˈʌf",
+    "Mike Matthews": "mˈaɪk mˈæθjuːz",
+    "Siamese Dream": "saɪəmˈiːz dɹˈiːm",
+    "Voodoo Ray": "vˈuːduː ɹˈeɪ",
+    "Manchester": "mˈæntʃɛstɚ",
 }
 _RE_FONEMI = re.compile(r"\b(" + "|".join(re.escape(k) for k in sorted(FONEMI, key=len, reverse=True)) + r")\b")
 
