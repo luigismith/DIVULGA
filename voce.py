@@ -303,7 +303,8 @@ FONEMI = {
     # tengono solo se la prova sul runner (reel.yml, input `prova`) passa
     # il riascolto; quelle che peggiorano si tolgono e si scrive qui perché.
     "acid house": "ˈæsɪd hˈaʊs",
-    "Phuture": "fjˈuːtʃɚ",
+    # «Phuture» in fonemi Whisper lo scrive «Future»: tolto dalla frase della
+    # TB-303 (prova sul runner del 09/12/2026), la voce non serve.
     "Chicago": "ʃɪkˈɑːɡoʊ",
     "Beatles": "bˈiːtəlz",
     "Tomorrow Never Knows": "təmˈɑːɹoʊ nˈɛvɚ nˈoʊz",
