@@ -256,6 +256,10 @@
    "file": "tavole/prophet5/reel2.jpg",
    "firma": "e429d206b7c8d731-1"
   },
+  "prophet6": {
+   "file": "tavole/prophet6/reel2.jpg",
+   "firma": "1e7489b3bbfc6cda-1"
+  },
   "rhodes": {
    "file": "tavole/rhodes/reel2.jpg",
    "firma": "882169d4ddf33869-1"
@@ -1666,6 +1670,26 @@
    },
    "firma": "3f20adc0c676698b-320-640-1280-1"
   },
+  "prophet6": {
+   "1280": "foto/prophet6-1280.jpg",
+   "320": "foto/prophet6-320.jpg",
+   "640": "foto/prophet6-640.jpg",
+   "dimensioni": {
+    "1280": [
+     1280,
+     500
+    ],
+    "320": [
+     320,
+     125
+    ],
+    "640": [
+     640,
+     250
+    ]
+   },
+   "firma": "d3230d79a53953c4-320-640-1280-1"
+  },
   "rhodes": {
    "1280": "foto/rhodes-1280.jpg",
    "320": "foto/rhodes-320.jpg",
@@ -2521,6 +2545,11 @@
   "proone": {
    "file": "suoni/proone.mp3",
    "firma": "5b745a2384ccc3cf-0-45-1",
+   "secondi": 45
+  },
+  "prophet6": {
+   "file": "suoni/prophet6.mp3",
+   "firma": "fb99088515c4edf1-0-45-1",
    "secondi": 45
   },
   "rhodes": {
