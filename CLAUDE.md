@@ -291,8 +291,9 @@ l'automazione vive su GitHub Actions, i segreti nei GitHub secrets.
   «premium_credits» rimasti con `resets_at` 11/11/2027, che avevo letto
   come ricarica annuale. Il 12/11 si partiva da 432, non da 600: lo
   stesso workspace lo usa un altro progetto (le voci «CAR …»), che
-  consuma gli stessi crediti. Verifica: se verso l'11/12/2026
-  `get_current_user` torna vicino a 600, è mensile. Scelte del
+  consuma gli stessi crediti. **Verificato il 13/12/2026: è mensile**
+  (162 a fine novembre, 762 il 13/12: +600 l'11/12; `resets_at`
+  non dice la data della ricarica). Scelte del
   proprietario: voce disegnata `ELETTROFONI Dinamo v3` (voice_id
   5b3a82eb0fc5420a8f1ce8d9cf786c26, italiana, calda, «da amico») e Dinamo
   iperrealistico B (`assets/dinamo/dinamo_reale_b.png`, latta smaltata
@@ -324,7 +325,9 @@ l'automazione vive su GitHub Actions, i segreti nei GitHub secrets.
   sessione committa `reel4.mp4`, e alle 18 `pubblica_reel.py --oggi` lo
   trova da sé (`heygen_in_attesa`). È un reel IN PIÙ per una scheda che il
   suo reel l'ha già avuto: niente tag (è un rifacimento). Quattro a mese
-  sono ~180 crediti; il workspace è condiviso con un altro progetto, quindi
+  erano ~180 crediti col primo modello; il TR-808 del 13/12/2026 (40 s di
+  clip, modello «happywan-prime» scelto da `auto`) ne è costato 141, cioè
+  ~3,3 a secondo: quattro a mese sarebbero ~560 dei 600; il workspace è condiviso con un altro progetto, quindi
   la routine guarda i crediti prima (sotto 60 non lo fa, e alle 18 esce un
   rifacimento).
 - **Gli inneschi del reel** (dal 15/11/2026): gli stessi del post, perché
