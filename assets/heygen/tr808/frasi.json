@@ -1,0 +1,42 @@
+{
+ "voce": "ELETTROFONI Dinamo v3 (HeyGen, voice_id 5b3a82eb0fc5420a8f1ce8d9cf786c26)",
+ "verifica": "fatti e stile con due verificatori, 13/12/2026",
+ "frasi": [
+  {
+   "ruolo": "battuta1",
+   "scritta": "La Roland TR-808 muore quando finiscono i transistor difettosi.",
+   "detta": "La Ròland ti erre otto zero otto muore quando finiscono i transistor difettosi."
+  },
+  {
+   "ruolo": "battuta2",
+   "scritta": "Tadao Kikumoto la progetta con circuiti, senza campioni: costa 1.195 dollari.",
+   "detta": "Tàdao Kikumòto la progetta con circuiti, senza campioni: costa millecentonovantacinque dollari."
+  },
+  {
+   "ruolo": "battuta3",
+   "scritta": "Il fruscio di rullante e piatti viene da transistor scartati, comprati apposta.",
+   "detta": "Il fruscio di rullante e piatti viene da transistor scartati, comprati apposta."
+  },
+  {
+   "ruolo": "battuta4",
+   "scritta": "Le fabbriche smettono di sbagliare, Roland resta senza ricambi: nel 1983 la produzione chiude.",
+   "detta": "Le fabbriche smettono di sbagliare, Ròland resta senza ricambi: nel millenovecentottantatré la produzione chiude."
+  },
+  {
+   "ruolo": "battuta5",
+   "scritta": "Al banco dei pegni la 808 scende sotto i 100 dollari, e nelle camerette nascono house e techno.",
+   "detta": "Al banco dei pegni la otto zero otto scende sotto i cento dollari, e nelle camerette nascono àus e tècno."
+  },
+  {
+   "ruolo": "cta",
+   "scritta": "Mandalo a chi fa i beat in cameretta.",
+   "detta": "Mandalo a chi fa i bit in cameretta."
+  },
+  {
+   "ruolo": "chiusura",
+   "scritta": "Le slide e le fonti sul profilo Elettrofoni.",
+   "detta": "Le slide e le fonti sul profilo Elettrofoni."
+  }
+ ],
+ "nomi_accettati": {}
+}
