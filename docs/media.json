@@ -160,6 +160,10 @@
    "file": "tavole/mc202/reel2.jpg",
    "firma": "f5c222b645a087e4-1"
   },
+  "mc505": {
+   "file": "tavole/mc505/reel2.jpg",
+   "firma": "b36487e06b68b7ff-1"
+  },
   "mellotron": {
    "file": "tavole/mellotron/reel2.jpg",
    "firma": "18af6518560463db-1"
@@ -1189,6 +1193,26 @@
     ]
    },
    "firma": "8650c9fbd91d9ecb-320-640-1280-1"
+  },
+  "mc505": {
+   "1280": "foto/mc505-1280.jpg",
+   "320": "foto/mc505-320.jpg",
+   "640": "foto/mc505-640.jpg",
+   "dimensioni": {
+    "1280": [
+     1280,
+     878
+    ],
+    "320": [
+     320,
+     220
+    ],
+    "640": [
+     640,
+     439
+    ]
+   },
+   "firma": "1d1dfcbd9b509816-320-640-1280-1"
   },
   "mellotron": {
    "1280": "foto/mellotron-1280.jpg",
@@ -2465,6 +2489,11 @@
   "mc202": {
    "file": "suoni/mc202.mp3",
    "firma": "6fa07781132d84f1-0-45-1",
+   "secondi": 45
+  },
+  "mc505": {
+   "file": "suoni/mc505.mp3",
+   "firma": "002424661f045268-0-45-1",
    "secondi": 45
   },
   "mellotron": {
