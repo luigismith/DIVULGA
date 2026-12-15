@@ -1,0 +1,11 @@
+assets/audio/ekomicky/originali/Ritme_Latin_EKO_Micky.wav https://upload.wikimedia.org/wikipedia/commons/4/4b/Ritme_Latin_EKO_Micky.wav
+assets/audio/ekomicky/originali/Ritme_Waltz_EKO_Micky.wav https://upload.wikimedia.org/wikipedia/commons/4/47/Ritme_Waltz_EKO_Micky.wav
+assets/audio/ekomicky/originali/Ritme_Twist_EKO_Micky.wav https://upload.wikimedia.org/wikipedia/commons/f/f7/Ritme_Twist_EKO_Micky.wav
+assets/audio/ekomicky/originali/Ritme_SlowRock_EKO_Micky.wav https://upload.wikimedia.org/wikipedia/commons/4/4c/Ritme_SlowRock_EKO_Micky.wav
+assets/audio/ekomicky/originali/Ritme_FoxTrot_EKO_Micky.wav https://upload.wikimedia.org/wikipedia/commons/e/e1/Ritme_FoxTrot_EKO_Micky.wav
+assets/audio/ekomicky/originali/Flute_Melody.wav https://upload.wikimedia.org/wikipedia/commons/3/33/Flute_Melody.wav
+assets/audio/ekomicky/originali/Flute_Melody_Vibrato.wav https://upload.wikimedia.org/wikipedia/commons/5/5c/Flute_Melody_Vibrato.wav
+assets/audio/ekomicky/originali/String_Melody.wav https://upload.wikimedia.org/wikipedia/commons/e/e0/String_Melody.wav
+assets/audio/ekomicky/originali/String_Melody_Vibrato.wav https://upload.wikimedia.org/wikipedia/commons/7/74/String_Melody_Vibrato.wav
+assets/audio/ekomicky/originali/Bass_Melody.wav https://upload.wikimedia.org/wikipedia/commons/9/90/Bass_Melody.wav
+assets/audio/ekomicky/originali/Bass_Melody_Vibrato.wav https://upload.wikimedia.org/wikipedia/commons/c/ce/Bass_Melody_Vibrato.wav
