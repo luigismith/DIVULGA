@@ -277,6 +277,15 @@ def reel_di_oggi(stato=None):
     oggi = P.dt.datetime.now(P.ROMA).date()
     if calendario.cosa_oggi(stato, oggi) == "post":
         return None
+    # Il reel della sera esce dopo le 16, mai prima (15/12/2026). Un cron
+    # di GitHub in ritardo di ore è partito alle 14:02 e, siccome qui si
+    # guardava solo la finestra 12-23, ha pubblicato alle 14:05 il reel
+    # dell'MC-505 che doveva uscire alle 18: due reel a mezzogiorno e la
+    # sera vuota. Stessa regola del mezzogiorno, rovesciata: ogni passata
+    # ha la sua fascia (calendario.ORA_SERA). Il lancio a mano con lo slug
+    # esplicito non passa di qui.
+    if P.dt.datetime.now(P.ROMA).hour < calendario.ORA_SERA:
+        return None
     # Conta solo la passata della SERA: il reel di mezzogiorno (un
     # rifacimento, 20/11/2026) non toglie il posto a quello delle 18.
     if calendario.reel_di_oggi(stato, oggi, "sera"):
