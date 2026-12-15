@@ -31,6 +31,8 @@
 #   (la griglia) e foto dell'interno (l'altoparlante avvitato al coperchio);
 #   Viquipèdia («altaveus integrats»); combo-organ.com («built-in
 #   amp/speaker», con un «probably»).
+# - (15/12, revisione) «nessuna presa d'uscita» TOLTO dai campi: la seconda
+#   fonte è solo il titolo di un annuncio Reverb. Resta qui come nota.
 # - nessuna presa d'uscita: Tastronauten («es gibt keinen Ausgang ... Nur der
 #   fehlende Ausgang stört»); Reverb, inserzione «Rare Eko Micky Organ w/Line
 #   out and Speaker On/Off Mod» (la presa la vendono come modifica; pagina
@@ -158,7 +160,7 @@ SCHEDA = {
         "bambini. I suoni sono FLUTE, STRING e BRASS, più il VIBRATO, e ne "
         "suona uno alla volta. A destra ci sono i ritmi, dal valzer allo slow "
         "rock, con un cursore per la velocità. È tutto di plastica "
-        "arancione. Una presa per attaccarlo a un amplificatore non c'è."
+        "arancione."
     ),
     "inventore_nome": "Oliviero Pigini e la EKO",
     "inventore": (
@@ -202,7 +204,7 @@ SCHEDA = {
         "non è nemmeno lo stesso nome. Sull'etichetta dentro l'organo c'è "
         "scritto MICKY, senza la e."
     ),
-    "avvertenza": "Il Micky non ha prese d'uscita. Per registrarlo serve un microfono davanti alla griglia sul coperchio.",
+    "avvertenza": "Suona un registro alla volta, FLUTE, STRING o BRASS. Per un flauto con gli archi sotto ci vogliono due Micky.",
     "foto": {
         "file": "assets/foto/ekomicky/principale.jpg",
         "autore": "Havelbaude",
@@ -246,7 +248,7 @@ SCHEDA = {
     # che sta nella scheda (come #sequentialcircuits sull'Opera 6).
     "hashtags": ["#ekomicky", "#eko", "#organo", "#recanati", "#storiadellamusica"],
     "reel_battute": [
-        ("ELETTROFONI · N. 000", "Sopra ogni tasto di questo organo c'è un numero"),
+        ("ELETTROFONI · N. 000", "Sopra i tasti bianchi di questo organo ci sono dei numeri"),
         ("EKO MICKY · FINE ANNI '70", "L'EKO Micky ha 37 tasti, e sopra i bianchi i numeri vanno da 1 a 22."),
         ("FLUTE · STRING · BRASS", "Il Micky ha 3 suoni e un vibrato, e ne suona uno alla volta."),
         ("5 RITMI", "A destra ci sono i ritmi, dal valzer allo slow rock, col cursore del tempo."),
