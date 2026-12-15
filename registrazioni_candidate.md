@@ -312,3 +312,35 @@ sysex di Autechre del 2018): manca solo la registrazione.
 
 Piste rimaste dal 01/12: Korg Poly-61 (Freesound 453041), Ensoniq ESQ-1,
 Boss HM-2, Jen SX-1000. Il filone italiano resta senza registrazioni libere.
+
+## Rifornimento del 15/12/2026 (automatico, coda da 11 a 14)
+
+Entrate in catalogo (dossier completi in `bozze/rifornimento_2026-12-15/`):
+- **Elektron Monomachine** (2004): Freesound 788962 (aption, CC0, 37,7 s,
+  «Live Elektron Monomachine pattern recording»), intera da 0,35 s. -21,4
+  LUFS, dal telefono -29,5; nel reel -16,1 e -24,1. Riserva più brillante:
+  Freesound 660839 (HUKO, CC0, loop FM da 19,2 s).
+- **EBow** (1976): Freesound 571417 (StudioOneThirtyOne, CC0, 5:49, EBow su
+  Squier Stratocaster con riverbero Donner), estratto 2-47 s, -16,5 LUFS.
+  Riserva: Freesound 578864 (PappaBert, CC0, 74 s, chitarra non amplificata).
+- **EKO Micky** (fine anni '70, Marche): primo audio libero del filone
+  italiano. 11 file di Marcperezz su Commons (CC BY-SA 4.0, 17/04/2023),
+  scaricati con scarica-foto.yml (dal container: 429 per un'ora). Montati i
+  5 ritmi di fabbrica, 50 s. Le 6 «Melody» suonano «Happy Birthday to You»:
+  scartate. Originali tolti dal repo.
+
+Scartate il 15/12/2026:
+- **Drum machine**: nessuna nuova ha audio libero e foto libera insieme.
+  Dettagli in `bozze/rifornimento_2026-12-15/drum_machine_SCARTI.md`
+  (TR-707 solo NC o modificate, Mini Pops guasta, KR-55 Sampling+, R-8 rotta,
+  LinnDrum campioni in LMMS). Il CR-78 resta senza foto.
+- **Post-1988, campionatori**: SP-404/303 con rumore o effetti, MPC,
+  S950/S1000, ASR-10 solo loop corti; MC-303 22 s senza storia; Circuit,
+  TR-8, Octatrack, Digitakt mescolati con altre macchine. Pista non
+  controllata: Electribe SX-1, Freesound 268950 (CC BY, 159 s).
+- **Organi ed elettromeccanici**: RMI Electra «Promenade» (MIDI su
+  campioni), Hammond M100 su archive.org (CC BY 4.0, buono, ma sarebbe il
+  terzo Hammond), Hohner K4 (note di prova), Vermona, Junost-75,
+  Philicorda, Elka 610: frammenti.
+- **Effetti e voce**: oltre all'EBow niente di nuovo. Pista Korg Poly-61
+  (Freesound 453041, CC0) ancora senza disco.

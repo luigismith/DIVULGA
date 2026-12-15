@@ -249,43 +249,39 @@ SCHEDA = {
     "hashtags": ["#ekomicky", "#eko", "#organo", "#recanati", "#storiadellamusica"],
     "reel_battute": [
         ("ELETTROFONI · N. 000", "Sopra i tasti bianchi di questo organo ci sono dei numeri"),
-        ("EKO MICKY · FINE ANNI '70", "L'EKO Micky ha 37 tasti, e sopra i bianchi i numeri vanno da 1 a 22."),
+        ("EKO MICKY · FINE ANNI '70", "L'EKO Micky ha 37 tasti, e sopra ogni tasto nero c'è una crocetta."),
         ("FLUTE · STRING · BRASS", "Il Micky ha 3 suoni e un vibrato, e ne suona uno alla volta."),
         ("5 RITMI", "A destra ci sono i ritmi, dal valzer allo slow rock, col cursore del tempo."),
         ("EKO · LE MARCHE", "Lo costruisce la EKO, nelle Marche, la stessa ditta delle chitarre."),
     ],
     "reel_cta": "Mandalo a chi suonava Fra Martino coi numeri",
     "reel_audio": {
-        # NON ANCORA SCARICATA NÉ MISURATA (15/12/2026). Le registrazioni sono
-        # 11 file di Marcperezz su Commons, CC BY-SA 4.0, «own work» del
-        # 17/04/2023, caricati mentre scriveva la voce Viquipèdia:
-        #   5 ritmi, ~10 s l'uno: Ritme_Latin / _Waltz / _Twist / _SlowRock /
-        #     _FoxTrot_EKO_Micky.wav («Ritme de ... del sintetitzador EKO Micky»);
-        #   6 suoni, 7,5-8,1 s l'uno: Flute_Melody(.wav, _Vibrato), String_
-        #     Melody(_Vibrato), Bass_Melody(_Vibrato). «Bass» è l'autore che
-        #     chiama «baix» il registro BRASS del pannello.
-        # Dal container upload.wikimedia.org ha risposto 429 agli originali per
-        # tutta la sessione (08:41-09:45, una prova ogni 2 minuti; i thumbnail
-        # delle foto invece passavano), e il transcodificato mp3/ogg pure.
-        # Quindi: scarica-foto.yml con lista
-        # bozze/rifornimento_2026-12-15/ekomicky_scarichi.txt (un run, un
-        # commit, in assets/audio/ekomicky/originali/), poi:
-        #   1. ascoltare/controllare le «Melody»: NON so che melodia siano, e
-        #      una melodia protetta li esclude (restano i ritmi, che sono
-        #      pattern di fabbrica come quelli del Donca-Matic);
-        #   2. misurare ogni file (durata, ebur128, silencedetect, e col
-        #      passa-alto a 300 Hz) e tagliare i silenzi di testa e coda;
-        #   3. montarli in fila (proposta: Latin, Twist, una Melody, Slow
-        #      Rock, Waltz, 35-45 s) in assets/audio/ekomicky/registrazione.mp3,
-        #      e scrivere qui misure e ordine;
-        #   4. il Micky di Marcperezz è MODIFICATO (lo dice la sua foto
-        #      dell'interno): non si sa se registrato da una presa aggiunta o
-        #      col microfono. «cosa» va scritto dopo l'ascolto.
+        # Scaricata il 15/12/2026 con scarica-foto.yml (11 file di
+        # Marcperezz su Commons, CC BY-SA 4.0, «own work» del 17/04/2023;
+        # gli originali .wav sono poi stati tolti dal repo, 27 MB). MISURATI:
+        # ritmi da 9,2 a 11,7 s, fra -15,8 e -19,4 LUFS; FoxTrot e Waltz
+        # hanno pause di 0,3-0,4 s fra i colpi, che sono il ritmo e non buchi.
+        # Le 6 «Melody» (FLUTE, STRING, BRASS, con e senza vibrato) suonano
+        # tutte lo stesso giro: stima delle altezze sol sol la sol do si / sol
+        # sol la sol re do, cioè «Happy Birthday to You». È di pubblico
+        # dominio, ma è proprio una melodia che il riconoscimento di Instagram
+        # conosce, e in un reel che deve far sentire la macchina conta poco:
+        # SCARTATE. Restano i 5 ritmi di fabbrica, montati in fila (Latin,
+        # Twist, Slow Rock, Waltz, Fox Trot) con dissolvenze incrociate di
+        # 0,2 s e i livelli pareggiati a mano, 1,2 s di dissolvenza in coda.
+        # Primo montaggio: 50,1 s, -17,3 LUFS, ma true peak +2,2 dBTP (le
+        # dissolvenze sommano i colpi) e il loudnorm del reel lo teneva a -19.
+        # Quindi -4 dB, un compressore leggero (3:1 da -20 dB) e un limitatore
+        # a -6 dBFS. File finale: 50,1 s, -21,0 LUFS, LRA 1,8, picco -6,1;
+        # nel reel -16,0 LUFS, dal telefono -17,5, nessun silenzio sopra 0,5 s. Il reel ne usa i primi
+        # 25 s, cioè Latin, Twist e un pezzo di Slow Rock. Non ascoltata da
+        # un orecchio. Il Micky di Marcperezz è modificato (lo dice la foto
+        # dell'interno); come sia stato registrato non è scritto.
         "file": "assets/audio/ekomicky/registrazione.mp3", "inizio": 0,
         "autore": "Marcperezz", "licenza": "CC BY-SA 4.0",
         "fonte": "Wikimedia Commons",
         "url": "https://commons.wikimedia.org/wiki/File:Ritme_Latin_EKO_Micky.wav",
-        "cosa": "i 5 ritmi di fabbrica di un Micky modificato, uno dopo l'altro (DA RIVEDERE dopo l'ascolto)",
+        "cosa": "i ritmi di fabbrica di un Micky, latin, twist, slow rock, valzer e fox-trot, uno dopo l'altro; è un esemplare modificato dal proprietario, montaggio dei suoi 5 file",
     },
     "verificata": True,
 }
