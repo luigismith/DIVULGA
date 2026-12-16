@@ -320,6 +320,10 @@
    "file": "tavole/synthex/reel2.jpg",
    "firma": "0e938bfd941c9957-1"
   },
+  "synthiaks": {
+   "file": "tavole/synthiaks/reel2.jpg",
+   "firma": "0c5a23ea536b0435-1"
+  },
   "system100": {
    "file": "tavole/system100/reel2.jpg",
    "firma": "057752d053c7b97d-1"
@@ -1994,6 +1998,26 @@
    },
    "firma": "e857edeb8c82f5a4-320-640-1280-1"
   },
+  "synthiaks": {
+   "1280": "foto/synthiaks-1280.jpg",
+   "320": "foto/synthiaks-320.jpg",
+   "640": "foto/synthiaks-640.jpg",
+   "dimensioni": {
+    "1280": [
+     687,
+     1024
+    ],
+    "320": [
+     320,
+     477
+    ],
+    "640": [
+     640,
+     954
+    ]
+   },
+   "firma": "f281c9a6e727cf56-320-640-1280-1"
+  },
   "system100": {
    "1280": "foto/system100-1280.jpg",
    "320": "foto/system100-320.jpg",
@@ -2615,6 +2639,11 @@
    "file": "suoni/stylophone.mp3",
    "firma": "0a988070ec3e5b67-11-45-1",
    "secondi": 23.1
+  },
+  "synthiaks": {
+   "file": "suoni/synthiaks.mp3",
+   "firma": "da4f3058c06eae23-0-45-1",
+   "secondi": 45
   },
   "system100": {
    "file": "suoni/system100.mp3",
