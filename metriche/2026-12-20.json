@@ -1,11 +1,11 @@
 {
- "raccolta": "2026-12-20T12:39:21.298997+00:00",
+ "raccolta": "2026-12-20T17:26:29.679682+00:00",
  "account": {
   "profilo": {
    "username": "elettrofoni",
    "followers_count": 640,
    "follows_count": 227,
-   "media_count": 222,
+   "media_count": 223,
    "id": "28376552508698630"
   },
   "follower_al_giorno": [
@@ -123,7 +123,7 @@
    },
    {
     "giorno": "2026-12-19",
-    "nuovi": 0
+    "nuovi": 5
    }
   ],
   "reach": [
@@ -181,9 +181,9 @@
        "results": [
         {
          "dimension_values": [
-          "STORY"
+          "CAROUSEL_CONTAINER"
          ],
-         "value": 2794
+         "value": 3583
         },
         {
          "dimension_values": [
@@ -193,9 +193,9 @@
         },
         {
          "dimension_values": [
-          "CAROUSEL_CONTAINER"
+          "STORY"
          ],
-         "value": 3583
+         "value": 2794
         }
        ]
       }
@@ -220,9 +220,9 @@
        "results": [
         {
          "dimension_values": [
-          "REEL"
+          "STORY"
          ],
-         "value": 1109
+         "value": 92
         },
         {
          "dimension_values": [
@@ -232,9 +232,9 @@
         },
         {
          "dimension_values": [
-          "STORY"
+          "REEL"
          ],
-         "value": 92
+         "value": 1109
         }
        ]
       }
@@ -826,7 +826,7 @@
          "dimension_values": [
           "NO"
          ],
-         "value": 7
+         "value": 8
         },
         {
          "dimension_values": [
@@ -838,43 +838,43 @@
          "dimension_values": [
           "DE"
          ],
-         "value": 184
+         "value": 185
         },
         {
          "dimension_values": [
           "FI"
          ],
-         "value": 12
-        },
-        {
-         "dimension_values": [
-          "RU"
-         ],
-         "value": 21
+         "value": 13
         },
         {
          "dimension_values": [
           "BE"
          ],
-         "value": 24
+         "value": 21
+        },
+        {
+         "dimension_values": [
+          "RU"
+         ],
+         "value": 23
         },
         {
          "dimension_values": [
           "PT"
          ],
-         "value": 15
+         "value": 16
         },
         {
          "dimension_values": [
           "JP"
          ],
-         "value": 60
+         "value": 56
         },
         {
          "dimension_values": [
           "DK"
          ],
-         "value": 11
+         "value": 12
         },
         {
          "dimension_values": [
@@ -892,25 +892,19 @@
          "dimension_values": [
           "FR"
          ],
-         "value": 139
+         "value": 141
         },
         {
          "dimension_values": [
           "BR"
          ],
-         "value": 74
+         "value": 83
         },
         {
          "dimension_values": [
           "SE"
          ],
-         "value": 21
-        },
-        {
-         "dimension_values": [
-          "MA"
-         ],
-         "value": 6
+         "value": 22
         },
         {
          "dimension_values": [
@@ -922,49 +916,49 @@
          "dimension_values": [
           "ID"
          ],
-         "value": 28
+         "value": 24
         },
         {
          "dimension_values": [
           "GB"
          ],
-         "value": 152
+         "value": 155
         },
         {
          "dimension_values": [
           "IE"
          ],
-         "value": 13
+         "value": 11
         },
         {
          "dimension_values": [
           "CA"
          ],
-         "value": 26
+         "value": 28
         },
         {
          "dimension_values": [
           "US"
          ],
-         "value": 242
+         "value": 237
+        },
+        {
+         "dimension_values": [
+          "UZ"
+         ],
+         "value": 7
         },
         {
          "dimension_values": [
           "IN"
          ],
-         "value": 33
+         "value": 31
         },
         {
          "dimension_values": [
           "CH"
          ],
          "value": 163
-        },
-        {
-         "dimension_values": [
-          "MT"
-         ],
-         "value": 6
         },
         {
          "dimension_values": [
@@ -976,25 +970,25 @@
          "dimension_values": [
           "IR"
          ],
-         "value": 12
+         "value": 13
         },
         {
          "dimension_values": [
           "CL"
          ],
-         "value": 29
+         "value": 27
         },
         {
          "dimension_values": [
           "AL"
          ],
-         "value": 7
+         "value": 6
         },
         {
          "dimension_values": [
           "GR"
          ],
-         "value": 10
+         "value": 11
         },
         {
          "dimension_values": [
@@ -1012,19 +1006,19 @@
          "dimension_values": [
           "IT"
          ],
-         "value": 12096
+         "value": 12064
         },
         {
          "dimension_values": [
           "CO"
          ],
-         "value": 14
+         "value": 12
         },
         {
          "dimension_values": [
           "ES"
          ],
-         "value": 147
+         "value": 148
         },
         {
          "dimension_values": [
@@ -1042,55 +1036,61 @@
          "dimension_values": [
           "AT"
          ],
-         "value": 14
+         "value": 16
         },
         {
          "dimension_values": [
           "TH"
          ],
-         "value": 15
+         "value": 17
         },
         {
          "dimension_values": [
           "AU"
          ],
-         "value": 39
+         "value": 34
         },
         {
          "dimension_values": [
           "PE"
          ],
-         "value": 9
+         "value": 10
         },
         {
          "dimension_values": [
           "CZ"
          ],
-         "value": 13
+         "value": 14
         },
         {
          "dimension_values": [
           "PH"
          ],
-         "value": 10
+         "value": 12
         },
         {
          "dimension_values": [
           "PL"
          ],
-         "value": 16
+         "value": 18
+        },
+        {
+         "dimension_values": [
+          "RO"
+         ],
+         "value": 8
         },
         {
          "dimension_values": [
           "TR"
          ],
-         "value": 35
+         "value": 32
         },
         {
          "dimension_values": [
           "NL"
          ],
-         "value": 50
+         "value": 48
         }
        ]
       }
@@ -1116,37 +1116,37 @@
          "dimension_values": [
           "Ferrara, Emilia-Romagna"
          ],
-         "value": 47
+         "value": 48
         },
         {
          "dimension_values": [
           "London, England"
          ],
-         "value": 63
+         "value": 66
         },
         {
          "dimension_values": [
           "Barcelona, Cataluña"
          ],
-         "value": 33
+         "value": 34
         },
         {
          "dimension_values": [
           "Catania, Sicilia"
          ],
-         "value": 63
+         "value": 65
         },
         {
          "dimension_values": [
           "Piacenza, Emilia-Romagna"
          ],
-         "value": 37
+         "value": 35
         },
         {
          "dimension_values": [
           "Naples, Campania"
          ],
-         "value": 240
+         "value": 234
         },
         {
          "dimension_values": [
@@ -1158,7 +1158,7 @@
          "dimension_values": [
           "Udine, Friuli-Venezia Giulia"
          ],
-         "value": 31
+         "value": 33
         },
         {
          "dimension_values": [
@@ -1170,37 +1170,31 @@
          "dimension_values": [
           "Prato, Tuscany"
          ],
-         "value": 35
+         "value": 34
         },
         {
          "dimension_values": [
           "Turin, Piedmont"
          ],
-         "value": 497
+         "value": 491
         },
         {
          "dimension_values": [
           "Pescara, Abruzzo"
          ],
-         "value": 51
+         "value": 50
         },
         {
          "dimension_values": [
           "Verona, Veneto"
          ],
-         "value": 79
-        },
-        {
-         "dimension_values": [
-          "Messina, Sicilia"
-         ],
-         "value": 31
+         "value": 72
         },
         {
          "dimension_values": [
           "Reggio nell Emilia, Emilia-Romagna"
          ],
-         "value": 43
+         "value": 44
         },
         {
          "dimension_values": [
@@ -1212,7 +1206,7 @@
          "dimension_values": [
           "Quartu Sant'Elena, Sardinia"
          ],
-         "value": 33
+         "value": 35
         },
         {
          "dimension_values": [
@@ -1230,25 +1224,25 @@
          "dimension_values": [
           "Bergamo, Lombardia"
          ],
-         "value": 60
+         "value": 58
         },
         {
          "dimension_values": [
           "Brescia, Lombardia"
          ],
-         "value": 81
+         "value": 87
         },
         {
          "dimension_values": [
           "Vicenza, Veneto"
          ],
-         "value": 40
+         "value": 35
         },
         {
          "dimension_values": [
           "Taranto, Puglia"
          ],
-         "value": 55
+         "value": 56
         },
         {
          "dimension_values": [
@@ -1260,103 +1254,109 @@
          "dimension_values": [
           "Forlì, Emilia-Romagna"
          ],
-         "value": 34
+         "value": 36
         },
         {
          "dimension_values": [
           "Livorno, Tuscany"
          ],
-         "value": 41
+         "value": 39
         },
         {
          "dimension_values": [
           "Parma, Emilia-Romagna"
          ],
-         "value": 45
-        },
-        {
-         "dimension_values": [
-          "Ravenna, Emilia-Romagna"
-         ],
-         "value": 30
+         "value": 46
         },
         {
          "dimension_values": [
           "Palermo, Sicilia"
          ],
-         "value": 166
+         "value": 169
+        },
+        {
+         "dimension_values": [
+          "Cremona, Lombardia"
+         ],
+         "value": 30
         },
         {
          "dimension_values": [
           "Pisa, Tuscany"
          ],
-         "value": 41
+         "value": 35
         },
         {
          "dimension_values": [
           "Rome, Lazio"
          ],
-         "value": 1111
+         "value": 1114
         },
         {
          "dimension_values": [
           "Milan, Lombardia"
          ],
-         "value": 884
+         "value": 874
         },
         {
          "dimension_values": [
           "Perugia, Umbria"
          ],
-         "value": 51
+         "value": 52
         },
         {
          "dimension_values": [
-          "Sassari, Sardinia"
-         ],
-         "value": 53
-        },
-        {
-         "dimension_values": [
-          "Modena, Emilia-Romagna"
-         ],
-         "value": 70
-        },
-        {
-         "dimension_values": [
-          "Cagliari, Sardinia"
-         ],
-         "value": 101
-        },
-        {
-         "dimension_values": [
-          "Padua, Veneto"
-         ],
-         "value": 129
-        },
-        {
-         "dimension_values": [
-          "Acilia, Lazio"
+          "Viterbo, Lazio"
          ],
          "value": 31
         },
         {
          "dimension_values": [
+          "Sassari, Sardinia"
+         ],
+         "value": 52
+        },
+        {
+         "dimension_values": [
+          "Modena, Emilia-Romagna"
+         ],
+         "value": 69
+        },
+        {
+         "dimension_values": [
+          "Cagliari, Sardinia"
+         ],
+         "value": 103
+        },
+        {
+         "dimension_values": [
+          "Padua, Veneto"
+         ],
+         "value": 142
+        },
+        {
+         "dimension_values": [
+          "Salerno, Campania"
+         ],
+         "value": 30
+        },
+        {
+         "dimension_values": [
           "Rimini, Emilia-Romagna"
          ],
-         "value": 44
+         "value": 40
         },
         {
          "dimension_values": [
           "Trieste, Friuli-Venezia Giulia"
          ],
-         "value": 72
+         "value": 69
         },
         {
          "dimension_values": [
           "Foggia, Puglia"
          ],
-         "value": 42
+         "value": 36
         },
         {
          "dimension_values": [
@@ -1368,7 +1368,7 @@
          "dimension_values": [
           "Lecce, Puglia"
          ],
-         "value": 61
+         "value": 62
         },
         {
          "dimension_values": [
@@ -1380,7 +1380,7 @@
          "dimension_values": [
           "Venice, Veneto"
          ],
-         "value": 139
+         "value": 144
         }
        ]
       }
@@ -1406,43 +1406,43 @@
          "dimension_values": [
           "13-17"
          ],
-         "value": 256
+         "value": 261
         },
         {
          "dimension_values": [
           "18-24"
          ],
-         "value": 1339
+         "value": 1378
         },
         {
          "dimension_values": [
           "25-34"
          ],
-         "value": 3607
+         "value": 3628
         },
         {
          "dimension_values": [
           "35-44"
          ],
-         "value": 3234
+         "value": 3195
         },
         {
          "dimension_values": [
           "45-54"
          ],
-         "value": 3138
+         "value": 3101
         },
         {
          "dimension_values": [
           "55-64"
          ],
-         "value": 1786
+         "value": 1766
         },
         {
          "dimension_values": [
           "65+"
          ],
-         "value": 663
+         "value": 659
         },
         {
          "dimension_values": [
@@ -1474,19 +1474,19 @@
          "dimension_values": [
           "F"
          ],
-         "value": 586
+         "value": 585
         },
         {
          "dimension_values": [
           "M"
          ],
-         "value": 10197
+         "value": 10160
         },
         {
          "dimension_values": [
           "U"
          ],
-         "value": 3241
+         "value": 3244
         }
        ]
       }
@@ -1528,13 +1528,13 @@
         },
         {
          "dimension_values": [
-          "TW"
+          "BE"
          ],
          "value": 1
         },
         {
          "dimension_values": [
-          "BE"
+          "TW"
          ],
          "value": 1
         },
@@ -1576,13 +1576,13 @@
         },
         {
          "dimension_values": [
-          "HU"
+          "BO"
          ],
          "value": 0
         },
         {
          "dimension_values": [
-          "BO"
+          "HU"
          ],
          "value": 0
         },
@@ -1680,7 +1680,7 @@
          "dimension_values": [
           "IT"
          ],
-         "value": 477
+         "value": 478
         },
         {
          "dimension_values": [
@@ -1764,13 +1764,13 @@
        "results": [
         {
          "dimension_values": [
-          "Ferrara, Emilia-Romagna"
+          "Mantua, Lombardia"
          ],
          "value": 2
         },
         {
          "dimension_values": [
-          "Mantua, Lombardia"
+          "Catania, Sicilia"
          ],
          "value": 2
         },
@@ -1794,7 +1794,13 @@
         },
         {
          "dimension_values": [
-          "Cuneo, Piedmont"
+          "Lugano, Ticino"
+         ],
+         "value": 2
+        },
+        {
+         "dimension_values": [
+          "Udine, Friuli-Venezia Giulia"
          ],
          "value": 2
         },
@@ -1802,13 +1808,13 @@
          "dimension_values": [
           "Prato, Tuscany"
          ],
-         "value": 2
+         "value": 4
         },
         {
          "dimension_values": [
           "Turin, Piedmont"
          ],
-         "value": 26
+         "value": 28
         },
         {
          "dimension_values": [
@@ -1830,21 +1836,15 @@
         },
         {
          "dimension_values": [
-          "Desenzano del Garda, Lombardia"
-         ],
-         "value": 2
-        },
-        {
-         "dimension_values": [
-          "Rieti, Lazio"
-         ],
-         "value": 2
-        },
-        {
-         "dimension_values": [
           "Bari, Puglia"
          ],
          "value": 10
+        },
+        {
+         "dimension_values": [
+          "Figline Valdarno, Tuscany"
+         ],
+         "value": 2
         },
         {
          "dimension_values": [
@@ -1856,19 +1856,13 @@
          "dimension_values": [
           "Bergamo, Lombardia"
          ],
-         "value": 5
+         "value": 4
         },
         {
          "dimension_values": [
           "Brescia, Lombardia"
          ],
-         "value": 4
-        },
-        {
-         "dimension_values": [
-          "Vicenza, Veneto"
-         ],
-         "value": 2
+         "value": 3
         },
         {
          "dimension_values": [
@@ -1880,11 +1874,11 @@
          "dimension_values": [
           "Taranto, Puglia"
          ],
-         "value": 5
+         "value": 6
         },
         {
          "dimension_values": [
-          "Cava de' Tirreni, Campania"
+          "Osimo, Marche"
          ],
          "value": 2
         },
@@ -1896,13 +1890,13 @@
         },
         {
          "dimension_values": [
-          "Gravina di Catania, Sicilia"
+          "Cava de' Tirreni, Campania"
          ],
          "value": 2
         },
         {
          "dimension_values": [
-          "Potenza, Basilicata"
+          "Gravina di Catania, Sicilia"
          ],
          "value": 2
         },
@@ -1914,15 +1908,15 @@
         },
         {
          "dimension_values": [
-          "Livorno, Tuscany"
+          "Chieti, Abruzzo"
          ],
          "value": 2
         },
         {
          "dimension_values": [
-          "Chieti, Abruzzo"
+          "Parma, Emilia-Romagna"
          ],
-         "value": 3
+         "value": 2
         },
         {
          "dimension_values": [
@@ -1940,7 +1934,7 @@
          "dimension_values": [
           "Rome, Lazio"
          ],
-         "value": 34
+         "value": 37
         },
         {
          "dimension_values": [
@@ -1956,21 +1950,21 @@
         },
         {
          "dimension_values": [
-          "Sorso, Sardinia"
-         ],
-         "value": 2
-        },
-        {
-         "dimension_values": [
           "Sassari, Sardinia"
          ],
          "value": 3
         },
         {
          "dimension_values": [
-          "San Donà di Piave, Veneto"
+          "Caserta, Campania"
          ],
          "value": 2
+        },
+        {
+         "dimension_values": [
+          "San Donà di Piave, Veneto"
+         ],
+         "value": 3
         },
         {
          "dimension_values": [
@@ -1982,19 +1976,13 @@
          "dimension_values": [
           "Padua, Veneto"
          ],
-         "value": 6
+         "value": 9
         },
         {
          "dimension_values": [
           "Cagliari, Sardinia"
          ],
          "value": 10
-        },
-        {
-         "dimension_values": [
-          "Sesto San Giovanni, Lombardia"
-         ],
-         "value": 2
         },
         {
          "dimension_values": [
@@ -2016,9 +2004,15 @@
         },
         {
          "dimension_values": [
+          "Foggia, Puglia"
+         ],
+         "value": 2
+        },
+        {
+         "dimension_values": [
           "Lecce, Puglia"
          ],
-         "value": 3
+         "value": 4
         },
         {
          "dimension_values": [
@@ -2030,7 +2024,13 @@
          "dimension_values": [
           "Venice, Veneto"
          ],
-         "value": 10
+         "value": 9
+        },
+        {
+         "dimension_values": [
+          "Capo d'Orlando, Sicilia"
+         ],
+         "value": 2
         }
        ]
       }
@@ -2056,13 +2056,13 @@
          "dimension_values": [
           "13-17"
          ],
-         "value": 15
+         "value": 17
         },
         {
          "dimension_values": [
           "18-24"
          ],
-         "value": 77
+         "value": 78
         },
         {
          "dimension_values": [
@@ -2074,13 +2074,13 @@
          "dimension_values": [
           "35-44"
          ],
-         "value": 108
+         "value": 103
         },
         {
          "dimension_values": [
           "45-54"
          ],
-         "value": 110
+         "value": 113
         },
         {
          "dimension_values": [
@@ -2124,13 +2124,13 @@
          "dimension_values": [
           "M"
          ],
-         "value": 402
+         "value": 398
         },
         {
          "dimension_values": [
           "U"
          ],
-         "value": 107
+         "value": 112
         }
        ]
       }
@@ -2155,15 +2155,15 @@
        "results": [
         {
          "dimension_values": [
-          "FOLLOWER"
-         ],
-         "value": 530
-        },
-        {
-         "dimension_values": [
           "NON_FOLLOWER"
          ],
          "value": 13325
+        },
+        {
+         "dimension_values": [
+          "FOLLOWER"
+         ],
+         "value": 530
         }
        ]
       }
@@ -2176,6 +2176,30 @@
  },
  "media": [
   {
+   "id": "18118018760239613",
+   "slug": "crybaby",
+   "ruolo": "reel4",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2026-12-20T17:05:39+0000",
+   "permalink": "https://www.instagram.com/reel/DhLZgfatP2i/",
+   "like_count": 0,
+   "comments_count": 0,
+   "insights": {
+    "reach": 4,
+    "views": 14,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 2072,
+    "ig_reels_video_view_total_time": 8291,
+    "reels_skip_rate": 33.3
+   },
+   "rifiutate": []
+  },
+  {
    "id": "18136619611743985",
    "slug": "kloncentaur",
    "ruolo": "reel2l",
@@ -2183,19 +2207,19 @@
    "media_product_type": "REELS",
    "timestamp": "2026-12-19T17:04:14+0000",
    "permalink": "https://www.instagram.com/reel/DhI0jdYhzMu/",
-   "like_count": 5,
+   "like_count": 6,
    "comments_count": 1,
    "insights": {
-    "reach": 1223,
-    "views": 1606,
-    "likes": 5,
+    "reach": 1266,
+    "views": 1667,
+    "likes": 6,
     "comments": 1,
     "shares": 1,
-    "saved": 0,
-    "total_interactions": 7,
-    "ig_reels_avg_watch_time": 11823,
-    "ig_reels_video_view_total_time": 14412874,
-    "reels_skip_rate": 36.4
+    "saved": 2,
+    "total_interactions": 10,
+    "ig_reels_avg_watch_time": 11939,
+    "ig_reels_video_view_total_time": 15044000,
+    "reels_skip_rate": 36.3
    },
    "rifiutate": []
   },
@@ -2210,16 +2234,16 @@
    "like_count": 3,
    "comments_count": 0,
    "insights": {
-    "reach": 179,
-    "views": 258,
+    "reach": 185,
+    "views": 266,
     "likes": 3,
     "comments": 0,
     "shares": 0,
     "saved": 1,
     "total_interactions": 5,
-    "ig_reels_avg_watch_time": 6936,
-    "ig_reels_video_view_total_time": 1227747,
-    "reels_skip_rate": 49.2
+    "ig_reels_avg_watch_time": 6913,
+    "ig_reels_video_view_total_time": 1272018,
+    "reels_skip_rate": 49.5
    },
    "rifiutate": []
   },
@@ -2235,7 +2259,7 @@
    "comments_count": 1,
    "insights": {
     "reach": 46,
-    "views": 130,
+    "views": 131,
     "likes": 1,
     "comments": 1,
     "shares": 0,
@@ -2257,16 +2281,16 @@
    "like_count": 7,
    "comments_count": 0,
    "insights": {
-    "reach": 221,
-    "views": 297,
+    "reach": 223,
+    "views": 304,
     "likes": 7,
     "comments": 0,
     "shares": 1,
     "saved": 0,
     "total_interactions": 8,
-    "ig_reels_avg_watch_time": 7274,
-    "ig_reels_video_view_total_time": 1600403,
-    "reels_skip_rate": 43.2
+    "ig_reels_avg_watch_time": 7376,
+    "ig_reels_video_view_total_time": 1637482,
+    "reels_skip_rate": 42.8
    },
    "rifiutate": []
   },
@@ -2281,15 +2305,15 @@
    "like_count": 14,
    "comments_count": 1,
    "insights": {
-    "reach": 257,
-    "views": 356,
+    "reach": 259,
+    "views": 359,
     "likes": 14,
     "comments": 1,
     "shares": 2,
     "saved": 2,
     "total_interactions": 20,
-    "ig_reels_avg_watch_time": 9136,
-    "ig_reels_video_view_total_time": 2311490,
+    "ig_reels_avg_watch_time": 9172,
+    "ig_reels_video_view_total_time": 2338938,
     "reels_skip_rate": 44.3
    },
    "rifiutate": []
@@ -2305,16 +2329,16 @@
    "like_count": 11,
    "comments_count": 0,
    "insights": {
-    "reach": 208,
-    "views": 262,
+    "reach": 210,
+    "views": 264,
     "likes": 11,
     "comments": 0,
     "shares": 1,
     "saved": 0,
     "total_interactions": 13,
-    "ig_reels_avg_watch_time": 9516,
-    "ig_reels_video_view_total_time": 1931806,
-    "reels_skip_rate": 54.7
+    "ig_reels_avg_watch_time": 9445,
+    "ig_reels_video_view_total_time": 1936421,
+    "reels_skip_rate": 54.6
    },
    "rifiutate": []
   },
@@ -2376,16 +2400,16 @@
    "like_count": 6,
    "comments_count": 1,
    "insights": {
-    "reach": 175,
-    "views": 237,
+    "reach": 176,
+    "views": 238,
     "likes": 6,
     "comments": 1,
     "shares": 0,
     "saved": 0,
     "total_interactions": 7,
-    "ig_reels_avg_watch_time": 6183,
-    "ig_reels_video_view_total_time": 1088278,
-    "reels_skip_rate": 60.2
+    "ig_reels_avg_watch_time": 6152,
+    "ig_reels_video_view_total_time": 1088913,
+    "reels_skip_rate": 60.5
    },
    "rifiutate": []
   },
@@ -2424,8 +2448,8 @@
    "like_count": 6,
    "comments_count": 1,
    "insights": {
-    "reach": 122,
-    "views": 282,
+    "reach": 123,
+    "views": 283,
     "likes": 6,
     "comments": 1,
     "shares": 0,
@@ -2447,16 +2471,16 @@
    "like_count": 6,
    "comments_count": 2,
    "insights": {
-    "reach": 199,
-    "views": 253,
+    "reach": 200,
+    "views": 254,
     "likes": 6,
     "comments": 2,
     "shares": 0,
     "saved": 1,
     "total_interactions": 10,
-    "ig_reels_avg_watch_time": 8087,
-    "ig_reels_video_view_total_time": 1617559,
-    "reels_skip_rate": 57
+    "ig_reels_avg_watch_time": 8052,
+    "ig_reels_video_view_total_time": 1618512,
+    "reels_skip_rate": 57.2
    },
    "rifiutate": []
   },
@@ -2520,15 +2544,15 @@
    "comments_count": 1,
    "insights": {
     "reach": 822,
-    "views": 1056,
+    "views": 1057,
     "likes": 14,
     "comments": 1,
     "shares": 2,
     "saved": 1,
     "total_interactions": 18,
-    "ig_reels_avg_watch_time": 8788,
-    "ig_reels_video_view_total_time": 7215210,
-    "reels_skip_rate": 54
+    "ig_reels_avg_watch_time": 8781,
+    "ig_reels_video_view_total_time": 7218741,
+    "reels_skip_rate": 53.9
    },
    "rifiutate": []
   },
@@ -2543,16 +2567,16 @@
    "like_count": 6,
    "comments_count": 0,
    "insights": {
-    "reach": 186,
-    "views": 227,
+    "reach": 187,
+    "views": 228,
     "likes": 6,
     "comments": 0,
     "shares": 3,
     "saved": 0,
     "total_interactions": 9,
-    "ig_reels_avg_watch_time": 10183,
-    "ig_reels_video_view_total_time": 1914419,
-    "reels_skip_rate": 42.6
+    "ig_reels_avg_watch_time": 10138,
+    "ig_reels_video_view_total_time": 1916239,
+    "reels_skip_rate": 42.9
    },
    "rifiutate": []
   },
@@ -2590,16 +2614,16 @@
    "like_count": 12,
    "comments_count": 6,
    "insights": {
-    "reach": 231,
-    "views": 315,
+    "reach": 232,
+    "views": 316,
     "likes": 12,
     "comments": 6,
     "shares": 1,
     "saved": 2,
     "total_interactions": 21,
-    "ig_reels_avg_watch_time": 11536,
-    "ig_reels_video_view_total_time": 2768644,
-    "reels_skip_rate": 44.4
+    "ig_reels_avg_watch_time": 11497,
+    "ig_reels_video_view_total_time": 2771010,
+    "reels_skip_rate": 44.6
    },
    "rifiutate": []
   },
@@ -2757,8 +2781,8 @@
    "like_count": 7,
    "comments_count": 1,
    "insights": {
-    "reach": 126,
-    "views": 303,
+    "reach": 127,
+    "views": 304,
     "likes": 7,
     "comments": 1,
     "shares": 0,
@@ -4724,7 +4748,7 @@
    "like_count": 14,
    "comments_count": 3,
    "insights": {
-    "reach": 192,
+    "reach": 193,
     "views": 385,
     "likes": 14,
     "comments": 3,
@@ -4819,14 +4843,14 @@
    "comments_count": 0,
    "insights": {
     "reach": 1269,
-    "views": 1506,
+    "views": 1507,
     "likes": 32,
     "comments": 0,
     "shares": 4,
     "saved": 11,
     "total_interactions": 47,
-    "ig_reels_avg_watch_time": 6901,
-    "ig_reels_video_view_total_time": 8854797,
+    "ig_reels_avg_watch_time": 6900,
+    "ig_reels_video_view_total_time": 8859691,
     "reels_skip_rate": 51.2
    },
    "rifiutate": []
@@ -5055,14 +5079,14 @@
    "comments_count": 1,
    "insights": {
     "reach": 814,
-    "views": 988,
+    "views": 989,
     "likes": 29,
     "comments": 1,
     "shares": 5,
     "saved": 2,
     "total_interactions": 37,
-    "ig_reels_avg_watch_time": 8701,
-    "ig_reels_video_view_total_time": 7466061,
+    "ig_reels_avg_watch_time": 8699,
+    "ig_reels_video_view_total_time": 7472474,
     "reels_skip_rate": 52.9
    },
    "rifiutate": []
@@ -6850,15 +6874,15 @@
    "comments_count": 0,
    "insights": {
     "reach": 47,
-    "views": 53,
+    "views": 54,
     "likes": 2,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 2,
-    "ig_reels_avg_watch_time": 5441,
-    "ig_reels_video_view_total_time": 272050,
-    "reels_skip_rate": 64
+    "ig_reels_avg_watch_time": 5352,
+    "ig_reels_video_view_total_time": 272957,
+    "reels_skip_rate": 64.7
    },
    "rifiutate": []
   },
