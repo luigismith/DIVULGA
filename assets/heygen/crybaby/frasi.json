@@ -1,0 +1,42 @@
+{
+ "voce": "ELETTROFONI Dinamo v3 (HeyGen, voice_id 5b3a82eb0fc5420a8f1ce8d9cf786c26)",
+ "verifica": "testo identico alle reel_voce della scheda, verificate su fatti e stile da due verificatori il 04/11/2026; cambiata solo la pronuncia per la voce HeyGen (20/12/2026)",
+ "frasi": [
+  {
+   "ruolo": "battuta1",
+   "scritta": "I pedali wah di Jimi Hendrix escono da una fabbrica di Pescara.",
+   "detta": "I pedali uà di Gìmi Èndrix escono da una fabbrica di Pescara."
+  },
+  {
+   "ruolo": "battuta2",
+   "scritta": "Nel 1966 Brad Plunkett deve risparmiare su un amplificatore Vox.",
+   "detta": "Nel millenovecentosessantasei Brèd Plànkett deve risparmiare su un amplificatore Vox."
+  },
+  {
+   "ruolo": "battuta3",
+   "scritta": "Il suo circuito finisce nella scatola di un pedale del volume Vox.",
+   "detta": "Il suo circuito finisce nella scatola di un pedale del volume Vox."
+  },
+  {
+   "ruolo": "battuta4",
+   "scritta": "Il presidente Joe Benaron lo vuole per i trombettisti, e lo chiama Clyde McCoy.",
+   "detta": "Il presidente Giò Benàron lo vuole per i trombettisti, e lo chiama Clàid Mac Còi."
+  },
+  {
+   "ruolo": "battuta5",
+   "scritta": "Diventa il Cry Baby, e a fine anni '60 lo fanno a Pescara.",
+   "detta": "Diventa il Crài Bèibi, e a fine anni sessanta lo fanno a Pescara."
+  },
+  {
+   "ruolo": "cta",
+   "scritta": "Mandalo a chi attacca Voodoo Child in sala prove.",
+   "detta": "Mandalo a chi attacca Vùdu Ciàild in sala prove."
+  },
+  {
+   "ruolo": "chiusura",
+   "scritta": "Le slide e le fonti sul profilo Elettrofoni.",
+   "detta": "Le slide e le fonti sul profilo Elettròfoni."
+  }
+ ],
+ "nomi_accettati": {}
+}
