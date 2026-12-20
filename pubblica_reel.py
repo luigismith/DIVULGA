@@ -404,6 +404,10 @@ def rifacimento_di_oggi(stato=None):
     oggi = ora.date()
     if not (FINESTRA_REEL[0] <= ora.hour < calendario.ORA_SERA):
         return None
+    if calendario.mezzogiorno_sospeso(oggi):
+        a = calendario.MEZZOGIORNO_SOSPESO[1].strftime("%d/%m")
+        print(f"[reel] reel di mezzogiorno sospeso fino al {a} (proprietario, 20/12/2026)", file=sys.stderr)
+        return None
     if calendario.reel_di_oggi(stato, oggi, "mezzogiorno"):
         return None
     if errore_di_oggi(stato, oggi, "mezzogiorno"):

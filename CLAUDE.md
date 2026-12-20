@@ -182,6 +182,15 @@ l'automazione vive su GitHub Actions, i segreti nei GitHub secrets.
   ritmo di lettura (reel.yml ricostruisce il reel2.mp4); dentro ciascun
   gruppo prima quelle col suono vero. Il 20/11 erano 24, cioè fino a metà
   dicembre: prima che finiscano si decide col proprietario cosa viene dopo.
+  **SOSPESO dal 20 al 26/12/2026** (proprietario, 20/12: «Ferma
+  mezzogiorno»; `MEZZOGIORNO_SOSPESO` in calendario.py, riparte da solo il
+  27). Dal 09 al 18/12 tutti i reel, rifacimenti e schede nuove, stavano
+  fra 150 e 250 account (Synthi AKS alle 18: 229) e i follower erano fermi
+  a 634-635. Ipotesi: due reel al giorno quasi uguali, che Instagram
+  distribuisce sempre meno. Il 27/12 si confrontano col proprietario le
+  coperture delle 18 di questa settimana con quelle dal 10 al 19/12, e si
+  decide se il mezzogiorno torna. In questa settimana un giorno da reel ha
+  UN reel, non due: la rete delle 18:20 non lo segnala come mancante.
   **Dal 10/12/2026 il mezzogiorno è PARLATO** (proprietario, 09/12/2026:
   «sì, prova il parlato a mezzogiorno»; due settimane, poi si confrontano
   `reel3` e `reel2l` col proprietario). Il 09/12 i rifacimenti scritti a

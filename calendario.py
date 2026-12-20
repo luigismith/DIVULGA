@@ -70,6 +70,20 @@ def oggi_si_pubblica(pubblicati, oggi):
 # ciascuna passata, non per la giornata (20/11/2026, vedi REEL_MEZZOGIORNO).
 ORA_SERA = 16
 
+# Reel di mezzogiorno SOSPESO per una settimana (proprietario, 20/12/2026:
+# «Ferma mezzogiorno»). Dal 09 al 18/12 i reel raggiungevano 150-250
+# account, rifacimenti e schede nuove allo stesso modo (Synthi AKS alle 18:
+# 229), e i follower erano fermi a 634-635. L'ipotesi: due reel al giorno
+# quasi uguali, che Instagram distribuisce sempre meno. La prova è una
+# settimana col solo reel delle 18; il 27/12 il mezzogiorno riparte da solo
+# e si confrontano le coperture delle 18 di questa settimana con quelle
+# dal 10 al 19/12. Per prolungare o accorciare si cambia solo questa riga.
+MEZZOGIORNO_SOSPESO = (dt.date(2026, 12, 20), dt.date(2026, 12, 26))
+
+
+def mezzogiorno_sospeso(oggi):
+    return MEZZOGIORNO_SOSPESO[0] <= oggi <= MEZZOGIORNO_SOSPESO[1]
+
 
 def fascia(iso):
     ora = dt.datetime.fromisoformat(iso).astimezone(ROMA).hour
