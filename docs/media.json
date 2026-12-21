@@ -392,6 +392,10 @@
    "file": "tavole/voxcontinental/reel2.jpg",
    "firma": "a06a77cc97f879b3-1"
   },
+  "voyager": {
+   "file": "tavole/voyager/reel2.jpg",
+   "firma": "82757f5237cde396-1"
+  },
   "vp330": {
    "file": "tavole/vp330/reel2.jpg",
    "firma": "fc8d921e9c8d269b-1"
@@ -2362,6 +2366,26 @@
    },
    "firma": "fc341a97747d603e-320-640-1280-1"
   },
+  "voyager": {
+   "1280": "foto/voyager-1280.jpg",
+   "320": "foto/voyager-320.jpg",
+   "640": "foto/voyager-640.jpg",
+   "dimensioni": {
+    "1280": [
+     1120,
+     720
+    ],
+    "320": [
+     320,
+     206
+    ],
+    "640": [
+     640,
+     411
+    ]
+   },
+   "firma": "ede680009fec5bd3-320-640-1280-1"
+  },
   "vp330": {
    "1280": "foto/vp330-1280.jpg",
    "320": "foto/vp330-320.jpg",
@@ -2738,6 +2762,11 @@
    "file": "suoni/voxcontinental.mp3",
    "firma": "590567d8a8539729-23-45-1",
    "secondi": 17.8
+  },
+  "voyager": {
+   "file": "suoni/voyager.mp3",
+   "firma": "d4294c763205820c-0-45-1",
+   "secondi": 45
   },
   "vp330": {
    "file": "suoni/vp330.mp3",
