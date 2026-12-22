@@ -344,3 +344,35 @@ Scartate il 15/12/2026:
   Philicorda, Elka 610: frammenti.
 - **Effetti e voce**: oltre all'EBow niente di nuovo. Pista Korg Poly-61
   (Freesound 453041, CC0) ancora senza disco.
+
+## Rifornimento del 22/12/2026 (automatico, coda da 11 a 14)
+
+Entrate in catalogo, tutte da Freesound (nessuna ascoltata da un orecchio,
+misurate e guardate allo spettrogramma):
+- **Teenage Engineering OP-1** (2011): 432545 «undo.» (slowmountain, CC BY
+  3.0, 2:26), improvvisazione fatta tutta sull'OP-1 e girata al contrario.
+  Estratto 8-53 s, -15,7 LUFS.
+- **Access Virus** (1997): 96478 «Virus_02» (sepal, CC BY 4.0, 72 s con due
+  buchi muti), tratto 28-68 s, picchi compressi (nel reel distorceva). Su Commons ci sono 5 belle foto
+  di un Virus A.
+- **Moog Rogue** (1981): 198878 (bone666138, CC BY 4.0, 37 s), intera, -10,5
+  LUFS. L'unica foto della macchina intera è da 734 px (ritaglio di
+  Clusternote): sgranata, ma si legge. Scartata la foto di un manifesto di
+  strada con un Rogue disegnato: è l'opera di un altro.
+
+Piste buone per le prossime volte (pagine lette il 22/12):
+- **Arturia MiniBrute** (2012): 192604 (HUKO, CC BY 4.0, 1:55, «played by
+  hand»), usabile da 5 a 110 s, -23 LUFS e -27 dal telefono (scura). Foto da
+  6000x4000 di Matt Vanacoro (CC BY 2.0). Storia: Yves Usson e il filtro
+  Steiner-Parker. Manca un disco. In catalogo c'è già il MicroFreak.
+- **Korg Triton** (1999): 157343 «creepy synth» (symphoid, CC0, 39 s, -15,6
+  LUFS). Foto e storia (i Neptunes) da cercare.
+- **Yamaha AN1x**: 108502 (awfulTHEsample, CC0, 50 s), 107759 (32 s).
+- **Korg MS2000**: 353163 (ershe, CC BY 4.0, 4:01, catena dichiarata).
+- **Kawai K4**: 516198 (Analogist, CC0, 4:43); foto su Commons solo 800x600.
+- **Moog Sub 37**: 342135 (CC0, 43 s) ma con un riverbero EMT 250 sopra.
+Scartate: Korg Monologue (con altre macchine, o vento sintetico), Blofeld,
+Kaossilator Pro (campioni a caso), Nord Modular 11116 (24 s, distorto),
+«Dub77» (è FL Studio, non un SY77), Doctor_Dreamchip (sempre più macchine).
+Foto da Commons: dal container `thumb.wikimedia.org` a 1280 px regge una
+decina di file con pause di 1 s, poi 429 per minuti.

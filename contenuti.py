@@ -17892,6 +17892,447 @@ SCHEDE = [
         "verificata": True,
     },
     # ---------------------------------------------------------------- 107
+    # Rifornimento del 22/12/2026. Fatti su due fonti (lette il 22/12/2026):
+    # fondazione 2005 e fondatori (Wikipedia azienda + scheda OP-1; Kouthoofd
+    # anche Happy Mag); prototipo al NAMM 2010 e uscita 2011 (Wikipedia,
+    # Happy Mag, Synthtopia per «unreleased» nel luglio 2010); VL-Tone come
+    # modello (Wikipedia, Happy Mag, SOS); nastro a 4 piste da 6 minuti e
+    # riproduzione al contrario (SOS, manuale Teenage Engineering); 8 motori
+    # all'uscita (SOS, Metropolis), poi 11 (Wikipedia, Happy Mag); radio FM e
+    # sensore di movimento (SOS, Metropolis/Wikipedia); Bon Iver (SOS «Inside
+    # Track», The Current, crediti dell'album); video di «One» (Synthtopia,
+    # pagina Teenage Engineering, Wikipedia); musei: SFMOMA e V&A, schede
+    # dei due musei.
+    # SCARTATI: «con l'OP-1 non è stato fatto One» (solo Wikipedia: nella
+    # scheda resta «pare di no»); il lead di «Scream» di Usher (solo Teenage
+    # Engineering); l'aumento del 35% (solo Wikipedia); lo stop del 2018,
+    # perché le fonti non concordano sull'anno.
+    # Handle: @teenageengineering dal link sul loro sito. Bon Iver: nessun
+    # link trovato sul sito ufficiale, niente tag.
+    {
+        "slug": "op1",
+        "numero": 107,
+        "serie": "I SINTETIZZATORI",
+        "strumento": "Teenage Engineering OP-1",
+        "anno": "2011",
+        "luogo": "Stoccolma, Svezia",
+        "costruttore": "Teenage Engineering",
+        "specifiche": [
+            ("ANNO", "2011"),
+            ("TASTI", "24"),
+            ("NASTRO", "4 piste, 6 min"),
+            ("LUNGO", "28 cm"),
+        ],
+        "gancio": "È lungo 28 centimetri, sembra un giocattolo e sta nella collezione di due musei",
+        "sottotitolo": "Un synth con dentro un registratore a nastro che non esiste, una radio FM e un campionatore da 6 secondi.",
+        "la_macchina": (
+            "In mano è una lastra di alluminio, fredda e più pesante di quanto "
+            "sembri. Ha 24 tasti, 4 manopole colorate e uno schermino. All'uscita i "
+            "motori di sintesi sono 8, poi con gli aggiornamenti diventano 11. C'è un "
+            "campionatore, ci sono il microfono, l'altoparlante e la radio. "
+            "Potete campionare quello che passa in quel momento su una stazione FM, "
+            "oppure usarla per far muovere il suono. I tasti non sentono quanto forte "
+            "suonate, e a me questa cosa pesa più dello schermo piccolo."
+        ),
+        "inventore_nome": "Jesper Kouthoofd e soci",
+        "inventore": (
+            "Teenage Engineering nasce a Stoccolma nel 2005, con Jesper Kouthoofd, "
+            "David Eriksson, Jens Rudberg e David Möllerstedt. L'OP-1 è il loro "
+            "primo prodotto. Il prototipo si vede al NAMM del gennaio 2010 e la "
+            "macchina arriva nel 2011. Il modello che Kouthoofd ha in testa è il Casio "
+            "VL-Tone, la "
+            "calcolatrice che suona. Dice che i limiti sono il pregio più grande "
+            "dell'OP-1. Di solito lo dice chi ha tagliato i costi. Qui ci "
+            "credo di più, perché l'OP-1 non è mai costato poco."
+        ),
+        "come_funziona": (
+            "Quando registrate, sullo schermo girano due bobine. È un nastro finto a "
+            "4 piste che dura 6 minuti in tutto, e si comporta da nastro. Si rallenta, "
+            "si taglia, si fa andare al contrario, anche mentre incide. Non c'è una "
+            "griglia infinita come sul computer. Se i 6 minuti finiscono dovete "
+            "scegliere cosa buttare. Le 4 manopole hanno 4 colori, e sullo schermo la "
+            "cosa che cambia ha il colore della manopola che la muove. Provate a "
+            "spiegare un altro synth con una frase sola."
+        ),
+        "richiami": [
+            ("FIG. 1", "lo schermo del nastro, qui spento"),
+            ("FIG. 2", "4 manopole, 4 colori"),
+            ("FIG. 3", "i tasti 1-4, le piste del nastro"),
+        ],
+        "chi_lusata": [
+            {"artista": "Bon Iver",
+             "nota": "Justin Vernon ci ha costruito buona parte di «22, A Million» (2016)",
+             "ig": None},
+        ],
+        "menzioni_extra": [
+            {"ig": "teenageengineering", "riga": "Lo fanno a Stoccolma: @teenageengineering."},
+        ],
+        "aneddoto": (
+            "Nel luglio 2010 gli Swedish House Mafia pubblicano il video di «One», "
+            "con Pharrell. Il protagonista è un OP-1, e nei negozi l'OP-1 non c'è "
+            "ancora. Synthtopia se ne accorge subito e avverte i lettori, il synth "
+            "del video non è uscito. Per comprarlo bisogna aspettare il 2011. Che nel pezzo suoni "
+            "davvero è un'altra faccenda, e pare di no. Nel 2011 "
+            "il museo d'arte moderna di San Francisco ne prende uno in collezione, "
+            "e qualche anno dopo tocca al Victoria and Albert di Londra."
+        ),
+        "avvertenza": "Il nastro non esiste ma finisce lo stesso, dopo 6 minuti. Riavvolgere con una matita non serve.",
+        "da_ascoltare": {
+            "artista": "Bon Iver", "brano": "22 (OVER S∞∞N)", "anno": "2016",
+            "cosa": "la vocina che ripete «two, two» è Vernon, cantato nell'OP-1 e tagliato a pezzi",
+        },
+        "foto": {
+            "file": "assets/foto/op1/principale.jpg",
+            "autore": "Shuichi KODAMA",
+            "licenza": "CC BY 2.0",
+            "fonte": "Wikimedia Commons",
+            "didascalia": "Un OP-1 nel giugno 2011, appena uscito",
+        },
+        "foto_extra": [
+            {"file": "assets/foto/op1/nastro.jpg",
+             "autore": "GeschnittenBrot", "licenza": "CC BY-SA 2.0", "fonte": "Wikimedia Commons",
+             "didascalia": "Il nastro finto che gira sullo schermo, sotto una luce blu"},
+            {"file": "assets/foto/op1/smem.jpg",
+             "autore": "1904.CC", "licenza": "CC BY 4.0", "fonte": "Wikimedia Commons",
+             "didascalia": "L'OP-1 che si può suonare allo SMEM, il museo dei synth di Friburgo"},
+        ],
+        "fonti": [
+            {"titolo": "Sound On Sound, gennaio 2012",
+             "url": "https://www.soundonsound.com/reviews/teenage-engineering-op1", "data": "2026-12-22"},
+            {"titolo": "Sound On Sound, «Inside Track: Bon Iver»",
+             "url": "https://www.soundonsound.com/techniques/inside-track-bon-iver-22-a-million", "data": "2026-12-22"},
+            {"titolo": "The Current, settembre 2016",
+             "url": "https://blog.thecurrent.org/2016/09/justin-vernon-shares-the-stories-behind-bon-ivers-new-album-22-a-million/", "data": "2026-12-22"},
+            {"titolo": "Synthtopia, 14/07/2010",
+             "url": "https://www.synthtopia.com/content/2010/07/14/swedish-house-mafia-one-your-name-feat-pharrell-official-music-video/", "data": "2026-12-22"},
+            {"titolo": "Teenage Engineering, manuale e «made on OP-1»",
+             "url": "https://teenage.engineering/guides/op-1/original/tape-mode", "data": "2026-12-22"},
+            {"titolo": "SFMOMA",
+             "url": "https://www.sfmoma.org/artwork/2011.225/", "data": "2026-12-22"},
+            {"titolo": "V&A",
+             "url": "https://collections.vam.ac.uk/item/O1344593/op-1-synthesizer-teenage-engineering/", "data": "2026-12-22"},
+            {"titolo": "Happy Mag",
+             "url": "https://happymag.tv/teenage-engineering-op-1/", "data": "2026-12-22"},
+            {"titolo": "Metropolis",
+             "url": "https://metropolismag.com/products/teenage-engineerings-new-synthesizer-is-class-one/", "data": "2026-12-22"},
+            {"titolo": "Wikipedia",
+             "url": "https://en.wikipedia.org/wiki/Teenage_Engineering_OP-1", "data": "2026-12-22"},
+        ],
+        "hashtags": ["#op1", "#teenageengineering", "#sintetizzatore", "#boniver", "#storiadellamusica"],
+        "reel_battute": [
+            ("ELETTROFONI · N. 107", "Un disco dei Bon Iver parte da questa tastierina"),
+            ("TEENAGE ENGINEERING OP-1", "L'OP-1 esce nel 2011 a Stoccolma, ha 24 tasti ed è lungo 28 centimetri."),
+            ("6 MINUTI DI NASTRO", "Nell'OP-1 c'è un registratore a 4 piste, con un nastro che non esiste."),
+            ("JUSTIN VERNON", "Justin Vernon canta nell'OP-1, taglia la voce e sente «two, two»."),
+            ("22, A MILLION · 2016", "Da quel «two, two» parte «22, A Million», il disco dei Bon Iver."),
+        ],
+        "reel_cta": "Mandalo a chi si è lasciato ascoltando Bon Iver",
+        "reel_audio": {
+            # Freesound 432545, «undo.», misurata il 22/12/2026: 146,4 s, -15,8
+            # LUFS, -16,9 sopra i 300 Hz (telefono), nessun silenzio fino alla
+            # coda. Estratto 8-53 s: 45 s, -15,7 LUFS, picco -5,2. Non ascoltata
+            # da un orecchio.
+            "file": "assets/audio/op1/registrazione.mp3", "inizio": 0,
+            "autore": "slowmountain", "licenza": "CC BY 3.0",
+            "fonte": "Freesound",
+            "url": "https://freesound.org/people/slowmountain/sounds/432545/",
+            "cosa": "un'improvvisazione fatta tutta su un OP-1 e fatta suonare al contrario, estratto di 45 secondi",
+        },
+        "verificata": True,
+    },
+    # ---------------------------------------------------------------- 108
+    # Rifornimento del 22/12/2026. Fatti su due fonti (lette il 22/12/2026):
+    # 1997 (Gearnews, MusicRadar, Sound On Sound, sequencer.de); Kemper e
+    # Kirsch, prima i programmatori hardware per Matrix 1000 e Microwave
+    # (sequencer.de, Sound On Sound); 32 manopole e 12 voci (SOS, Vintage
+    # Synth Explorer); 64 onde digitali (SOS, sequencer.de); chip Motorola
+    # della serie 56300 (sequencer.de, MusicRadar); fine produzione del TI2
+    # (Gearnews 08/02/2024, MusicRadar 09/02/2024); Kemper e gli ampli
+    # (NAMM, Gearnews); emulatore che gira col software originale
+    # (MusicRadar, KVR); Trentemøller (sue parole a MusicRadar, Wikipedia).
+    # L'aneddoto è il racconto in prima persona di Paul Nagle, che ne riparla
+    # nella prova del maggio 1998.
+    # SCARTATI: 300 esemplari nel 1997, lancio al Musikmesse e il Nord Lead
+    # come spinta (solo Wikipedia); Nine Inch Nails (nessun disco); C418.
+    # Handle: @trentemoeller già verificato per il MicroFreak;
+    # @kemperamps_official dal link sul loro sito.
+    {
+        "slug": "accessvirus",
+        "numero": 108,
+        "serie": "I SINTETIZZATORI",
+        "strumento": "Access Virus",
+        "anno": "1997",
+        "luogo": "Germania",
+        "costruttore": "Access",
+        "specifiche": [
+            ("ANNO", "1997"),
+            ("VOCI", "12"),
+            ("MANOPOLE", "32"),
+            ("CERVELLO", "DSP Motorola"),
+        ],
+        "gancio": "Nel 1997 un recensore inglese scrive che questo è un virus che si prenderebbe volentieri",
+        "sottotitolo": "Un synth digitale rosso che imita quelli analogici. Chi l'ha fatto poi è passato a imitare gli amplificatori.",
+        "la_macchina": (
+            "È una scatola da tavolo rossa e nera, coi fianchi di legno, 32 manopole "
+            "e nessun tasto. La tastiera la attaccate voi. Ha 12 voci e due filtri che "
+            "si possono mettere in fila o in parallelo. Dentro non c'è un oscillatore "
+            "vero, è tutto calcolo. Però il recensore di Sound On Sound scrive che è "
+            "il miglior filtro digitale che abbia sentito fino a quel giorno. Sui "
+            "bassi storce il naso, gli mancano un po' di calore. Dopo questo, che oggi "
+            "si chiama Virus A, arrivano il B, il C e il TI."
+        ),
+        "inventore_nome": "Christoph Kemper e Guido Kirsch",
+        "inventore": (
+            "Prima del Virus la Access fa pannelli di manopole. Servono a chi ha un "
+            "Oberheim Matrix 1000 o un Waldorf Microwave, due synth ottimi e scomodi "
+            "da programmare, e vuole girare qualcosa invece di scorrere un menu. "
+            "Poi Christoph Kemper e Guido Kirsch si fanno il synth intero, e si vede "
+            "da dove vengono. Kemper dopo si mette a studiare gli ampli per chitarra. "
+            "Dal 2011 il suo nome sta su una macchina che ascolta un amplificatore e "
+            "ne copia il suono. Il Virus resta in produzione fino al 2023 circa."
+        ),
+        "come_funziona": (
+            "Il lavoro lo fa un chip Motorola della famiglia 56300. Gli oscillatori "
+            "fanno le onde classiche, più 64 digitali, e una manopola passa dalle une "
+            "alle altre senza salti. Dopo il primo filtro c'è una saturazione, che "
+            "sporca il suono prima del secondo. Quel chip era così comune che "
+            "adesso c'è un programma che lo imita, e ci fa girare il software "
+            "dei Virus. Quindi oggi un computer finge di essere un Virus, che "
+            "fingeva di essere un synth analogico. A me piace moltissimo."
+        ),
+        "richiami": [
+            ("FIG. 1", "CUTOFF, i due filtri"),
+            ("FIG. 2", "i LED gialli dicono che filtro è"),
+            ("FIG. 3", "SATURATION, la sporcizia"),
+        ],
+        "chi_lusata": [
+            {"artista": "Trentemøller",
+             "nota": "il Virus e un Juno-60, all'epoca di «The Last Resort» (2006) non aveva altri synth",
+             "ig": "trentemoeller"},
+        ],
+        "menzioni_extra": [
+            {"ig": "kemperamps_official", "riga": "Kemper oggi fa ampli: @kemperamps_official."},
+        ],
+        "aneddoto": (
+            "Nell'autunno 1997 a Paul Nagle, di Sound On Sound, arriva in prova un "
+            "Virus di preserie. Lo accende e dentro non c'è neanche un suono. Anche il "
+            "sistema fa i capricci. Allora va sul sito tedesco della Access, trova "
+            "una banca di suoni e una versione più nuova del software, e carica tutto "
+            "via MIDI. Il Virus si pianta ancora una volta, una sola, poi va. In fondo "
+            "alla prova non resiste e scrive che questo è un virus che non gli "
+            "dispiacerebbe prendere. Sei mesi dopo ne scrive ancora, e intanto "
+            "l'ha usato di continuo."
+        ),
+        "avvertenza": "Con Twin Mode ogni nota occupa 2 voci, e da 12 diventano 6. Contatele prima degli accordi a due mani.",
+        "da_ascoltare": {
+            "artista": "Trentemøller", "brano": "Miss You", "anno": "2006",
+            "cosa": "l'ha suonata sul Virus dal vivo, col solo metronomo, in due ore scarse e senza batteria",
+        },
+        "foto": {
+            "file": "assets/foto/accessvirus/principale.jpg",
+            "autore": "stephen mcg, ritaglio di Clusternote",
+            "licenza": "CC BY-SA 3.0",
+            "fonte": "Wikimedia Commons",
+            "ritaglio": True,
+            "didascalia": "Il primo Virus. A destra i due filtri",
+        },
+        "foto_extra": [
+            {"file": "assets/foto/accessvirus/lato.jpg",
+             "autore": "David J", "licenza": "CC BY 2.0", "fonte": "Wikimedia Commons",
+             "didascalia": "Il volume e gli LFO, visti di lato"},
+            {"file": "assets/foto/accessvirus/filtri.jpg",
+             "autore": "David J", "licenza": "CC BY 2.0", "fonte": "Wikimedia Commons",
+             "didascalia": "La sezione dei filtri da vicino"},
+        ],
+        "fonti": [
+            {"titolo": "Paul Nagle, Sound On Sound, novembre 1997",
+             "url": "https://www.soundonsound.com/reviews/access-virus", "data": "2026-12-22"},
+            {"titolo": "Paul Nagle, Sound On Sound, maggio 1998",
+             "url": "https://www.soundonsound.com/reviews/access-virus-0", "data": "2026-12-22"},
+            {"titolo": "sequencer.de",
+             "url": "https://www.sequencer.de/syns/access/Virus_VirusA.html", "data": "2026-12-22"},
+            {"titolo": "Vintage Synth Explorer",
+             "url": "https://www.vintagesynth.com/access/virus", "data": "2026-12-22"},
+            {"titolo": "MusicRadar, 09/02/2024",
+             "url": "https://www.musicradar.com/news/access-virus-ti2-discontinued", "data": "2026-12-22"},
+            {"titolo": "Gearnews, 08/02/2024",
+             "url": "https://www.gearnews.com/?p=174250", "data": "2026-12-22"},
+            {"titolo": "MusicRadar, «The Last Resort»",
+             "url": "https://www.musicradar.com/news/classic-album-trentmoller-on-the-last-resort", "data": "2026-12-22"},
+            {"titolo": "NAMM",
+             "url": "https://www.namm.org/library/oral-history/christoph-kemper", "data": "2026-12-22"},
+            {"titolo": "Wikipedia",
+             "url": "https://en.wikipedia.org/wiki/Access_Virus", "data": "2026-12-22"},
+        ],
+        "hashtags": ["#accessvirus", "#access", "#sintetizzatore", "#trentemoller", "#storiadellamusica"],
+        "reel_battute": [
+            ("ELETTROFONI · N. 108", "Nel 1997 i musicisti vogliono prendersi questo Virus"),
+            ("ACCESS VIRUS", "Il Virus è un synth tedesco, digitale, che imita quelli analogici."),
+            ("32 MANOPOLE", "Il primo Virus ha 32 manopole, 12 voci e nemmeno un tasto."),
+            ("TRENTEMØLLER · 2006", "Trentemøller fa «The Last Resort» con un Virus e un Juno-60."),
+            ("«MISS YOU»", "«Miss You» la suona sul Virus dal vivo, in due ore, col metronomo."),
+        ],
+        "reel_cta": "Mandalo a chi nel 1999 viveva in discoteca",
+        "reel_audio": {
+            # Freesound 96478, «Virus_02.wav», misurata il 22/12/2026: 72,1 s con
+            # 4 s muti in testa e 8 s muti a 20 s. Si usa il secondo tratto,
+            # 28,0-68,2 s: 40,2 s, -23,2 LUFS, -23,4 sopra i 300 Hz, picco
+            # -5,9. Nel primo reel di prova il loudnorm lo portava a +3,1 dBTP
+            # (distorto): compressore 3:1 da -24 dB e limitatore a -9. Suoni a scatti: le pause brevi sono il ritmo. Non ascoltata
+            # da un orecchio.
+            "file": "assets/audio/accessvirus/registrazione.mp3", "inizio": 0,
+            "autore": "sepal", "licenza": "CC BY 4.0",
+            "fonte": "Freesound",
+            "url": "https://freesound.org/people/sepal/sounds/96478/",
+            "cosa": "un suono da rave fatto su un Virus A, col filtro che si apre e si chiude; estratto di 40 secondi, coi picchi abbassati",
+        },
+        "verificata": True,
+    },
+    # ---------------------------------------------------------------- 109
+    # Rifornimento del 22/12/2026. Fatti su due fonti (lette il 22/12/2026):
+    # 1981 (Wikipedia, SMEM, Marketplace), 32 tasti e 2 oscillatori (Wikipedia,
+    # SMEM, One Two Testing 12/1983); alimentatore esterno per risparmiare e
+    # 335 sterline (One Two Testing); stessa forma d'onda per i due
+    # oscillatori (Vintage Synth Explorer, Wikipedia MG-1); Taurus II con la
+    # stessa elettronica (VSE, SMEM, Wikipedia Taurus); MG-1 per Radio Shack
+    # e Paul Schreiber (il suo racconto su Synthtopia, Wikipedia MG-1), 23.000
+    # pezzi (Wikipedia, SMEM); non disegnato da Bob Moog (Marketplace,
+    # Wikipedia); Stereolab: parole di Tim Gane a Musician, dicembre 1997, e
+    # il nome degli Stereolab nell'elenco di Vintage Synth Explorer.
+    # SCARTATI: Peter Gabriel, 808 State, Mr. Oizo, KMFDM (solo VSE); Neutral
+    # Milk Hotel dal vivo nel 2014 (solo Marketplace); il listino a 545
+    # dollari (solo Wikipedia); i 18 mesi di esclusiva di Tandy (solo
+    # Schreiber, e non torna con le date).
+    # Handle: @moogsynthesizers già verificato per il Minimoog. Stereolab:
+    # nessun link trovato sul sito, niente tag.
+    {
+        "slug": "moogrogue",
+        "numero": 109,
+        "serie": "I SINTETIZZATORI",
+        "strumento": "Moog Rogue",
+        "anno": "1981",
+        "luogo": "Stati Uniti",
+        "costruttore": "Moog Music",
+        "specifiche": [
+            ("ANNO", "1981"),
+            ("TASTI", "32"),
+            ("OSCILLATORI", "2"),
+            ("VOCI", "Monofonico"),
+        ],
+        "gancio": "È il Moog dei poveri. Un fonico ci ha fatto passare dentro un gruppo intero",
+        "sottotitolo": "Per tenere basso il prezzo hanno tolto quasi tutto, perfino l'alimentatore. Il filtro l'hanno lasciato.",
+        "la_macchina": (
+            "Il Rogue ha 32 tasti, due oscillatori e suona una nota alla volta. Per "
+            "spendere meno la Moog mette l'alimentatore in una scatoletta a parte, e "
+            "una rivista inglese del 1983 avverte di non scordarla quando si va a "
+            "suonare. I due oscillatori devono usare per forza la stessa forma "
+            "d'onda. C'è un solo inviluppo, due cursori e un interruttore. La stessa "
+            "rivista trova i tasti un po' rumorosi e il basso gran bello. Secondo me "
+            "ha ragione su tutti e due. Costava 335 sterline."
+        ),
+        "inventore_nome": "Paul Schreiber e la Moog Music",
+        "inventore": (
+            "Bob Moog con questo non c'entra. Il disegno viene da un synth fatto per "
+            "Radio Shack, i negozi americani di elettronica, che si chiama Realistic "
+            "MG-1. Paul Schreiber lavora lì, prende le schede che la Moog porta alla "
+            "riunione e le rifà con pezzi da pochi centesimi. L'MG-1 vende circa "
+            "23.000 esemplari, più di ogni altro Moog. Il Rogue, racconta Schreiber, "
+            "è il suo progetto senza la parte di organo e con le rotelle al loro "
+            "posto. La stessa elettronica, coi pedali, diventa il Taurus II."
+        ),
+        "come_funziona": (
+            "I due oscillatori si possono scordare di un soffio, e il suono si "
+            "ingrossa. Oppure si agganciano, il secondo costretto a seguire il primo, "
+            "e viene fuori un ringhio. Tutto passa dal filtro Moog, quello che "
+            "toglie gli acuti e lascia il corpo. C'è anche il sample and hold, che "
+            "pesca altezze a caso una dopo l'altra. E ha un ingresso audio, che "
+            "vuol dire che il filtro lavora anche per gli altri. Ci attaccate una "
+            "chitarra, una voce, quello che volete."
+        ),
+        "richiami": [
+            ("FIG. 1", "2 oscillatori, stessa onda"),
+            ("FIG. 2", "1 inviluppo per tutto"),
+            ("FIG. 3", "il filtro, il pezzo buono"),
+        ],
+        "chi_lusata": [
+            {"artista": "Stereolab",
+             "nota": "ne avevano uno in studio e uno al banco del fonico, per filtrare tutta la band",
+             "ig": None},
+        ],
+        "menzioni_extra": [
+            {"ig": "moogsynthesizers", "riga": "La Moog oggi: @moogsynthesizers."},
+        ],
+        "aneddoto": (
+            "Nel 1997 la rivista Musician mette insieme Bob Moog e dei "
+            "musicisti che comprano i suoi vecchi strumenti usati. Tim Gane degli "
+            "Stereolab racconta che da due o tre anni filtrano quasi tutto con un "
+            "Rogue. Dal vivo il fonico ne tiene uno al banco, e ci passa la band "
+            "intera in un colpo. Moog chiede se ha capito bene, tutta la band dentro "
+            "quel filtro. Gane dice di sì. «Wow», ride Moog, è un sacco di roba per "
+            "un filtro così piccolo, e non viene fuori un suono orrendo? «Sì», "
+            "risponde Gane, «ma con la nostra musica funziona»."
+        ),
+        "avvertenza": "L'alimentatore è fuori, in una scatola nera. Controllate di averla presa prima di chiudere il furgone.",
+        "foto": {
+            "file": "assets/foto/moogrogue/principale.jpg",
+            "autore": "Peter Morgan, ritaglio di Clusternote",
+            "licenza": "CC BY 2.0",
+            "fonte": "Wikimedia Commons",
+            "didascalia": "Un Rogue prima di un concerto, nel maggio 2005",
+        },
+        "foto_extra": [
+            {"file": "assets/foto/moogrogue/palco.jpg",
+             "autore": "Pelle Sten (ritagliata)", "licenza": "CC BY 2.0", "fonte": "Wikimedia Commons",
+             "didascalia": "Un Rogue visto da dietro, a Stoccolma nel 2013"},
+            {"file": "assets/foto/moogrogue/manopole.jpg",
+             "autore": "Peter Morgan", "licenza": "CC BY 2.0", "fonte": "Wikimedia Commons",
+             "didascalia": "Il pannello di sbieco, con KEYBOARD TRACK"},
+            {"file": "assets/foto/moogrogue/sinistra.jpg",
+             "autore": "Peter Morgan", "licenza": "CC BY 2.0", "fonte": "Wikimedia Commons",
+             # macro mezza sfocata: sulla tavola regge, a tutto schermo no
+             "nel_reel": False,
+             "didascalia": "Una manopola del pannello, da vicino"},
+        ],
+        "fonti": [
+            {"titolo": "Musician, dicembre 1997 (su Weezerpedia)",
+             "url": "https://weezerpedia.com/wiki/Musician_Magazine_interview_between_Matt_Sharp,_Tim_Gane,_Roger_Manning_and_Bob_Moog_-_August_18,_1997", "data": "2026-12-22"},
+            {"titolo": "Paul Colbert, One Two Testing, dicembre 1983",
+             "url": "https://www.muzines.co.uk/articles/moog-rogue/4779", "data": "2026-12-22"},
+            {"titolo": "Vintage Synth Explorer",
+             "url": "https://www.vintagesynth.com/moog/rogue", "data": "2026-12-22"},
+            {"titolo": "SMEM, Friburgo",
+             "url": "https://www.smemmusic.ch/index.php/de/node/2370", "data": "2026-12-22"},
+            {"titolo": "Paul Schreiber su Synthtopia",
+             "url": "https://synthtopia.com/?p=18513", "data": "2026-12-22"},
+            {"titolo": "Marketplace, 24/07/2014",
+             "url": "https://www.marketplace.org/story/2014/07/24/when-music-introduces-new-technology", "data": "2026-12-22"},
+            {"titolo": "Wikipedia: Moog Rogue, Concertmate MG-1, Taurus",
+             "url": "https://en.wikipedia.org/wiki/Moog_Concertmate_MG-1", "data": "2026-12-22"},
+        ],
+        "hashtags": ["#moogrogue", "#moog", "#sintetizzatore", "#stereolab", "#storiadellamusica"],
+        "reel_battute": [
+            ("ELETTROFONI · N. 109", "Gli Stereolab passano tutta la band dentro questo Moog"),
+            ("MOOG ROGUE · 1981", "Il Moog Rogue costa poco, ha 32 tasti e suona una nota alla volta."),
+            ("L'INGRESSO AUDIO", "Il Rogue ha un ingresso audio, e il suo filtro lavora anche per gli altri."),
+            ("AL BANCO DEL FONICO", "Il fonico degli Stereolab ci filtra voci, chitarre e organi insieme."),
+            ("BOB MOOG · 1997", "Tim Gane degli Stereolab lo racconta a Bob Moog. Moog ride e dice «Wow»."),
+        ],
+        "reel_cta": "Mandalo al fonico che ti dice sempre di abbassare",
+        "reel_audio": {
+            # Freesound 198878, misurata il 22/12/2026: 37,0 s interi, -10,2
+            # LUFS, LRA 2,3, -11,4 sopra i 300 Hz, nessun silenzio. Spettrogramma:
+            # note a salti, una melodia riconoscibile non c'è. Non ascoltata da
+            # un orecchio. Il Rogue ha il sample and hold, non un arpeggiatore
+            # (l'autore mette «arpeggiator» fra i tag).
+            "file": "assets/audio/moogrogue/registrazione.mp3", "inizio": 0,
+            "autore": "bone666138", "licenza": "CC BY 4.0",
+            "fonte": "Freesound",
+            "url": "https://freesound.org/people/bone666138/sounds/198878/",
+            "cosa": "suoni elettronici fatti con un Moog Rogue, note che saltano in fretta su e giù; intera, 37 secondi",
+        },
+        "verificata": True,
+    },
+    # ---------------------------------------------------------------- 110
     # Prima scheda dopo il 1988 (decisione del proprietario, 16/10/2026:
     # «fino a oggi, Auto-Tune sì, una su quattro va bene»), messa avanti
     # in coda su sua richiesta. Fatti con due fonti indipendenti; SCARTATI
@@ -17905,7 +18346,7 @@ SCHEDE = [
     # Commons o Freesound: il reel usa la sigla.
     {
         "slug": "autotune",
-        "numero": 107,
+        "numero": 110,
         "serie": "GLI EFFETTI",
         "strumento": "Antares Auto-Tune",
         "anno": "1997",
@@ -17991,7 +18432,7 @@ SCHEDE = [
         ],
         "hashtags": ["#autotune", "#antares", "#effettiaudio", "#cher", "#storiadellamusica"],
         "reel_battute": [
-            ("ELETTROFONI · N. 107", "La voce robot di Cher nasce da chi cercava il petrolio"),
+            ("ELETTROFONI · N. 110", "La voce robot di Cher nasce da chi cercava il petrolio"),
             ("EXXON · ANNI '70", "Andy Hildebrand legge i dati sismici con una formula, l'autocorrelazione."),
             ("NAMM · ANNI '90", "A pranzo una donna gli chiede una scatola per cantare intonata."),
             ("ANTARES · 1997", "Auto-Tune nasce dalla formula del petrolio, usata sulla voce."),
@@ -18002,7 +18443,7 @@ SCHEDE = [
     },
     {
         "slug": "lowrey",
-        "numero": 108,
+        "numero": 111,
         "serie": "GLI ORGANI",
         "strumento": "Lowrey DSO",
         "anno": "1965",
@@ -18095,7 +18536,7 @@ SCHEDE = [
         ],
         "hashtags": ["#lowreyorgan", "#lowrey", "#organo", "#beatles", "#storiadellamusica"],
         "reel_battute": [
-            ("ELETTROFONI · N. 108", "Quel clavicembalo dei Beatles è un organo da salotto"),
+            ("ELETTROFONI · N. 111", "Quel clavicembalo dei Beatles è un organo da salotto"),
             ("ABBEY ROAD · 1° MARZO 1967", "McCartney cerca l'attacco di «Lucy in the Sky with Diamonds»."),
             ("LOWREY DSO · CHICAGO", "Il Lowrey si compra a rate, accompagnamento automatico incluso."),
             ("4 REGISTRI INSIEME", "McCartney ne apre 4: clavicembalo, vibrafono, carillon e chitarra."),
@@ -18106,7 +18547,7 @@ SCHEDE = [
     },
     {
         "slug": "wasp",
-        "numero": 109,
+        "numero": 112,
         "serie": "I SINTETIZZATORI",
         "strumento": "EDP Wasp",
         "anno": "1978",
@@ -18198,7 +18639,7 @@ SCHEDE = [
         ],
         "hashtags": ["#edpwasp", "#edp", "#sintetizzatore", "#eurythmics", "#storiadellamusica"],
         "reel_battute": [
-            ("ELETTROFONI · N. 109", "Casale dei Devo: col sudore delle dita suona da solo"),
+            ("ELETTROFONI · N. 112", "Casale dei Devo: col sudore delle dita suona da solo"),
             ("1977 · 10.000 STERLINE", "Wagner suona, Huggett progetta. Presta i soldi un negozio di Londra."),
             ("1978 · 199 STERLINE", "Il Wasp taglia tutto: al posto dei tasti, un adesivo sopra il rame."),
             ("GERALD CASALE · DEVO", "Le piastrine leggono il contatto, e il sudore è un contatto."),
@@ -18209,7 +18650,7 @@ SCHEDE = [
     },
     {
         "slug": "elkarhapsody",
-        "numero": 110,
+        "numero": 113,
         "serie": "GLI ORGANI",
         "strumento": "Elka Rhapsody 490",
         "anno": "1975 circa",
@@ -18299,7 +18740,7 @@ SCHEDE = [
         ],
         "hashtags": ["#elkarhapsody", "#elka", "#stringmachine", "#genesis", "#storiadellamusica"],
         "reel_battute": [
-            ("ELETTROFONI · N. 110", "I Tangerine Dream la suonano. Nessuno sa quando è nata"),
+            ("ELETTROFONI · N. 113", "I Tangerine Dream la suonano. Nessuno sa quando è nata"),
             ("ELKA · ITALIA", "È la Elka Rhapsody 490: 49 tasti e 4 comandi in tutto."),
             ("TRE FONTI, TRE ANNI", "Wikipedia dice 1974, un museo svizzero 1972, chi le ripara 1975."),
             ("HOHNER STRINGVOX", "All'estero la vende la tedesca Hohner, bianca e col nome StringVox."),
@@ -18310,7 +18751,7 @@ SCHEDE = [
     },
     {
         "slug": "taurus",
-        "numero": 111,
+        "numero": 114,
         "serie": "I SINTETIZZATORI",
         "strumento": "Moog Taurus",
         "anno": "1975",
@@ -18396,7 +18837,7 @@ SCHEDE = [
         ],
         "hashtags": ["#moogtaurus", "#moog", "#sintetizzatore", "#genesis", "#storiadellamusica"],
         "reel_battute": [
-            ("ELETTROFONI · N. 111", "Il synth che Genesis e Rush suonano coi piedi"),
+            ("ELETTROFONI · N. 114", "Il synth che Genesis e Rush suonano coi piedi"),
             ("MOOG TAURUS", "13 pedali, 2 oscillatori e un filtro da 24 dB per ottava."),
             ("IL SISTEMA MAI USCITO", "È il terzo pezzo del Constellation, che non uscirà mai."),
             ("DA SOLA", "L'Apollo diventa la Polymoog. La pedaliera esce per conto suo."),
@@ -18407,7 +18848,7 @@ SCHEDE = [
     },
     {
         "slug": "echoplex",
-        "numero": 112,
+        "numero": 115,
         "serie": "GLI EFFETTI",
         "strumento": "Maestro Echoplex",
         "anno": "1959",
@@ -18496,7 +18937,7 @@ SCHEDE = [
         ],
         "hashtags": ["#echoplex", "#maestro", "#effettichitarra", "#ledzeppelin", "#storiadellamusica"],
         "reel_battute": [
-            ("ELETTROFONI · N. 112", "L'eco di Jimmy Page e Van Halen: un anello di nastro"),
+            ("ELETTROFONI · N. 115", "L'eco di Jimmy Page e Van Halen: un anello di nastro"),
             ("MAESTRO ECHOPLEX", "Nel 1959 se ne vendono i primi 500, a Chicago."),
             ("LA TESTINA", "Si sposta la testina, non la velocità: l'intonazione non cambia."),
             ("EP-3, 1970", "Mike Battle, l'inventore, non ama il transistor e lascia la ditta."),
@@ -18507,7 +18948,7 @@ SCHEDE = [
     },
     {
         "slug": "pianet",
-        "numero": 113,
+        "numero": 116,
         "serie": "GLI ELETTROMECCANICI",
         "strumento": "Hohner Pianet",
         "anno": "1962",
@@ -18592,7 +19033,7 @@ SCHEDE = [
         ],
         "hashtags": ["#pianet", "#hohner", "#pianoelettrico", "#beatles", "#storiadellamusica"],
         "reel_battute": [
-            ("ELETTROFONI · N. 113", "«She's Not There» degli Zombies: un Pianet da casa"),
+            ("ELETTROFONI · N. 116", "«She's Not There» degli Zombies: un Pianet da casa"),
             ("HOHNER · 1962", "Un pianoforte elettrico a lamelle, da casa, progettato da Ernst Zacharias."),
             ("COME SUONA", "Un tasto alza il cuscinetto, la lamella vibra, un pickup la amplifica."),
             ("IL GUAIO", "I cuscinetti invecchiano. Molti Pianet anni '60 sono rimasti muti."),
