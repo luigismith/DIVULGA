@@ -1,0 +1,3 @@
+assets/foto/moogrogue/tantolunden.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Moog_Prodigy_%26_Moog_Rogue%2C_Lisa_%26_Kroffe_in_Tantolunden%2C_2013.jpg/1920px-Moog_Prodigy_%26_Moog_Rogue%2C_Lisa_%26_Kroffe_in_Tantolunden%2C_2013.jpg
+assets/foto/moogrogue/principale.jpg https://upload.wikimedia.org/wikipedia/commons/b/b5/Moog_Rogue_angled.jpg
+assets/foto/moogrogue/queens.jpg https://upload.wikimedia.org/wikipedia/commons/b/be/Wizards_of_Mass_Distraction%2C_setting_up%2C_Queens_gig%2C_May_2005.jpg
