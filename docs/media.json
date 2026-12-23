@@ -212,6 +212,10 @@
    "file": "tavole/novachord/reel2.jpg",
    "firma": "b19f9faa58fe654c-1"
   },
+  "ob8": {
+   "file": "tavole/ob8/reel2.jpg",
+   "firma": "8117565db1861b6b-1"
+  },
   "oberheim4voice": {
    "file": "tavole/oberheim4voice/reel2.jpg",
    "firma": "84df21b03ed9bffb-1"
@@ -1466,6 +1470,26 @@
    },
    "firma": "ddd11e363afeff61-320-640-1280-1"
   },
+  "ob8": {
+   "1280": "foto/ob8-1280.jpg",
+   "320": "foto/ob8-320.jpg",
+   "640": "foto/ob8-640.jpg",
+   "dimensioni": {
+    "1280": [
+     1280,
+     765
+    ],
+    "320": [
+     320,
+     191
+    ],
+    "640": [
+     640,
+     383
+    ]
+   },
+   "firma": "bbcb281377e75aac-320-640-1280-1"
+  },
   "oberheim4voice": {
    "1280": "foto/oberheim4voice-1280.jpg",
    "320": "foto/oberheim4voice-320.jpg",
@@ -2616,6 +2640,11 @@
   "nordlead": {
    "file": "suoni/nordlead.mp3",
    "firma": "90e82f22cc765f19-0-45-1",
+   "secondi": 45
+  },
+  "ob8": {
+   "file": "suoni/ob8.mp3",
+   "firma": "7423c9b0ca9812c1-0-45-1",
    "secondi": 45
   },
   "omnichord": {
