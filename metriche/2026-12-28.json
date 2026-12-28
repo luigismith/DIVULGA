@@ -1,11 +1,11 @@
 {
- "raccolta": "2026-12-28T17:00:43.780303+00:00",
+ "raccolta": "2026-12-28T17:31:48.501409+00:00",
  "account": {
   "profilo": {
    "username": "elettrofoni",
    "followers_count": 647,
    "follows_count": 227,
-   "media_count": 231,
+   "media_count": 232,
    "id": "28376552508698630"
   },
   "follower_al_giorno": [
@@ -142,12 +142,6 @@
        "results": [
         {
          "dimension_values": [
-          "STORY"
-         ],
-         "value": 246
-        },
-        {
-         "dimension_values": [
           "REEL"
          ],
          "value": 9689
@@ -157,6 +151,12 @@
           "CAROUSEL_CONTAINER"
          ],
          "value": 500
+        },
+        {
+         "dimension_values": [
+          "STORY"
+         ],
+         "value": 246
         }
        ]
       }
@@ -187,15 +187,15 @@
         },
         {
          "dimension_values": [
-          "STORY"
-         ],
-         "value": 2610
-        },
-        {
-         "dimension_values": [
           "REEL"
          ],
          "value": 27529
+        },
+        {
+         "dimension_values": [
+          "STORY"
+         ],
+         "value": 2610
         }
        ]
       }
@@ -226,15 +226,15 @@
         },
         {
          "dimension_values": [
-          "REEL"
-         ],
-         "value": 887
-        },
-        {
-         "dimension_values": [
           "STORY"
          ],
          "value": 100
+        },
+        {
+         "dimension_values": [
+          "REEL"
+         ],
+         "value": 887
         }
        ]
       }
@@ -2161,15 +2161,15 @@
        "results": [
         {
          "dimension_values": [
-          "FOLLOWER"
-         ],
-         "value": 525
-        },
-        {
-         "dimension_values": [
           "NON_FOLLOWER"
          ],
          "value": 9467
+        },
+        {
+         "dimension_values": [
+          "FOLLOWER"
+         ],
+         "value": 525
         }
        ]
       }
@@ -2182,6 +2182,29 @@
  },
  "media": [
   {
+   "id": "18039731531855511",
+   "slug": "ebow",
+   "ruolo": "carosello",
+   "media_type": "CAROUSEL_ALBUM",
+   "media_product_type": "FEED",
+   "timestamp": "2026-12-28T17:09:19+0000",
+   "permalink": "https://www.instagram.com/p/DhgAU16jn5l/",
+   "like_count": 0,
+   "comments_count": 0,
+   "insights": {
+    "reach": 8,
+    "views": 29,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "follows": 0,
+    "profile_visits": 0
+   },
+   "rifiutate": []
+  },
+  {
    "id": "18093743054302767",
    "slug": "buchla",
    "ruolo": "reel2l",
@@ -2192,16 +2215,16 @@
    "like_count": 0,
    "comments_count": 0,
    "insights": {
-    "reach": 151,
-    "views": 198,
+    "reach": 153,
+    "views": 202,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 1,
     "total_interactions": 1,
-    "ig_reels_avg_watch_time": 4711,
-    "ig_reels_video_view_total_time": 711445,
-    "reels_skip_rate": 64.3
+    "ig_reels_avg_watch_time": 4696,
+    "ig_reels_video_view_total_time": 728007,
+    "reels_skip_rate": 65.2
    },
    "rifiutate": []
   },
