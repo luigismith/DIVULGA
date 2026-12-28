@@ -339,6 +339,16 @@ l'automazione vive su GitHub Actions, i segreti nei GitHub secrets.
   ~3,3 a secondo: quattro a mese sarebbero ~560 dei 600; il workspace è condiviso con un altro progetto, quindi
   la routine guarda i crediti prima (sotto 60 non lo fa, e alle 18 esce un
   rifacimento).
+  **SOSPESO fino alla ricarica dei crediti** (proprietario, 28/12/2026:
+  «Sì» alla domanda «sospendo il reel HeyGen della domenica fino alla
+  ricarica dei crediti dell'11/01?»). Il 27/12 i crediti erano 50: in una
+  settimana l'altro progetto del workspace ne aveva usati ~450. E i due
+  HeyGen di dicembre avevano reso meno dei reel normali (TR-808 252
+  account, Cry Baby 181) costando ~120-140 crediti l'uno. Fino al 16/01 la
+  domenica alle 18 esce un rifacimento (`pubblica_reel.py --oggi` ci
+  ripiega da solo quando non trova un `reel4.mp4` nuovo). Dal 17/01 la
+  routine riprende solo se `get_current_user` dà almeno 150 crediti, e
+  prima si riparla col proprietario di frequenza e durata.
 - **Gli inneschi del reel** (dal 15/11/2026): gli stessi del post, perché
   è `pubblica.yml` a lanciare `reel.yml` nei giorni da reel; in più il
   cron di `reel.yml` alle 18:55 come scorta e la Routine dei reel alle
