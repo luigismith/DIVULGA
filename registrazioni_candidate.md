@@ -376,3 +376,55 @@ Kaossilator Pro (campioni a caso), Nord Modular 11116 (24 s, distorto),
 «Dub77» (è FL Studio, non un SY77), Doctor_Dreamchip (sempre più macchine).
 Foto da Commons: dal container `thumb.wikimedia.org` a 1280 px regge una
 decina di file con pause di 1 s, poi 429 per minuti.
+
+## Rifornimento del 29/12/2026 (automatico, coda da 11 a 14)
+
+Entrate in catalogo (dossier in `bozze/rifornimento_2026-12-29/`; nessuna
+ascoltata da un orecchio: misurate, guardate allo spettrogramma, e rimisurate
+dentro il reel):
+- **Korg Triton** (1999): Freesound 157343 «creepy synth» (symphoid, CC0,
+  39 s), intera. -15,9 LUFS, dal telefono -16,3. È un tappeto scuro, NON il
+  colpo «Tribe» di «Grindin'» di cui parla la scheda, e «cosa» lo dice. Che
+  sia la macchina vera: caricata nel 2012, il Triton in software è del 2019.
+  Foto CC0 di W. B. Jaeger, una sola (la «Triton Extreme» ha la filigrana di
+  un negozio: scartata).
+- **Korg Poly-61** (1982): Freesound 453041 (Analogist, CC0, 2:04), estratto
+  70-115 s, dove il suono si apre. -19,2 LUFS, dal telefono -21,4; nel reel
+  -16,0 e -18,3. Il disco che mancava: Aphex Twin «korg funk 5» (Poly-61M
+  nella lista, 4 fonti), già usato dal Volca Keys: il reel chiude su
+  Homeshake per non avere due finali uguali.
+- **Electro-Harmonix Memory Man** (1976): Freesound 449905 «Rhodes plus
+  Memory Man» (Analogist, CC0, 2:29 con 35 s muti in mezzo), montati
+  70,9-85,6 + 90,4-116,6 s. -17,7 LUFS, dal telefono -18,5. L'autore non
+  dice quale modello; la foto è un fotogramma del video Commons di Pedal of
+  the Day (CC BY 3.0 riletta su YouTube; su Commons «License review
+  needed»), uno Stereo Memory Man; la storia a due fonti è del Deluxe. La
+  scheda dichiara tutte e tre le cose. **Registrazione migliore da
+  prendere**: l'audio di quel video (354 s, chitarra pulita, pedale
+  inquadrato), riga pronta in
+  `bozze/rifornimento_2026-12-29/memoryman_scarichi.txt` per
+  scarica-foto.yml; se passa, sostituirla prima dell'uscita.
+
+Scartata il 29/12/2026: **Magnus Chord Organ** (1958; Freesound 28304,
+HerbertBoland, CC BY 4.0). Scheda scritta (`magnus.py`) ma: è un organo ad
+ance con una ventola, non un elettrofono; i fatti centrali (250.000 venduti,
+gli organi ad accordi di Castelfidardo per gli USA) stanno solo su Billboard
+dell'11/05/1959; nessun artista a due fonti. Se un giorno si trova la
+seconda fonte su Castelfidardo, è una bella storia del filone italiano.
+worldradiohistory.com (Billboard in PDF) si scarica dal container.
+
+Altri scarti del 29/12 (dettagli nei dossier): Crumar Compac-piano
+(Freesound 173127: 11 kHz, -33 LUFS, buchi), Yamaha Electone D-85
+(multicampione), Wersi PianoStar, Excelsior 1961, Korg BX-3 (passa da un M1),
+Yamaha TX81Z (Commons «Tx81z.ogg», PD, 79 s: nessuna foto usabile), Korg
+Mono/Poly (Freesound 25595/25952, CC0, 24-27 s di note di basso: foto ci
+sono, artista da cercare), CS-30 (drone), SH-1000 (NC). Niente di libero per
+CP-70, Clavioline, Chamberlin, Vox Jaguar, Gibson G-101, Guitaret, Solovox.
+Analogist su Freesound ha solo 23 suoni: finiti. Boss HM-2: licenza ancora
+in revisione su Commons, non valutato all'ascolto.
+Piste: **MXR Flanger** (Commons «Flanger demonstration on guitar.ogv», CC BY
+4.0, licenza rivista, 48 s: foto e storia da verificare); riverbero a molla
+Accutronics (Commons, CC BY-SA 3.0 da Vimeo, 61 s, non valutato).
+Ambiente: nel container Playwright per Python non c'è (pip install
+playwright) e cerca una build di Chromium che manca: i generatori vanno con
+`ELETTROFONI_CHROMIUM=/opt/pw-browsers/chromium`.

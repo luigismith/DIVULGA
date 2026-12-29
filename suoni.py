@@ -275,6 +275,7 @@ VOCE_SCHEDA = {
     # rifornimento del 08/12/2026
     "kloncentaur": "studio", "voyager": "sega", "ob8": "sega", "ekomicky": "organo", "ebow": "corda", "monomachine": "sega",
     "op1": "nastro", "accessvirus": "acido", "moogrogue": "sega",
+    "triton": "fm", "poly61": "sega", "memoryman": "studio",
     # rifornimento del 01/12/2026
     "mc505": "sega", "synthiaks": "studio",
     # elettronica da pochi soldi

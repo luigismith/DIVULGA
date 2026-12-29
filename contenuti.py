@@ -18332,7 +18332,1043 @@ SCHEDE = [
         },
         "verificata": True,
     },
-    # ---------------------------------------------------------------- 110
+    # ---------------------------------------------------------------- TRITON
+    # Dossier: bozze/rifornimento_2026-12-29/triton.py
+    # Rifornimento del 29/12/2026, famiglia «macchine posteriori al 1988».
+    # KORG TRITON (Korg, 1999) — fatti, ognuno su due fonti lette il 29/12/2026.
+    # Wikipedia «Korg Triton» conta poco come fonte indipendente: quasi tutto
+    # quello che dice rimanda a Sound On Sound, che ho letto direttamente.
+    # Due documenti primari di Korg (il Basic Guide e il Voice Name List, PDF
+    # sul sito Korg) li tratto come il pannello di una macchina.
+    # - esce nel 1999: Korg, «The TRITON Story» («TRITON was released in
+    #   1999»); Sound On Sound (Derek Johnson e Debbie Poyser, giugno 1999, la
+    #   prova); Wired (Ashwin Rodrigues, 02/08/2024); Vintage Synth Explorer.
+    # - erede della Trinity del 1995, che era cara; il Triton costa meno: Korg
+    #   («an unaffordably high price tag... a successor to the TRINITY that
+    #   would have a lower price»); SOS 1999 (Trinity «at its premium price»,
+    #   Triton «at a price some £600 less than Trinity on its launch»). Le 600
+    #   sterline le dà solo SOS: nella scheda scrivo «costa meno» e basta.
+    # - argento, colore raro per una tastiera: Korg («a very rare color for
+    #   synthesizers at the time»); SOS («Like Trinity, Triton is silver... a
+    #   subtle sparkle finish»); la foto.
+    # - schermo che si comanda col dito (TouchView): Korg Basic Guide («directly
+    #   touching a large 320 × 240 pixel LCD screen»); SOS («The touch-screen
+    #   still dominates»); VSE; sulla foto si legge «TouchView» sotto lo schermo.
+    #   I 320x240 punti li dà solo il manuale: nella scheda non ci sono.
+    # - 62 voci, quasi il doppio della Trinity (32): Korg («62 voice polyphony,
+    #   almost double that of TRINITY»); SOS («62-note polyphony... Trinity
+    #   offers only 32 notes»); VSE.
+    # - 62 note con un oscillatore per programma, 31 con due: Korg Basic Guide
+    #   («In the case of Single the maximum polyphony is 62 notes, and in the
+    #   case of Double the maximum polyphony is 31 notes»); VSE («62
+    #   oscillators in single mode / 31 voices... in double mode»); SOS («Up
+    #   to two of these can be combined (as 'oscillators') in a Program»).
+    # - sintesi HI (Hyper Integrated): Korg; SOS; VSE; Sonicstate.
+    # - 32 MB di campioni in ROM, 425 multicampioni e 413 campioni di
+    #   batteria: SOS («Triton has 425 multisamples, plus 413 single drum
+    #   samples»); VSE («32 Mbyte PCM ROM, 425 multi-samples + 413 drum
+    #   samples»); Korg Voice Name List (l'elenco dei campioni di batteria
+    #   arriva a 413).
+    # - oscillatore, filtro risonante, amplificatore, poi gli effetti; fino a
+    #   8 programmi in una combinazione: SOS («The basic signal path of
+    #   oscillator, resonant filter and amplifier», «up to eight Programs can
+    #   be layered, split or crossfaded in a Combi»); Korg Basic Guide.
+    # - 5 effetti insert, 2 master, un equalizzatore: Korg («five insert
+    #   effects, two master effects, and a master EQ»); SOS; VSE.
+    # - sequencer a 16 tracce: SOS («largely linear 16-track device»); VSE;
+    #   Korg («16-track, 200,000-note sequencer», parlando del Le che lo
+    #   eredita).
+    # - 2 arpeggiatori polifonici: Korg («dual polyphonic arpeggiator»); SOS
+    #   («The dual arpeggiator»); VSE.
+    # - campionatore a 16 bit e 48 kHz, 16 MB di memoria che si portano a 64:
+    #   SOS («16-bit mono or stereo sampling, at a fixed 48kHz sample rate.
+    #   Maximum sample RAM is 64Mb, though initially 16Mb is installed»); VSE
+    #   («16 bit, 48 kHz... 16 MB memory standard, expandable to 64 MB»).
+    # - la memoria dei campioni e del sequencer è volatile, si salva su
+    #   dischetto: Korg Basic Guide («This memory is volatile, and the data
+    #   will be lost when the power is turned off», detto sia della memoria
+    #   del sequencer sia di quella dei campioni; «save it on a floppy disk»);
+    #   SOS («Triton's RAM is volatile (Trinity's sample RAM was flash), so if
+    #   the synth is switched off, unsaved samples and sequences are lost»);
+    #   VSE (lettore di dischetti da 3,5 pollici). Su questo poggia
+    #   l'AVVERTENZA.
+    # - tre misure, 61, 76 (Pro) e 88 tasti (ProX): Korg; VSE; Wikipedia.
+    # - Triton Extreme, 2004, blu scuro, con una valvola vera («Valve Force»):
+    #   Korg («TRITON Extreme in 2004... navy blue... the installation of a
+    #   vacuum tube»); SOS (maggio 2004, soundonsound.com/reviews/
+    #   korg-triton-extreme: «using a real valve on the output of a digital
+    #   instrument»). VERIFICATO MA NON USATO: la didascalia sforava i 2.200
+    #   caratteri e la foto dell'Extreme è scartata (vedi FOTO).
+    # - i programmatori dei suoni di Korg vengono da più paesi e si incontrano
+    #   di persona per decidere cosa entra: Korg («we got KORG's product
+    #   specialists from around the world together and put them in a confined
+    #   space for a week»); Wired («Lehmkuhl would fly to Japan to meet with
+    #   other programmers from around the world. They'd all meet in person,
+    #   play their sounds, vote, argue»).
+    # - John «Skippy» Lehmkuhl, americano, in Korg dal 1988, fra chi ha fatto
+    #   i suoni del Triton: Wired («moved from Seattle to Los Angeles in
+    #   1988... has worked on... the M1, O1/W, Wavestation, and of course, the
+    #   Triton»); Pop Disciple (11/01/2018: «Since 1988, he has been one of a
+    #   handful of sound designers that program sounds in Korg Synthesizers
+    #   including the M1, O1W, Wavestation, Wavedrum, Trinity, Triton»).
+    # - il nome. Due versioni, tutte e due dichiarate nella scheda come tali.
+    #   SOS 1999: «It's easy to see why Korg chose 'Triton', the name of a
+    #   minor sea-god in Greek mythology» (è una supposizione dei due
+    #   recensori). Korg: «we were always looking for a word for the name that
+    #   started with 'TRI'. We had about 200 proposals... we suddenly thought
+    #   of 'TRITON'».
+    # - nei suoni di fabbrica: programma B116 «Percussion Kit» (categoria
+    #   Drums), B048 «Gliding Squares» (FastSynth), B069 «Strato-Chime»
+    #   (Guitar/Plucked); combinazione A000 «Romance Layers»; campione di
+    #   batteria 369 «Tribe», che nel kit 009 «Percussion Kit» sta sul tasto
+    #   C#2: Korg Voice Name List (TRITON_VNL_EFG2.pdf, documento primario).
+    #   «Tribe» nel B116 Percussion Kit lo dice anche Wired («Tucked in the
+    #   B116 Percussion Kit of the Korg Triton synthesizer is the familiar
+    #   sound... it is officially called "Tribe"»).
+    # - «Grindin'» dei Clipse (2002), prodotta dai Neptunes (Pharrell Williams
+    #   e Chad Hugo): le percussioni vengono dal Percussion Kit del Triton.
+    #   Wired 2024; Splice (Max Rewak, 17/11/2020: «the percussion from its
+    #   timeless beat is comprised entirely of presets from the KORG TRITON...
+    #   'B116: Percussion Kit'»); Hip Hop Hero / Far Out (22/01/2023);
+    #   Sonicstate (midierror, 29/09/2026: «Clipse - Grindin' (B116
+    #   Percussion Kit)»). Il 2002: Wired; Wikipedia «Grindin'».
+    #   Splice dichiara di averlo preso dal blog di Mathew Garland, e
+    #   Sonicstate riporta un video: non so quante di queste quattro fonti
+    #   siano davvero indipendenti. Wired però ha parlato con chi ha fatto il
+    #   suono, e il nome sta nell'elenco di Korg.
+    # - il colpo sembra una portiera di metallo sbattuta; base quasi vuota: Wired
+    #   («The sound resembles a metal door, or maybe a locker, slamming», «The
+    #   song's sparse beat»); Complex 2019 (parla di «drums that sound like
+    #   slamming car doors» per l'eskibeat, stessa patch); Wikipedia.
+    # - i ragazzi la rifanno sui tavoli della mensa: Wired («hearing the beat
+    #   knocked out on a cafeteria table»); Splice («the most classic example
+    #   of a 'lunch table beat'... kids can bang it out on a lunch table»).
+    # - «Rock Your Body» di Justin Timberlake, la chitarra è Strato-Chime:
+    #   Hip Hop Hero («'Rock Your Body'... This sound was straight from the
+    #   Triton... Korg had named the sonic 'Strato-Chime'»); Sonicstate
+    #   («Justin Timberlake - Rock Your Body (B069 Strato-Chime)»); il nome
+    #   del programma nel Voice Name List. Niente anno nella scheda: la pagina
+    #   Wikipedia del brano dal container dava 429.
+    # - Wiley, «Eskimo» (2002), sul programma Gliding Squares; da lì il suono
+    #   «eski»: Hip Hop Hero («in 2002, he produced and released an
+    #   instrumental... 'Eskimo'. Produced using a sound in the Triton called
+    #   'Gliding Square'»); FACT (27/08/2015: «Wiley's trademark style of
+    #   grime production, which uses the Korg Triton's gliding squares preset
+    #   and EMU percussion clicks to create a hollow, icy sound (hence the
+    #   eski name)»); Complex (Son Raw, 29/02/2016: «patches like Gliding
+    #   Squares and AMS Feedback... made up the backbone of Wiley, Geeneus and
+    #   Waifer's bass lines»); Complex (Son Raw, 06/08/2019: «"Eskimo", the
+    #   track that gave Wiley's signature style its name»).
+    # - Timbaland fra chi lo usava: Korg («From Timbaland to The Neptunes,
+    #   Swizz Beats...»); Complex 2016 («favoured by super-producers like
+    #   Timbaland and The Neptunes»). Nessun brano: la scheda lo dice.
+    # - oggi c'è anche in software: Korg (la pagina è quella del Triton per
+    #   Mac e Windows); Wired («sounds from the synth are available as digital
+    #   plug-ins»). L'annuncio di Korg è del 22/11/2019 (korg.com/uk/news/
+    #   2019/1122, dal risultato di ricerca; pagina non aperta).
+    #
+    # FATTI SCARTATI
+    # - LA STORIA PIÙ BELLA, E RESTA FUORI: «Tribe» l'avrebbe fatto John
+    #   Lehmkuhl da una seduta con dei suonatori di taiko giapponesi, con sotto
+    #   la sua voce e quella di Jack Hotop che fanno «huaah!», e l'avrebbero
+    #   accorciato per farlo stare nella memoria. Lo racconta lui a Wired, «to
+    #   the best of his recollection». Wikipedia «Grindin'» cita Wired.
+    #   Nessun'altra fonte trovata (cercato: NAMM Oral History, Pop Disciple,
+    #   midi.org su Hotop). Una fonte sola, per quanto diretta. Se la sessione
+    #   principale accetta un «racconta lui a Wired», è l'aneddoto da mettere.
+    #   Che nel Percussion Kit ci siano due campioni di taiko (C1: Taiko-Rim,
+    #   Taiko-Open) lo dice il Voice Name List, ma non prova niente su Tribe.
+    # - Lehmkuhl «responsabile delle batterie» e del kit «Rap», i due
+    #   programmatori tedeschi che volevano una tuba: solo Wired.
+    # - il Triton esposto al Museum of London nella mostra «Grime Stories»
+    #   (2022): lo dice Hip Hop Hero. Il New York Times (ripreso da artdaily)
+    #   dice che in mostra c'era «a gray Trinity Korg keyboard owned by Jammer
+    #   and borrowed by Skepta to produce "That's Not Me"». Le fonti non
+    #   concordano sul modello: fuori.
+    # - Skepta, «That's Not Me» (2014): i-D (Hattie Collins, 16/04/2018) dice
+    #   un Triton rack «that Wiley and Jammer recorded with»; il New York
+    #   Times dice Trinity. Fuori.
+    # - «tutta la base di Grindin' con tre tasti»: solo Hip Hop Hero.
+    # - la stessa chitarra in «Frontin'», «Milkshake» e «I Just Wanna Love U»:
+    #   Hip Hop Hero dice Strato-Chime, Sonicstate per «I Just Wanna Love U»
+    #   dice C021 «Nu Strat». Resta solo «Rock Your Body».
+    # - Chad Hugo nel 2003 a Sound & Recording («using the Korg Triton and the
+    #   Korg MicroKorg a lot»): solo Hip Hop Hero (Reverb, che pare riportarla,
+    #   dal container dà 403).
+    # - Eminem, «The Real Slim Shady» (B056 HarpsyKorg): Sonicstate; Korg
+    #   elenca Tommy Coster Jr. fra gli artisti con quel titolo accanto, ma
+    #   non dice che il suono sia quello. Fuori.
+    # - Wiley, «Wot Do U Call It?»: solo Wikipedia (che cita Complex 2016,
+    #   dove il titolo non c'è). Le 10.000 copie di «Eskimo»: Complex scrive
+    #   «allegedly».
+    # - il chip TG96, tre anni di sviluppo, e il perché di 62 voci e non 64
+    #   («for reasons connected with its built-in sampler»): solo SOS.
+    # - i bassi pieni del Triton dovuti al convertitore D/A: solo Korg.
+    # - la prima presentazione alla Musikmesse con Adam Wakeman e Steve
+    #   McNally: solo una didascalia di Korg.
+    # - prezzi: 600 sterline meno della Trinity (solo SOS), 900 dollari meno
+    #   (solo Wikipedia, senza fonte).
+    # - il Korg M3 come successore nel 2007: Wikipedia; la pagina di SOS sull'M3
+    #   dà 410. Non serve alla scheda.
+    # - «una delle tastiere più vendute degli anni 2000»: Wikipedia stessa ci
+    #   ha messo «citation needed».
+    #
+    # HANDLE
+    # - @korgofficial: già usato in contenuti.py (ARP 2600, MS-20, Volca,
+    #   Donca-Matic), verificato il 28/10/2026 dal piè di pagina di korg.com.
+    #   NON ricontrollato oggi. I seguiti dal proprietario lo comprendono già.
+    # - The Neptunes, Pharrell Williams, Clipse, Wiley, Justin Timberlake,
+    #   Timbaland: nessun handle verificato in questa sessione, «ig» None.
+    #
+    # FOTO (pagina letta il 29/12/2026, vista a schermo prima di scrivere)
+    # principale:
+    #   https://commons.wikimedia.org/wiki/File:Korg_Triton_Classic_-_Music_Workstation_Sampler.jpg
+    #   W. B. Jaeger (User:W. B. Jaeger), opera propria, caricata il
+    #   10/09/2023, CC0 1.0. Originale 4062x1459, scaricata a 1280 (1280x460)
+    #   da thumb.wikimedia.org. Un Triton «Classic» da 61 tasti scontornato sul
+    #   bianco, visto dall'alto: KORG a sinistra, TRITON a destra con
+    #   l'adesivo «V2», lo schermo acceso al centro dove si legge «000:
+    #   Romance Layers» (la prima combinazione di fabbrica, A000 nel Voice
+    #   Name List), sotto lo schermo «TouchView», 4 manopole a sinistra e 3 a
+    #   destra, joystick e nastro in basso a sinistra. Col multiply sta bene
+    #   sulla carta. È larghissima (2,8:1): «ritaglio»: True per vederla
+    #   intera; se una banda la taglia, il punto di fuoco è lo schermo.
+    #   Nessun marchio d'altri.
+    # foto_extra: NESSUNA, per ora.
+    #   Scartata: «Korg TRITON Extreme.jpg» (Anzeigen, 2008, «own work», PD):
+    #   scaricata e guardata, in basso a sinistra c'è la filigrana di un
+    #   negozio (si legge «…MUSIC», pare Gear4music). È una foto da catalogo
+    #   caricata come propria: stesso caso della Syntorchestra. Cancellata.
+    #   Scartate senza scaricarle: «TRITON.jpg» (PD, ma 1262x330 ingrandita da
+    #   631x165), «Korg triton.jpg» (604x402), «Triton rack adjusted.jpg»
+    #   (800x510). Le altre della categoria sono palchi con musicisti.
+    #   Non vista: «Korg Triton Studio & Pro.png» (Cyberjobe, ritaglio di
+    #   Clusternote, PD, 1328x996, un Triton Studio sopra e un Pro sotto): il
+    #   thumbnail dava 429. Sta in triton_scarichi.txt; va GUARDATA prima di
+    #   scriverle una didascalia, e nasce da «Korg triton.jpg» che è 604x402,
+    #   quindi è probabile che sia un ingrandimento sgranato.
+    #
+    # REGISTRAZIONE
+    #   Pagina: https://freesound.org/people/symphoid/sounds/157343/
+    #   Anteprima: https://cdn.freesound.org/previews/157/157343_7604-hq.mp3
+    #   symphoid, «creepy synth.wav», caricata il 05/06/2012, CC0 (letta sulla
+    #   pagina), 0:39,013, wav 96 kHz 24 bit stereo. Descrizione: «A creeping
+    #   binaural loop made on a Korg Triton.»
+    #   CHE SIA LA MACCHINA VERA: nel giugno 2012 un Triton in software non
+    #   esisteva. Korg lo annuncia nel novembre 2019 (vedi sopra), 7 anni dopo.
+    #   È lo stesso ragionamento del JD-800 (Freesound 58, del 2005). Lo stesso
+    #   autore ha altri sette file «made with a Korg Triton» fra il 2012 e il
+    #   2013. Resta una dichiarazione dell'autore su QUALE Triton (Classic,
+    #   Le, Studio, Extreme): non lo dice, e la scheda nemmeno.
+    #   Estratto: 0,0-38,6 s, cioè tutta (gli ultimi 0,9 s erano già coda a
+    #   -50 dB), dissolvenza di 1,2 s in fondo, mp3 192k, livello originale.
+    #   MISURATO il 29/12/2026: durata 38,6 s; -15,9 LUFS integrati, LRA 5,1;
+    #   dal telefono (passa-alto a 300 Hz) -16,3 LUFS, cioè solo 0,4 dB
+    #   sotto: l'energia sta fra 350 e 900 Hz e un telefono la rende tutta;
+    #   picco -3,7 dBFS; nessun silenzio prima di 38,1 s (silencedetect -45
+    #   dB, 0,3 s), cioè solo la dissolvenza finale. Parte piano: -26 dB RMS
+    #   nel primo secondo, -20 dal sesto, -17/-18 da metà.
+    #   Spettrogramma guardato (showspectrumpic): righe di armonici regolari
+    #   fino a 14-16 kHz, blocchi di 2-4 s che si danno il cambio, nessun
+    #   fischio fisso, nessun buco, niente che saturi.
+    #   Cosa c'è dentro (stima delle altezze, NON ascoltata da un orecchio):
+    #   note tenute che girano fra la (440 Hz), fa (349) e sol (392), un
+    #   cambio ogni 2-4 s, con armonici alti che entrano ed escono. È un loop,
+    #   non una melodia riconoscibile.
+    #   LIMITE: non è uno dei suoni di cui parla la scheda (né Tribe né
+    #   Gliding Squares). È un Triton vero che fa un tappeto scuro. Di
+    #   registrazioni libere del Percussion Kit non ne ho trovate.
+    #   Riserve dello stesso autore, viste e misurate: 157356 «harmonic
+    #   madness» (CC0, 52 s, -25,9 LUFS, più rado, gli ultimi 13 s quasi
+    #   vuoti); 157339 «wet slaps» (CC0, 29 s, -28,5 LUFS). Altre: 271192
+    #   «Dementia (part 1)» (OverlookHotelRecords, CC BY 4.0, 5:41, 2015, «my
+    #   Korg Triton», non scaricata). Scartate: 52301 (piano su un Triton Le,
+    #   -39 LUFS e 8 s muti), 173852 e 180171 (con riverbero e delay aggiunti,
+    #   19 e 23 s), 621148 e 532906 (NC, e la prima è il plug-in), 734855 e
+    #   734052 (2024, «made in korg triton»: dopo il 2019 non si distingue
+    #   più la tastiera dal plug-in).
+    #
+    # TIMBRO proposto per suoni.VOCE_SCHEDA: "fm" (come korgm1, vfx e mirage:
+    # le tastiere digitali a campioni stanno lì).
+    {
+        "slug": "triton",
+        "numero": 110,
+        "serie": "I SINTETIZZATORI",
+        "strumento": "Korg Triton",
+        "anno": "1999",
+        "luogo": "Tokyo, Giappone",
+        "costruttore": "Korg",
+        "specifiche": [
+            ("USCITA", "1999"),
+            ("VOCI", "62"),
+            ("MEMORIA PCM", "32 MB"),
+            ("TASTI", "61, 76 o 88"),
+        ],
+        "gancio": "In «Grindin'» c'è un colpo che sembra una portiera sbattuta. Usciva così dalla scatola di una tastiera Korg",
+        "sottotitolo": "Una workstation argento con lo schermo che si tocca. Nel 1999 prende il posto della Trinity, e costa meno.",
+        "la_macchina": (
+            "È argento, e nel 1999 una tastiera argento si notava. In mezzo ha "
+            "uno schermo grande che si comanda col dito. Le voci sono 62, quasi "
+            "il doppio della Trinity. Dentro ci sono un sequencer a 16 tracce, "
+            "2 arpeggiatori che suonano anche accordi e ritmi di batteria, e un "
+            "campionatore. La fanno in tre misure, da 61, 76 e 88 tasti. Io "
+            "prenderei quella da 61. Le cose per cui il Triton si ricorda sono "
+            "colpi di batteria e bassi, e 88 tasti pesati lì non servono a "
+            "niente."
+        ),
+        "inventore_nome": "Korg, e chi le ha fatto i suoni",
+        "inventore": (
+            "Un inventore con nome e cognome qui non c'è. C'è una ditta che "
+            "deve sostituire la Trinity del 1995, troppo cara, con qualcosa che "
+            "costi meno. E ci sono i programmatori dei suoni. Korg li ha in "
+            "giro per il mondo e li fa incontrare di persona per decidere cosa "
+            "entra nella macchina. Uno è l'americano John Lehmkuhl, in ditta "
+            "dal 1988. Sul nome le versioni sono due. Sound On Sound, nel "
+            "1999, pensa al dio marino dei greci. Korg racconta che cercavano "
+            "una parola che cominciasse per TRI, e che Triton è saltato fuori "
+            "dopo circa 200 proposte. Io credo a Korg, che è meno poetica."
+        ),
+        "come_funziona": (
+            "Korg la chiama sintesi HI, Hyper Integrated. Tolto il nome, "
+            "funziona così. Ogni suono parte da una registrazione presa dai 32 "
+            "MB di memoria, dove stanno 425 strumenti e 413 colpi di batteria. "
+            "Un programma ne usa una o due, le passa in un filtro e in un "
+            "amplificatore, poi negli effetti. Ce ne sono 5 da mettere sui "
+            "singoli suoni e 2 su tutto. Se il programma usa 2 registrazioni "
+            "le voci si dimezzano, e da 62 diventano 31. Il campionatore "
+            "registra a 16 bit e 48 kHz in 16 MB, che si portano a 64. Fino a "
+            "8 programmi insieme fanno una combinazione. Quella sullo schermo "
+            "nella foto è la prima della lista, Romance Layers."
+        ),
+        "richiami": [
+            ("FIG. 1", "Lo schermo si comanda col dito"),
+            ("FIG. 2", "2 arpeggiatori polifonici"),
+            ("FIG. 3", "Campionatore a 16 bit e 48 kHz"),
+        ],
+        "chi_lusata": [
+            {"artista": "The Neptunes",
+             "nota": "le percussioni di «Grindin'» dei Clipse (2002) vengono dal programma B116, Percussion Kit", "ig": None},
+            {"artista": "Wiley",
+             "nota": "«Eskimo» (2002) sta sul programma Gliding Squares, e da quel suono vuoto e freddo viene il nome «eski»", "ig": None},
+            {"artista": "Justin Timberlake",
+             "nota": "la chitarra di «Rock Your Body» è il programma Strato-Chime, e producono ancora i Neptunes", "ig": None},
+            {"artista": "Timbaland",
+             "nota": "Korg e Complex lo mettono fra chi lo usava, ma un brano preciso non l'ho trovato", "ig": None},
+        ],
+        "menzioni_extra": [
+            {"ig": "korgofficial",
+             "riga": "Oggi il Triton c'è anche in software, sempre di @korgofficial."},
+        ],
+        "aneddoto": (
+            "Nel 2002 esce «Grindin'» dei Clipse. La producono i Neptunes, cioè "
+            "Pharrell Williams e Chad Hugo. La base è quasi vuota. Ci sono dei "
+            "colpi, e uno sembra una portiera di metallo sbattuta. Nelle scuole "
+            "americane i ragazzi la rifanno a mani nude sui tavoli della mensa. "
+            "Quel colpo non è stato registrato per il disco. Sta nel Triton fin "
+            "dalla fabbrica. Ho aperto l'elenco dei suoni che Korg dà con la "
+            "macchina e l'ho cercato. È il campione di batteria numero 369, nel "
+            "Percussion Kit sta sul tasto C#2, e ha un nome. Si chiama Tribe."
+        ),
+        "avvertenza": "Campioni e sequenze stanno in una memoria che si svuota. Prima di spegnere il Triton salvate sul dischetto, o domani il pezzo non c'è.",
+        "da_ascoltare": {
+            "brano": "Grindin'",
+            "artista": "Clipse",
+            "anno": "2002",
+            "cosa": "Il colpo che sembra una portiera sbattuta è Tribe, dal Percussion Kit del Triton. Contate quanti altri suoni ci sono sotto le voci. Sono pochi.",
+        },
+        "foto": {
+            "file": "assets/foto/triton/principale.jpg",
+            "autore": "W. B. Jaeger",
+            "licenza": "CC0",
+            "fonte": "Wikimedia Commons",
+            "ritaglio": True,
+            "didascalia": "Un Triton da 61 tasti, il primo modello. Sullo schermo acceso si legge Romance Layers, a destra il nome con l'adesivo V2",
+        },
+        "fonti": [
+            {"titolo": "Korg, The TRITON Story",
+             "url": "https://www.korg.com/uk/products/software/kc_triton/history.php", "data": "2026-12-29"},
+            {"titolo": "Sound On Sound, giugno 1999",
+             "url": "https://www.soundonsound.com/reviews/korg-triton", "data": "2026-12-29"},
+            {"titolo": "Korg, TRITON Basic Guide",
+             "url": "https://www.korg.com/us/support/download/manual/1/214/1647/", "data": "2026-12-29"},
+            {"titolo": "Korg, TRITON Voice Name List",
+             "url": "https://www.korg.com/us/support/download/manual/1/214/1652/", "data": "2026-12-29"},
+            {"titolo": "Vintage Synth Explorer",
+             "url": "https://www.vintagesynth.com/korg/triton", "data": "2026-12-29"},
+            {"titolo": "Ashwin Rodrigues — Wired, 02/08/2024",
+             "url": "https://www.wired.com/story/korg-tribe-slam-sound-hip-hop-history/", "data": "2026-12-29"},
+            {"titolo": "Max Rewak — Splice, 17/11/2020",
+             "url": "https://splice.com/blog/iconic-songs-korg-synthesizers/", "data": "2026-12-29"},
+            {"titolo": "Hip Hop Hero, 22/01/2023",
+             "url": "https://hiphophero.com/the-synth-that-connects-the-neptunes-to-wiley/", "data": "2026-12-29"},
+            {"titolo": "midierror — Sonicstate, 29/09/2026",
+             "url": "https://sonicstate.com/news/2026/09/29/-korg-triton-famous-songs-and-sounds/", "data": "2026-12-29"},
+            {"titolo": "FACT, 27/08/2015",
+             "url": "https://factmag.com/2015/08/27/wiley-and-zomby-finally-collide-on-step-2001", "data": "2026-12-29"},
+            {"titolo": "Son Raw — Complex, 29/02/2016",
+             "url": "https://www.complex.com/music/2016/02/the-evolution-of-grime-production", "data": "2026-12-29"},
+            {"titolo": "Son Raw — Complex, 06/08/2019",
+             "url": "https://www.complex.com/music/a/son-raw/a-journey-through-wiley-eskibeat", "data": "2026-12-29"},
+            {"titolo": "Pop Disciple, 11/01/2018",
+             "url": "https://www.popdisciple.com/interviews/john-lehmkuhl", "data": "2026-12-29"},
+            {"titolo": "Wikipedia: Grindin'",
+             "url": "https://en.wikipedia.org/wiki/Grindin%27", "data": "2026-12-29"},
+        ],
+        "hashtags": ["#korgtriton", "#korg", "#sintetizzatore", "#theneptunes", "#storiadellamusica"],
+        "reel_battute": [
+            ("ELETTROFONI · N. 110", "Il colpo di «Grindin'» esce già pronto da una tastiera"),
+            ("KORG TRITON · 1999", "La tastiera è il Korg Triton, una workstation argento del 1999."),
+            ("PERCUSSION KIT", "Fra i suoni di fabbrica del Triton c'è un colpo che si chiama Tribe."),
+            ("CLIPSE · 2002", "Nel 2002 i Neptunes mettono Tribe al centro di «Grindin'» dei Clipse."),
+            ("LONDRA · 2002", "A Londra, nel 2002, Wiley fa «Eskimo» con un altro suono del Triton."),
+        ],
+        "reel_cta": "Mandalo a chi batteva «Grindin'» sul banco",
+        "reel_audio": {
+            # Tutta la registrazione (38,6 s) con 1,2 s di dissolvenza in fondo.
+            # MISURATO il 29/12/2026: -15,9 LUFS, LRA 5,1, dal telefono -16,3,
+            # picco -3,7 dBFS, nessun silenzio. Vedi il commento in testa.
+            "file": "assets/audio/triton/registrazione.mp3", "inizio": 0,
+            "autore": "symphoid", "licenza": "CC0",
+            "fonte": "Freesound",
+            "url": "https://freesound.org/people/symphoid/sounds/157343/",
+            "cosa": "un Korg Triton vero, registrato nel 2012, 7 anni prima che ne esistesse una versione in software: un giro lento di note tenute fra la, fa e sol, con un suono scuro a strati",
+        },
+        "verificata": True,
+    },
+    # ---------------------------------------------------------------- POLY-61
+    # Dossier: bozze/rifornimento_2026-12-29/poly61.py
+    # Rifornimento del 29/12/2026, famiglia «sintetizzatori e tastiere fino al
+    # 1988». KORG POLY-61 (Keio Electronic, 1982) — fatti, ognuno su due fonti
+    # (lette il 29/12/2026). Le due recensioni d'epoca stanno su muzines.co.uk:
+    # One Two Testing, dicembre 1982 (non firmata, p. 77; qui «12T») ed
+    # Electronics & Music Maker, marzo 1983 (Mike Beecher, pp. 62-64; «E&MM»).
+    # WebFetch le dà vuote (pagina d'attesa): lette con curl dal container.
+    # - 1982: 12T è di dicembre 1982; Wikipedia «Korg Poly-61» (1982-1986);
+    #   Vintage Synth Explorer (1982-1986); Sound On Sound (Gordon Reid, «The
+    #   History Of Korg: Part 1», ottobre 2002). Bonedo dice 1983: è l'anno in cui
+    #   arriva nei negozi tedeschi e inglesi (E&MM lo prova a marzo 1983).
+    # - la ditta si chiama Keio, Korg è il marchio: Sound On Sound 2002 («Keio
+    #   Electronic»); E&MM («Korg synthesisers from the Japanese Keio Corporation»).
+    # - 6 voci, 2 oscillatori per voce (12 in tutto), 61 tasti da do a do, 64
+    #   memorie: 12T («12 oscillator, 64 memory polyphonic»); E&MM; Wikipedia; VSE.
+    # - prende il posto del Polysix (1981, 32 memorie, un oscillatore per voce):
+    #   Sound On Sound 2002 («Designed to augment and replace the PolySix», «32
+    #   memories»); 12T («Korg's Poly 6 with its 32 positions», «the previous Poly
+    #   6 ... made do with one»); Bonedo (Lasse Eilers, 27/03/2014).
+    # - il Juno-60 di Roland ha 56 memorie e un oscillatore per nota, col chorus
+    #   per ingrossarlo: 12T («the programmable Juno 60 with 56 memories. That was
+    #   in reply to Korg's Poly 6», «a built-in chorus unit to help fatten the
+    #   tone»); Wikipedia.
+    # - prezzo inglese sotto le 1.000 sterline: 12T («R.R.P £999 inc VAT»); E&MM
+    #   («£995 inc VAT, a saving of more than £200 over the Polysix»). I due
+    #   numeri non coincidono e la scheda lo dice. Nessun prezzo in dollari su due
+    #   fonti: non c'è.
+    # - primo Korg con i DCO, che non stonano: Wikipedia; E&MM («Unlike the
+    #   Polysix and Mono/Poly, the Poly-61 uses new digital controlled
+    #   oscillators ... does not give any pitch drift»); 12T («they tune up
+    #   faster and don't wander»); Bonedo.
+    # - DCO2 si scorda dal primo o si sposta di terza minore, terza, quarta,
+    #   quinta: 12T; E&MM; Wikipedia; Bonedo.
+    # - niente manopole per il suono: 20 parametri numerati (tabella stampata sul
+    #   pannello), si sceglie il numero sugli 8 tasti e si cambia il valore con
+    #   UP e DOWN, uno alla volta: 12T («two incrementing buttons», «20 sections
+    #   in all»); E&MM («digital access control», «one of the 20 parameters»);
+    #   Bonedo; e si vede nelle foto (tabella, display, tasti UP e DOWN).
+    # - numeri dei parametri: 31 taglio del filtro (Bonedo; foto «tabella»), 41
+    #   attacco e 44 rilascio (12T: «the ADSR release time is 44»; foto).
+    # - memorie numerate da 11 a 88 perché i tasti vanno da 1 a 8: 12T («the
+    #   memories start at '11' and end at '88'»); E&MM («11-18, 21-28, through to
+    #   81-88»).
+    # - quanti valori: taglio 64 (0-63), attacco/decadimento/sustain/rilascio 16
+    #   (0-15), risonanza 8 (0-7): 12T; E&MM; Bonedo; e sono stampati sul pannello
+    #   (foto «tabella»: 63, 7, 15). VSE dice «7 steps» di risonanza: conta da 1.
+    # - niente rumore bianco: 12T («Missing from the 61 is white noise»); E&MM
+    #   («There is no noise generator»).
+    # - arpeggiatore, memoria d'accordo, joystick (a destra e a sinistra piega
+    #   la nota): 12T; E&MM; Wikipedia.
+    # - i 12 oscillatori su una nota sola: 12T («with 12 oscillators rammed
+    #   behind one note, it sounds big»); Wikipedia; Bonedo (che lo trova «zu
+    #   sauber», troppo pulito).
+    # - senza MIDI; il Poly-61M col MIDI è del 1984: Wikipedia; VSE; Bonedo
+    #   (senza anno); Sound On Sound 2002 lo mette fra le uscite 1983-84.
+    # - il giudizio di Gordon Reid: Sound On Sound 2002 («the biggest
+    #   disappointment was the Poly 61», «moderately successful, but the magic
+    #   was gone»). È un'opinione, citata come sua. Che il pubblico l'abbia
+    #   accolto peggio del Polysix lo dicono anche Wikipedia e Bonedo.
+    # - Aphex Twin, «korg funk 5» (luglio 2017), fatto solo con macchine Korg:
+    #   3 Monologue, MS-20 kit, Poly-61M, Volca Keys, Beats e Sample, Minilogue,
+    #   il figlio alla voce. Warp (l'intervista di Richard D. James a Tatsuya
+    #   Takahashi, con la lista scritta da Takahashi); MusicRadar (Ben Rogerson,
+    #   12/07/2017); Synthtopia (11/07/2017); Fact (Scott Wilson, 11/07/2017).
+    #   ATTENZIONE: lo stesso brano sta già nella scheda del Volca Keys (n. 70:
+    #   chi_lusata, da_ascoltare, battuta 5 del reel). Vedi i dubbi.
+    # - Homeshake (Peter Sagar, Montréal, ex chitarrista di Mac DeMarco): il
+    #   Poly-61 era il suo synth prima del Juno-60. Red Bull (Max Mohenu,
+    #   19/02/2019, parole sue: «It's very different from my last synth, the Korg
+    #   Poly-61, which has two oscillators»); Reverb Machine (articolo del 2017
+    #   aggiornato il 22/03/2023: «Homeshake's go-to pieces of equipment, as of
+    #   Fresh Air, were a Korg Poly 61 and a ... Prophet 08»; quello del
+    #   26/03/2019 riprende Red Bull e NON conta come seconda fonte). Montréal,
+    #   «Fresh Air» 2017, «Helium» 2019: Wikipedia «Homeshake»; Red Bull.
+    #
+    # FATTI SCARTATI
+    # - «il primo polifonico economico con due oscillatori per voce»: lo dicono
+    #   12T e Wikipedia, ma Wikipedia cita 12T. Nell'aneddoto resta il confronto
+    #   coi Juno, che 12T fa in modo esplicito, senza il «primo».
+    # - il salvataggio su cassetta in 8 secondi, i 5 secondi per andare da 0 a 63
+    #   col tasto premuto, i tempi massimi dell'inviluppo, la scritta «PS61»
+    #   all'accensione, i 6 integrati SSM 2056, 12 kg: solo E&MM.
+    # - il recensore di 12T sospetta che le poche posizioni servano a risparmiare
+    #   memoria: è un sospetto, e solo suo.
+    # - sostituito nel 1985 dal DW-8000 (Wikipedia) o dal DW-6000 (Sound On
+    #   Sound mette il DW6000 nel 1985): non concordano, taciuto.
+    # - il DX7 che gli toglie il mercato: Wikipedia; Bonedo lo nomina solo come
+    #   concorrenza digitale. Troppo poco.
+    # - The Faint e FM Static: solo Vintage Synth Explorer (Reverb lo ricopia).
+    # - Prince: Bonedo scrive «sono quasi sicuro». Non è un fatto.
+    # - Com Truise («lo uso per i pad»), Geoff Downes («il freddo suono digitale
+    #   giapponese»), King Gizzard, Crystal Castles: solo Equipboard, e le fonti
+    #   originali non le ho lette.
+    # - Peter Sagar: «The main one I use is a Korg Poly-61» (Equipboard, da
+    #   un'intervista che non ho trovato). Su quali brani di «Fresh Air» suoni non
+    #   lo dice nessuno.
+    #
+    # HANDLE
+    # - @korgofficial: link Instagram nel piè di pagina di korg.com/us, riletto il
+    #   29/12/2026 (già in catalogo per ARP 2600, MS-20, Volca).
+    # - Aphex Twin e Homeshake: nessun handle verificato, «ig» None.
+    #
+    # FOTO (tutte di John R. Southern, Toronto, da Flickr «krunkwerke», CC BY-SA
+    # 2.0, verificate da FlickreviewR il 02/05/2015; originali 2816x2112,
+    # scaricate a 1280 da upload/thumb.wikimedia.org; esemplare n. 107508)
+    # principale: https://commons.wikimedia.org/wiki/File:Korg_Poly-61_(SN_107508)_front_-_under_the_goose_neck_lamps.jpg
+    #   la macchina intera di fronte, in una stanza buia sotto due lampade; sopra
+    #   si vede una finestra con la veneziana, sotto uno scaffale di legno. La
+    #   scritta POLY-61 si legge a destra.
+    # tabella: https://commons.wikimedia.org/wiki/File:Korg_Poly-61_(SN_107508)_value_table_31-44_%26_programmer_center.jpg
+    #   nitida: i numeri rossi 31-44 con CUTOFF, RESONANCE, ATTACK…, sotto in
+    #   verde i valori (63, 7, 15), poi i tasti bianchi 5-8 e PROGRAM/PARAMETER.
+    #   I numeri stanno nel terzo ALTO della foto: «posizione»: «top».
+    # valore: https://commons.wikimedia.org/wiki/File:Korg_Poly-61_(SN_107508)_indicator_%26_value_entry_buttons_-_angled_left.jpg
+    #   di sbieco e un po' mossa: i tre display (programma 11, parametro 11,
+    #   valore 4 in verde) in alto a sinistra, i due tasti DOWN e UP in basso al
+    #   centro. Display e tasti sono lontani in verticale: guardare la tavola.
+    # Nella stessa categoria ce ne sono altre 20 (joystick, logo e arpeggiatore,
+    # targhetta col numero di serie, le altre tabelle): dal container sono
+    # passati 3 file su 6, poi 429.
+    #
+    # REGISTRAZIONE
+    # https://freesound.org/people/Analogist/sounds/453041/ — «Korg Poly 61
+    # Arp.aif», Analogist, CC0, caricata il 14/12/2018, 2:04,7, AIFF 44,1 kHz
+    # stereo. Descrizione: «Messing around with the arpeggiator on the Korg Poly
+    # 61». Scaricata l'anteprima hq (cdn.freesound.org/previews/453/
+    # 453041_872361-hq.mp3). Che sia la macchina vera lo dice l'autore, che su
+    # Freesound ha solo macchine d'epoca registrate da lui (Oberheim, Solina,
+    # Mellotron, Jupiter-6, Kawai K4).
+    {
+        "slug": "poly61",
+        "numero": 111,
+        "serie": "I SINTETIZZATORI",
+        "strumento": "Korg Poly-61",
+        "anno": "1982",
+        "luogo": "Giappone",
+        "costruttore": "Keio Electronic (Korg)",
+        "specifiche": [
+            ("USCITA", "1982"),
+            ("VOCI", "6"),
+            ("OSCILLATORI", "12 DCO"),
+            ("MEMORIE", "64"),
+        ],
+        "gancio": "Nel 1982 Korg toglie al suo polifonico le manopole del suono. Restano 2 tasti, UP e DOWN, e un numero verde",
+        "sottotitolo": "Il Poly-61 prende il posto del Polysix. Ha il doppio degli oscillatori e il doppio delle memorie.",
+        "la_macchina": (
+            "Sul pannello c'è una tabella stampata con 20 parametri, e ognuno ha "
+            "il suo numero. Il taglio del filtro è il 31, l'attacco il 41, il "
+            "rilascio il 44. Premete PARAMETER, battete le 2 cifre sugli 8 "
+            "tasti bianchi e sul display verde compare il valore. Da lì si sale "
+            "e si scende con UP e DOWN, un parametro alla volta. Gli stessi "
+            "tasti richiamano i 64 suoni in memoria, numerati da 11 a 88 perché i "
+            "tasti vanno da 1 a 8. Poi ci sono 61 tasti, un arpeggiatore e un joystick "
+            "che piega la nota. A me la tabella piace. Almeno non serve il "
+            "manuale per ricordarsi dov'è il filtro."
+        ),
+        "inventore_nome": "Keio Electronic (Korg)",
+        "inventore": (
+            "Chi l'abbia disegnato non l'ho trovato scritto da nessuna parte. La "
+            "ditta allora si chiama Keio e Korg è il marchio. Nel 1981 aveva "
+            "fatto il Polysix, 32 memorie e un oscillatore per voce, e Roland "
+            "aveva risposto col Juno-60, che di memorie ne ha 56. Il Poly-61 "
+            "arriva a fine 1982. In Inghilterra costa meno di 1.000 sterline, "
+            "995 o 999 secondo la rivista. Nel 1984 esce il Poly-61M, che è lo "
+            "stesso col MIDI. Vent'anni dopo Gordon Reid, su Sound On Sound, lo "
+            "chiama la delusione più grossa della Korg di quegli anni. Poi "
+            "ammette che ha venduto discretamente."
+        ),
+        "come_funziona": (
+            "Gli oscillatori sono DCO, analogici ma tenuti in riga da un "
+            "circuito digitale, e per Korg è la prima volta. Non stonano. Ce ne "
+            "sono 2 per voce, e il secondo si può scordare un po' dal primo o "
+            "spostare di una terza, una quarta, una quinta. Il conto arriva "
+            "sulla memoria, che ricorda numeri piccoli: il taglio del filtro ha "
+            "64 posizioni, attacco e rilascio ne hanno 16, la risonanza 8. Fra "
+            "un numero e l'altro non c'è niente. Manca anche il rumore bianco. "
+            "In compenso si possono mettere tutti e 12 gli oscillatori sulla "
+            "stessa nota, e lì il Poly-61 diventa un monofonico enorme."
+        ),
+        "richiami": [
+            ("FIG. 1", "12 DCO, 2 per voce"),
+            ("FIG. 2", "20 parametri numerati"),
+            ("FIG. 3", "UP e DOWN per i valori"),
+        ],
+        "chi_lusata": [
+            {"artista": "Aphex Twin",
+             "nota": "un Poly-61M nella lista delle macchine di «korg funk 5» (2017), tutte Korg", "ig": None},
+            {"artista": "Homeshake (Peter Sagar)",
+             "nota": "era il suo synth ai tempi di «Fresh Air» (2017), prima del Juno-60", "ig": None},
+        ],
+        "menzioni_extra": [
+            {"ig": "korgofficial",
+             "riga": "Il marchio è ancora quello: @korgofficial."},
+        ],
+        "aneddoto": (
+            "A dicembre 1982 la rivista inglese One Two Testing prova il Poly-61 "
+            "e lo mette contro i Juno di Roland. I Juno hanno un oscillatore per "
+            "nota e un chorus per ingrossarlo, il Korg ne ha 2. A febbraio 2019 "
+            "Peter Sagar, che a Montréal fa dischi col nome Homeshake, apre lo "
+            "studio a Red Bull per raccontare «Helium». Al centro c'è un "
+            "Juno-60. Lui spiega che ha un oscillatore solo, e che è molto "
+            "diverso dal synth che usava prima, un Korg Poly-61, che ne ha 2. "
+            "Sono passati 36 anni e il confronto è rimasto quello. Stavolta "
+            "però ha vinto il Juno."
+        ),
+        "avvertenza": "Fra il valore 7 e il valore 8 non esiste niente. Se il rilascio giusto sta lì in mezzo, decidete da che parte sbagliare.",
+        "da_ascoltare": {"brano": "korg funk 5", "artista": "Aphex Twin",
+                         "anno": "2017",
+                         "cosa": "Nella lista delle macchine, tutte Korg, c'è un Poly-61M. Quale suono sia il suo non l'ha detto nessuno."},
+        "foto": {
+            "file": "assets/foto/poly61/principale.jpg",
+            "autore": "John R. Southern",
+            "licenza": "CC BY-SA 2.0",
+            "fonte": "Wikimedia Commons",
+            "didascalia": "Un Poly-61 in casa, sotto 2 lampade. Le poche manopole rimaste fanno volume, intonazione, joystick e arpeggio",
+        },
+        "foto_extra": [
+            {"file": "assets/foto/poly61/tabella.jpg", "posizione": "top",
+             "autore": "John R. Southern", "licenza": "CC BY-SA 2.0",
+             "fonte": "Wikimedia Commons",
+             "didascalia": "La tabella stampata sul pannello. In rosso il numero del parametro, in verde i valori che può avere"},
+            {"file": "assets/foto/poly61/valore.jpg", "posizione": "center 60%",
+             "autore": "John R. Southern", "licenza": "CC BY-SA 2.0",
+             "fonte": "Wikimedia Commons",
+             "didascalia": "Il display verde del valore e, sotto, i 2 tasti per cambiarlo"},
+        ],
+        "fonti": [
+            {"titolo": "One Two Testing, dicembre 1982",
+             "url": "https://www.muzines.co.uk/articles/korg-poly-61/4687", "data": "2026-12-29"},
+            {"titolo": "Mike Beecher — Electronics & Music Maker, marzo 1983",
+             "url": "https://www.muzines.co.uk/articles/korg-poly-61/5936", "data": "2026-12-29"},
+            {"titolo": "Gordon Reid — Sound On Sound, ottobre 2002",
+             "url": "https://www.soundonsound.com/music-business/history-korg-part-1", "data": "2026-12-29"},
+            {"titolo": "Wikipedia: Korg Poly-61",
+             "url": "https://en.wikipedia.org/wiki/Korg_Poly-61", "data": "2026-12-29"},
+            {"titolo": "Vintage Synth Explorer",
+             "url": "https://www.vintagesynth.com/korg/poly-61", "data": "2026-12-29"},
+            {"titolo": "Lasse Eilers — Bonedo, 27/03/2014",
+             "url": "https://www.bonedo.de/artikel/vintage-synth-korg-polysix-und-korg-poly-61/", "data": "2026-12-29"},
+            {"titolo": "Richard D. James e Tatsuya Takahashi — Warp, luglio 2017",
+             "url": "https://warp.net/editorial/richard-d-james-speaks-to-tatsuya-takahashi", "data": "2026-12-29"},
+            {"titolo": "Ben Rogerson — MusicRadar, 12/07/2017",
+             "url": "https://musicradar.com/news/listen-to-the-track-that-aphex-twin-created-using-only-korg-gear", "data": "2026-12-29"},
+            {"titolo": "Scott Wilson — Fact, 11/07/2017",
+             "url": "https://factmag.com/2017/07/11/aphex-twin-tatsuya-takahashi-interview", "data": "2026-12-29"},
+            {"titolo": "Synthtopia, 11/07/2017",
+             "url": "https://synthtopia.com/content/2017/07/11/aphex-twin-makes-new-track-with-all-korg-rig", "data": "2026-12-29"},
+            {"titolo": "Max Mohenu — Red Bull, 19/02/2019",
+             "url": "https://www.redbull.com/ca-en/homeshake-helium-studio-tour", "data": "2026-12-29"},
+            {"titolo": "Reverb Machine, 22/03/2023",
+             "url": "https://reverbmachine.com/blog/homeshake-synth-sounds/", "data": "2026-12-29"},
+            {"titolo": "Wikipedia: Homeshake",
+             "url": "https://en.wikipedia.org/wiki/Homeshake", "data": "2026-12-29"},
+        ],
+        "hashtags": ["#korgpoly61", "#korg", "#sintetizzatore", "#aphextwin", "#storiadellamusica"],
+        # Battuta 5 su Homeshake: il reel del Volca Keys (n. 70) chiude già con
+        # Aphex Twin e Takahashi, e due reel con lo stesso finale no.
+        "reel_battute": [
+            ("ELETTROFONI · N. 111", "Nel 1982 Korg toglie le manopole del suono dal suo synth"),
+            ("KORG POLY-61 · 1982", "Il Korg Poly-61 ha 20 parametri, e ognuno ha un numero di 2 cifre."),
+            ("UP E DOWN", "Batti il numero del parametro e cambi il valore con 2 tasti, UP e DOWN."),
+            ("64 · 16 · 8", "Il filtro del Poly-61 ha 64 posizioni, l'attacco 16, la risonanza solo 8."),
+            ("HOMESHAKE · 2019", "Nel 2019 Peter Sagar, Homeshake, lascia il suo Poly-61 per un Juno-60."),
+        ],
+        "reel_cta": "Mandalo a chi in negozio gira tutte le manopole",
+        "reel_audio": {
+            # «Korg Poly 61 Arp.aif»: 45 s dell'anteprima hq da 70 a 115 s,
+            # dissolvenza di 1,5 s in coda. L'arpeggiatore gira per tutti i 2:04
+            # senza una pausa; fino a 68 s il suono è scuro (quasi tutto sotto 1,5
+            # kHz) e si apre piano, da 75 s le note si accorciano e arrivano gli
+            # armonici: l'estratto prende il cambio e il tratto più chiaro.
+            # MISURATA il 29/12/2026: 45,0 s, -19,2 LUFS, LRA 0,5, picco -15,2
+            # dBFS, nessun silenzio (soglia -40 dB, 0,3 s); dal telefono
+            # (passa-alto a 300 Hz) -21,4, cioè 2 dB sotto: si sente. L'intero
+            # file: -19,0 LUFS e -23,6 dal telefono nei primi 45 s. Spettrogramma
+            # guardato: nessun fischio fisso, nessun buco, nessun picco che
+            # distorce (il picco è a -14 dBFS). Non ascoltata da un orecchio: è un
+            # arpeggio che sale su un accordo ogni 1,5 s circa, nessuna melodia.
+            "file": "assets/audio/poly61/registrazione.mp3", "inizio": 0,
+            "autore": "Analogist", "licenza": "CC0",
+            "fonte": "Freesound",
+            "url": "https://freesound.org/people/Analogist/sounds/453041/",
+            "cosa": "l'arpeggiatore di un Poly-61 vero, con l'autore che ci gioca mentre gira; caricato nel 2018, estratto",
+        },
+        "verificata": True,
+    },
+    # ---------------------------------------------------------- MEMORY MAN
+    # Dossier: bozze/rifornimento_2026-12-29/memoryman.py
+    # Rifornimento del 29/12/2026, famiglia «effetti, pedali, macchine da
+    # studio, campionatori e drum machine».
+    # ELECTRO-HARMONIX MEMORY MAN (New York, 1976) — fatti, ognuno su due fonti
+    # lette il 29/12/2026. Perché questa: è un eco a pedale, non una distorsione;
+    # in catalogo gli echi sono tutti a nastro (Space Echo, Echoplex), e questo
+    # è il primo «a secchi» (BBD). La scheda è sulla FAMIGLIA Memory Man: la
+    # storia a due fonti è del Deluxe (The Edge), la foto è di uno Stereo
+    # Memory Man, la registrazione dice solo «a Memory Man». La scheda lo dice.
+    #
+    # - il Memory Man esce nel 1976: Guitar World (Chris Gill, pagina datata
+    #   31/10/2026: «original Memory Man (1976) ... three controls»); MusicRadar
+    #   (Alex Lynham, 27/09/2018: «made its debut in 1976»); Premier Guitar
+    #   (James Egolf, 08/02/2008: introdotto nel 1976).
+    # - Electro-Harmonix, Mike Matthews, New York, 1968: Premier Guitar 2008
+    #   («Formed in 1968 by ... Mike Matthews»); Wikipedia «Electro-Harmonix».
+    # - il primo ha 3 manopole: Guitar World («three controls»); Howard Davis a
+    #   Delay Dude (24/09/2018: «die drei-Knopf-Version»).
+    # - Howard Davis entra in EHX nel 1976, trova il 3 manopole con difetti di
+    #   suono e di funzionamento, fa il Deluxe a 4 manopole e poi, quando arriva
+    #   l'MN3005, quello a 5: Delay Dude 2018 (le sue parole, in tedesco: «Als
+    #   ich 1976 zu EHX kam hatten sie ein Design ... hatte ... noch einige
+    #   Fehler ... Ich bekam den Job und habe den 4-Knopf Deluxe Memory Man
+    #   entwickelt. Als der MN3005 Delay Chip verfügbar wurde, entwickelte ich
+    #   das 5-Knopf Modell»); Guitar Player (Rod Brakes, agg. 10/03/2022:
+    #   «designed by electronics engineer Howard Davis after he joined ... in
+    #   1976», e Davis: «The first commercial product I worked on was an
+    #   improved version of the Memory Man»); MusicRadar 2018; Catalinbread
+    #   (18/12/2020: «original engineer of the Memory Man»).
+    # - chip: prima il Reticon SAD1024, poi l'MN3005 Matsushita/Panasonic: Davis
+    #   a Delay Dude; David Morrin (elenco delle schede: SAD1024 ca. 1976-78,
+    #   MN3005 1978-84); Guitar World («the same two Matsushita MN3005 chips as
+    #   the original»); Premier Guitar («the Panasonic MN3005 in the Deluxe
+    #   Memory Man»).
+    # - l'MN3005 ha 4.096 stadi, il SAD1024 2 linee da 512: Wikipedia
+    #   «Bucket-brigade device» (che cita le due schede tecniche: «MN3005
+    #   4096-Stage Long Delay BBD», «two 512-stage analog delay lines»).
+    # - come funziona un BBD (condensatori in fila, un passo a ogni colpo di
+    #   clock, il nome dalla catena dei secchi; Sangster e Teer, Philips, 1969):
+    #   Wikipedia «Bucket-brigade device»; MusicRadar 2018 («discrete capacitor
+    #   arrays»).
+    # - l'anno del Deluxe: Guitar World dice 1977 il 4 manopole (aggiunge Level)
+    #   e «late 1978» il 5 manopole con chorus/vibrato; MusicRadar dice Deluxe
+    #   «released in 1980»; Reverb (pagina non letta, 403) 1976. NON concordano e
+    #   la scheda lo scrive.
+    # - il 5 manopole arriva a circa 550 ms: Guitar World («approximately
+    #   550ms», quasi il doppio dei 300 dell'MXR M-118); ehx.com, pagina del
+    #   Deluxe Memory Man di oggi («Up to 550ms»). MusicRadar scrive invece che
+    #   «generally tops out at around 300ms»: in scheda «fino a 550 ms» con le
+    #   due fonti che concordano.
+    # - chorus/vibrato del Deluxe = modulazione del tempo di ritardo: ehx.com
+    #   («slow for chorus, faster for vibrato»); Guitar World; MusicRadar.
+    # - alimentazione: gli originali col cavo di rete e il trasformatore dentro,
+    #   le riedizioni con un alimentatore esterno da 24 volt: Catalinbread
+    #   («wired for AC with an internal 24V transformer», la riedizione «a more
+    #   fashionable external transformer»); Guitar World (riedizioni EH-2000 e
+    #   EH-2002, 1996-2007, «external 24vdc adapter»); Morrin (EC 2000: «Early
+    #   versions have hard wired power cable»); ehx.com («24VDC-100mA power
+    #   adapter included»). Nella foto si vede il cavo nero che esce in alto a
+    #   destra. Su questo poggia l'AVVERTENZA.
+    # - EHX chiude nel 1984 e il pedale sparisce; riedizioni da metà anni '90:
+    #   Guitar World («temporarily went out of business in 1984», riedizioni
+    #   1996-2007); Wikipedia «Electro-Harmonix»; Morrin («around 1996-7»).
+    # - lo Stereo Memory Man: 3 manopole (Feedback, Blend, Delay), interruttore
+    #   Echo/Chorus, uscite Main e Stereo: si legge sul pannello nella foto
+    #   (documento primario); Morrin (EH 7811, 7811A/B/C, «3 knob ... Chorus
+    #   Switch», MN3005; riedizione EC 2020).
+    # - The Edge: il primo Memory Man arriva mentre gli U2 incidono i primi
+    #   demo: Guitar World (Joe Bosso, 10/11/2008, parole sue: «We were cutting
+    #   some of our early demos when we got our first Memory Man echo unit»);
+    #   Wikipedia «The Edge» («his first delay pedal, the Electro-Harmonix
+    #   Memory Man», da McGee, «U2: A Diary», 2008, pp. 29-31); Guitar Player
+    #   2022.
+    # - «come 2 chitarristi invece di uno»: The Edge in «It Might Get Loud»
+    #   (2008), citato da Wikipedia «The Edge» («fill in notes that [he's] not
+    #   playing, like two guitar players rather than one») e dal pezzo di Guitar
+    #   Player 2022, che è costruito su quella scena del film.
+    # - su «Boy» (1980) 2 Memory Man e 2 Vox: Wikipedia «Boy (album)» (da
+    #   Prendergast, «The Ambient Century», 2003, p. 359: «two Vox amplifiers
+    #   coupled to two Memory Man echo units»); Guitar Player giugno 1985 (Jas
+    #   Obrecht e Tom Nolan, ripubblicata l'11/08/2025: scheda dell'attrezzatura
+    #   «2 Electro-Harmonix Memory Man echo units»); Guitar World 2008 («just a
+    #   Gibson Explorer and a Memory Man echo unit»); Guitar Player 2022 (da
+    #   «Boy» in poi). «Boy» esce il 20/10/1980: Wikipedia (da Billboard).
+    # - era un Deluxe: Guitar Player 1985; amnesta.net (Tim Darling: «Memory Man
+    #   Deluxe (Boy and October albums)»); MusicRadar 2018.
+    # - il fischio: The Edge a Guitar Player 1985 («it emits this whistle», che
+    #   sale e scende con la manopola dell'eco e con i ritardi lunghi diventa un
+    #   tono basso, da televisore); Howard Davis sul forum di ehx.com
+    #   (31/05/2009: «The most common cause of clock noise is misalignment», un
+    #   allineamento completo lo toglie quasi sempre, in certi modelli ne resta
+    #   un po' sopra i 5 kHz).
+    # - passa a 2 Korg SDD-3000 all'inizio del tour di «War»: Guitar Player 1985
+    #   («I began using the Korg at the start of the War tour»); amnesta.net
+    #   (Memory Man su «Boy» e «October», poi gli SDD-3000).
+    # - Robert Smith: Guitar World (con Belew, Geordie Walker e The Edge, «early
+    #   Eighties»); MusicRadar 2018. Ed O'Brien: Guitar Player 2022 (il suo «god
+    #   pedal»); MusicRadar 2018.
+    #
+    # FATTI SCARTATI (fonte unica o non letta)
+    # - il direttore di palco che smonta il Memory Man ogni sera per farlo
+    #   funzionare; il fonico che impazziva per il fischio in cuffia; il suono
+    #   digitale del Korg che lo spiazza: solo The Edge a Guitar Player 1985. Di
+    #   quell'intervista in scheda ci sono le sue parole «on a life-support
+    #   system», dette come sue. Se si vuole il direttore di palco (è il
+    #   dettaglio migliore), è una testimonianza diretta a fonte unica: decide
+    #   chi monta la scheda.
+    # - comprato da McCullough Pigott a Dublino per 128 sterline: un'intervista
+    #   del 1986 vista solo nel riassunto di una ricerca (muzines.co.uk e Reverb
+    #   «Bacon's Archive» non si aprono: verifica anti-bot e 403).
+    # - «A Day Without Me» come brano dove si sente meglio, o come motivo
+    #   dell'acquisto: Tidal «U2: Boyhood» (403, non letto) e un riassunto di
+    #   ricerca; nelle pagine Wikipedia del brano e del disco la frase non c'è.
+    #   Per questo NIENTE «da_ascoltare»: nessun brano preciso regge su 2 fonti.
+    # - «Sunday Bloody Sunday»: solo MusicRadar 2018.
+    # - 300 ms per il primo Memory Man: solo Guitar World.
+    # - le sigle delle schede (EH 7500, 1309, 7811, 7850...) e l'NE570: solo
+    #   Morrin.
+    # - Davis e il filtro per i Pink Floyd, Jack Bruce in laboratorio: solo
+    #   Delay Dude. Il nome «Memory Man»: Davis dice «chiedetelo a Mike
+    #   Matthews».
+    # - l'auto-oscillazione col Feedback al massimo: solo MusicRadar.
+    # - Chris Cornell, Jamie Cook, Mark Hosking: solo MusicRadar.
+    # - gli anni esatti dello Stereo Memory Man (1980-83 nei titoli degli
+    #   annunci Reverb): annunci di vendita, non fonti.
+    # - host non raggiungibili dalla sessione: archive.ehx.com (il PDF di Guitar
+    #   Player, marzo 2018), perfectcircuit.com, reverb.com, tidal.com.
+    #
+    # HANDLE
+    # - @ehx: la pagina ufficiale ehx.com/products/deluxe-memory-man/ linka
+    #   https://www.instagram.com/ehx (letta il 29/12/2026). È verificato dal
+    #   sito, quindi sta in «menzioni_extra». ATTENZIONE: la scheda del Big Muff
+    #   (n. 85) NON lo taggava perché quel giorno non era stato verificato; e la
+    #   regola 3 vuole che il proprietario lo segua prima. Se non lo segue,
+    #   svuotare «menzioni_extra».
+    # - U2, The Edge, The Cure, Radiohead: non verificati, niente tag.
+    #
+    # FOTO (vista a schermo il 29/12/2026)
+    # principale: un FOTOGRAMMA (secondo 20) del video
+    #   https://commons.wikimedia.org/wiki/File:Electro_Harmonix_Memory_Man_Stereo_Echo-Chorus_Guitar_Effects_Pedal_Demo.webm
+    #   Autore «Pedal of the Day» (canale YouTube), 24/05/2016, CC BY 3.0,
+    #   caricato su Commons da Skimel il 05/05/2022. Su Commons la licenza è
+    #   ancora «License review needed»: l'ho riletta io sulla pagina YouTube
+    #   (watch?v=u0vhiqeDZl0) il 29/12/2026 e dice «Creative Commons Attribution
+    #   license (reuse allowed)». Fotogramma preso da thumb.wikimedia.org a 1920
+    #   px (…/1920px-seek%3D20-….webm.jpg) e ritagliato sul pedale: 1290x1060.
+    #   Uno Stereo Memory Man visto dall'alto su fondo bianco (col multiply va
+    #   sulla carta): scritta rossa STEREO MEMORY MAN, «Stereo Echo/Chorus»,
+    #   electro-harmonix MADE IN USA, 3 manopole a destra (Feedback, Blend,
+    #   Delay), in alto le prese Main Out, Stereo Out, Input e l'interruttore
+    #   Echo/Chorus, la spia Status accesa, il cavo di rete nero in alto a
+    #   destra. In alto le prese sono tagliate dall'inquadratura. La descrizione
+    #   del video dice «This is an original, not a reissue»: non verificabile
+    #   dalla foto, la didascalia non lo dice.
+    #   Il video è a camera fissa: tutti i fotogrammi sono la stessa
+    #   inquadratura (guardati 20, 60, 120, 300 s), quindi NIENTE foto_extra.
+    # Su Commons non c'è altro di usabile: la categoria «Electro-Harmonix Memory
+    #   Man» ha un Memory Boy Deluxe (altro pedale), 2 foto dello Stereo Memory
+    #   Man with Hazarai (del 2007, DIGITALE: altra macchina), una gif da 236 px
+    #   di un Deluxe e 2 pedaliere da 600 px. La ricerca libera su Commons il
+    #   29/12 era bloccata (429 e «Search is currently too busy»): da rifare.
+    #
+    # REGISTRAZIONE
+    #   Pagina: https://freesound.org/people/Analogist/sounds/449905/
+    #   Anteprima: https://cdn.freesound.org/previews/449/449905_872361-hq.mp3
+    #   Analogist, «Rhodes plus Memory Man.aif», 03/12/2018, CC0 (letta sulla
+    #   pagina), 2:29,7. Descrizione: «Vintage Rhodes Piano being manipulated
+    #   through a Memory Man delay. Use however you like and let me know if you
+    #   do!». Tag: delay, electric-piano, rhodes, vintage. Analogist è lo stesso
+    #   autore del Minimoog del 1977 della scheda n. 1 (macchine d'epoca vere).
+    #   Che sia un Memory Man lo dice l'autore, e NON dice quale modello: è una
+    #   dichiarazione, non una prova. A favore: allo spettrogramma non c'è
+    #   niente sopra i 4 kHz circa (la banda stretta di un BBD) e le ripetizioni
+    #   scivolano di nota quando cambia il tempo, cosa che un eco a nastro fa
+    #   più lentamente e un digitale dell'epoca a scatti.
+    #   Il file intero: 26 s di frasi staccate, poi 35 s di SILENZIO ASSOLUTO
+    #   (26,4-61,7 s), poi il tratto buono. Estratto = 2 tratti montati in fila
+    #   con 0,4 s di dissolvenza incrociata: 70,9-85,6 s + 90,4-116,6 s (in
+    #   mezzo c'erano 4 s a -50 dB), dissolvenza di 1,5 s in coda, mp3 192k,
+    #   livello originale.
+    #   MISURATO il 29/12/2026: durata 40,5 s; -17,7 LUFS integrati, LRA 7,9;
+    #   dal telefono (passa-alto a 300 Hz) -18,5 LUFS, cioè solo 0,8 dB sotto;
+    #   picco -3,9 dB; nessun silenzio (silencedetect -45 dB/0,3 s e -35
+    #   dB/0,5 s: zero). Spettrogramma guardato: nessun fischio fisso, nessun
+    #   buco; fra 7 e 8,5 s c'è una botta di bassi fino a 20 Hz (un accordo
+    #   grave del Rhodes o l'eco che scende), non distorce. NON ascoltata da un
+    #   orecchio.
+    #   Cosa c'è dentro: accordi e note di Rhodes con le ripetizioni che
+    #   salgono e scendono di nota, cioè qualcuno gira Delay mentre suona.
+    #   Nessuna melodia riconoscibile.
+    #   ALTERNATIVA MIGLIORE, NON SCARICATA: l'audio del video della foto (354 s,
+    #   chitarra pulita, lo Stereo Memory Man inquadrato: lì la macchina è
+    #   DIMOSTRATA e le manopole si vedono muoversi). upload.wikimedia.org ha
+    #   dato 429 «robot policy» dalle 08:19 alle 08:41 (una decina di tentativi,
+    #   gli ultimi a 2 minuti l'uno dall'altro, poi ho smesso); YouTube chiede
+    #   il login e lì non si insiste. La riga sta in memoryman_scarichi.txt: se il runner la
+    #   scarica, conviene riascoltare e magari sostituire (CC BY 3.0, autore
+    #   «Pedal of the Day»; allora in «cosa» si scrive Stereo Memory Man su
+    #   chitarra, e il credito va in didascalia).
+    #
+    # TIMBRO proposto per suoni.VOCE_SCHEDA: "studio" (come Echoplex, Phase 90,
+    # Big Muff e gli altri effetti).
+    {
+        "slug": "memoryman",
+        "numero": 112,
+        "serie": "GLI EFFETTI",
+        "strumento": "Electro-Harmonix Memory Man",
+        "anno": "1976",
+        "luogo": "New York",
+        "costruttore": "Electro-Harmonix",
+        "specifiche": [
+            ("USCITA", "1976"),
+            ("MANOPOLE", "3, poi 5"),
+            ("ECO", "Fino a 550 ms"),
+            ("STADI DEL CHIP", "4.096"),
+        ],
+        "gancio": "Gli U2 incidono i primi demo quando The Edge attacca un Memory Man. Da lì la sua chitarra ne vale 2",
+        "sottotitolo": "Un eco a pedale senza nastro, fatto a New York dal 1976. La nota la ripete un chip.",
+        "la_macchina": (
+            "Quello della foto è uno Stereo Memory Man. Le manopole sono 3. "
+            "Feedback decide quante volte torna la nota, Blend quanto eco "
+            "sentite rispetto al suono pulito, Delay quanto tempo passa fra una "
+            "ripetizione e l'altra. In alto c'è un interruttore che lo fa "
+            "passare da eco a chorus, e le uscite sono 2. Anche il primo Memory "
+            "Man, nel 1976, ha 3 manopole. Il Deluxe ne ha 5, arriva a 550 "
+            "millisecondi e aggiunge un chorus o un vibrato che fa ondeggiare "
+            "le ripetizioni. Tornano più scure della nota che avete suonato. A "
+            "me piace per questo. Un eco che torna identico dopo un po' dà "
+            "fastidio."
+        ),
+        "inventore_nome": "Howard Davis, Electro-Harmonix",
+        "inventore": (
+            "Quando Howard Davis entra in Electro-Harmonix, nel 1976, il Memory "
+            "Man c'è già. La ditta di Mike Matthews l'ha costruito intorno a un "
+            "chip nuovo, il Reticon SAD1024. Davis è un ingegnere, e racconta "
+            "che quel primo modello aveva ancora difetti nel suono e nel "
+            "funzionamento. Gli danno l'incarico e lui lo rifà con 4 manopole. "
+            "È il Deluxe. Quando arriva l'MN3005 della Matsushita, un chip con "
+            "più stadi, disegna quello a 5. Sugli anni le fonti non concordano. "
+            "Guitar World mette il Deluxe nel 1977 e il 5 manopole a fine 1978, "
+            "MusicRadar nel 1980. Nel 1984 la ditta chiude. Il pedale torna a "
+            "metà degli anni '90."
+        ),
+        "come_funziona": (
+            "Dentro non c'è nastro e non c'è memoria digitale. C'è un chip con "
+            "4.096 piccoli condensatori in fila. Il primo prende un campione "
+            "della tensione che arriva dalla chitarra e a ogni colpo di "
+            "orologio lo passa al vicino, come i secchi d'acqua in una catena "
+            "di persone davanti a un incendio. In inglese si chiama proprio "
+            "così, bucket brigade. Quando il campione arriva in fondo è passato "
+            "del tempo, ed è l'eco. La manopola Delay cambia la velocità "
+            "dell'orologio. Se la girate mentre le ripetizioni suonano ancora, "
+            "cambiano anche di nota. Nella registrazione qualcuno lo fa sotto "
+            "un piano Rhodes."
+        ),
+        "richiami": [
+            ("FIG. 1", "Feedback, Blend, Delay"),
+            ("FIG. 2", "Interruttore Echo / Chorus"),
+            ("FIG. 3", "Due uscite, Main e Stereo"),
+        ],
+        "chi_lusata": [
+            {"artista": "The Edge (U2)",
+             "nota": "su «Boy», il primo disco, del 1980. Ne ha 2, davanti a 2 amplificatori Vox", "ig": None},
+            {"artista": "Robert Smith (The Cure)",
+             "nota": "nei primi anni '80 è uno di quelli che ci costruiscono sopra il suono", "ig": None},
+            {"artista": "Ed O'Brien (Radiohead)",
+             "nota": "il Deluxe lo chiama il suo «god pedal»", "ig": None},
+        ],
+        "menzioni_extra": [{"ig": "ehx", "riga": "Il Memory Man è di @ehx."}],
+        "aneddoto": (
+            "Nel 1985 The Edge racconta a Guitar Player com'era vivere con un "
+            "Memory Man Deluxe. Gli echi li registrava su nastro insieme alla "
+            "chitarra, perché facevano parte del giro. Il difetto era un "
+            "fischio. Saliva e scendeva con la manopola dell'eco, e con i "
+            "ritardi lunghi diventava un tono basso, da televisore acceso. "
+            "Howard Davis, che il Deluxe l'ha progettato, lo chiama rumore di "
+            "clock e dice che di solito si toglie con una taratura fatta bene. "
+            "All'inizio del tour di «War» The Edge passa a 2 Korg digitali. Il "
+            "Memory Man a quel punto, dice lui, era «in rianimazione»."
+        ),
+        "avvertenza": "Niente vano per la pila. Il Memory Man d'epoca ha il cavo di rete attaccato e il trasformatore dentro: prima di aprirlo, staccate la spina.",
+        "foto": {
+            "file": "assets/foto/memoryman/principale.jpg",
+            "autore": "Pedal of the Day",
+            "licenza": "CC BY 3.0",
+            "fonte": "Wikimedia Commons",
+            "ritaglio": True,
+            "didascalia": "Uno Stereo Memory Man visto dall'alto. A destra Feedback, Blend e Delay, in alto l'interruttore fra eco e chorus",
+        },
+        "fonti": [
+            {"titolo": "Chris Gill, Deluxe Memory Man — Guitar World",
+             "url": "https://www.guitarworld.com/gear/guitar-pedals/ehx-deluxe-memory-man", "data": "2026-12-29"},
+            {"titolo": "Alex Lynham, «The FX files» — MusicRadar, 27/09/2018",
+             "url": "https://www.musicradar.com/news/the-fx-files-electro-harmonix-deluxe-memory-man", "data": "2026-12-29"},
+            {"titolo": "7 domande a Howard Davis — Delay Dude, 24/09/2018",
+             "url": "https://delaydude.de/en/7-fragen-an-howard-davis/", "data": "2026-12-29"},
+            {"titolo": "Intervista a The Edge — Guitar Player, giugno 1985",
+             "url": "https://www.guitarplayer.com/music/guitarists/the-edge-interview-1985", "data": "2026-12-29"},
+            {"titolo": "Rod Brakes — Guitar Player, 10/03/2022",
+             "url": "https://guitarplayer.com/gear/watch-the-edge-demonstrate-how-the-electro-harmonix-deluxe-memory-man-helped-define-the-sound-of-an-era", "data": "2026-12-29"},
+            {"titolo": "Joe Bosso, The Edge — Guitar World, 10/11/2008",
+             "url": "https://www.guitarworld.com/artists/edge-u2-interview-memory-man", "data": "2026-12-29"},
+            {"titolo": "Howard Davis — forum ehx.com, 31/05/2009",
+             "url": "https://ehx.com/topic/clock-noise-on-deluxe-memory-man", "data": "2026-12-29"},
+            {"titolo": "Deluxe Memory Man — ehx.com",
+             "url": "https://www.ehx.com/products/deluxe-memory-man/", "data": "2026-12-29"},
+            {"titolo": "David Morrin, le versioni del Memory Man",
+             "url": "https://sites.google.com/site/davidmorrinoldsite/home/trouble/troubleeffects/electro-harmonix-memory-man", "data": "2026-12-29"},
+            {"titolo": "Catalinbread, 18/12/2020",
+             "url": "https://catalinbread.com/blogs/kulas-cabinet/electro-harmonix-deluxe-memory-man", "data": "2026-12-29"},
+            {"titolo": "James Egolf — Premier Guitar, 08/02/2008",
+             "url": "https://www.premierguitar.com/gear/one-with-everything-the-story-of-the-stereo-memory-man-with-hazarai", "data": "2026-12-29"},
+            {"titolo": "Tim Darling — amnesta.net",
+             "url": "https://amnesta.net/edge_delay", "data": "2026-12-29"},
+            {"titolo": "Wikipedia: Bucket-brigade device",
+             "url": "https://en.wikipedia.org/wiki/Bucket-brigade_device", "data": "2026-12-29"},
+            {"titolo": "Wikipedia: Boy (album)",
+             "url": "https://en.wikipedia.org/wiki/Boy_(album)", "data": "2026-12-29"},
+            {"titolo": "Wikipedia: The Edge",
+             "url": "https://en.wikipedia.org/wiki/The_Edge", "data": "2026-12-29"},
+            {"titolo": "Wikipedia: Electro-Harmonix",
+             "url": "https://en.wikipedia.org/wiki/Electro-Harmonix", "data": "2026-12-29"},
+        ],
+        "hashtags": ["#memoryman", "#electroharmonix", "#effettichitarra", "#u2", "#storiadellamusica"],
+        "reel_battute": [
+            ("ELETTROFONI · N. 112", "The Edge attacca un Memory Man e la chitarra ne vale 2"),
+            ("U2 · I PRIMI DEMO", "Gli U2 incidono i primi demo quando arriva il Memory Man di The Edge."),
+            ("«BOY» · 1980", "Sul primo disco degli U2, «Boy», The Edge di Memory Man ne usa 2."),
+            ("IL DIFETTO", "Il Memory Man di The Edge fischia, e il fischio cambia con la manopola."),
+            ("DENTRO", "Nel Memory Man non c'è nastro. 4.096 condensatori si passano la nota."),
+        ],
+        "reel_cta": "Mandalo a chi ha visto gli U2 più di una volta",
+        "reel_audio": {
+            # Due tratti dell'anteprima hq montati in fila (70,9-85,6 s +
+            # 90,4-116,6 s; il file intero dura 2:29,7 e ha 35 s muti in mezzo).
+            # MISURATO il 29/12/2026: 40,5 s, -17,7 LUFS, LRA 7,9, dal telefono
+            # -18,5, picco -3,9 dB, nessun silenzio. Vedi il commento in testa.
+            "file": "assets/audio/memoryman/registrazione.mp3", "inizio": 0,
+            "autore": "Analogist", "licenza": "CC0 1.0",
+            "fonte": "Freesound",
+            "url": "https://freesound.org/people/Analogist/sounds/449905/",
+            "cosa": "un piano Rhodes d'epoca dentro un Memory Man (l'autore non dice quale modello), con la manopola dell'eco mossa a mano: le ripetizioni cambiano nota; due tratti montati in fila",
+        },
+        "verificata": True,
+    },
+    # ---------------------------------------------------------------- 113
     # Prima scheda dopo il 1988 (decisione del proprietario, 16/10/2026:
     # «fino a oggi, Auto-Tune sì, una su quattro va bene»), messa avanti
     # in coda su sua richiesta. Fatti con due fonti indipendenti; SCARTATI
@@ -18346,7 +19382,7 @@ SCHEDE = [
     # Commons o Freesound: il reel usa la sigla.
     {
         "slug": "autotune",
-        "numero": 110,
+        "numero": 113,
         "serie": "GLI EFFETTI",
         "strumento": "Antares Auto-Tune",
         "anno": "1997",
@@ -18432,7 +19468,7 @@ SCHEDE = [
         ],
         "hashtags": ["#autotune", "#antares", "#effettiaudio", "#cher", "#storiadellamusica"],
         "reel_battute": [
-            ("ELETTROFONI · N. 110", "La voce robot di Cher nasce da chi cercava il petrolio"),
+            ("ELETTROFONI · N. 113", "La voce robot di Cher nasce da chi cercava il petrolio"),
             ("EXXON · ANNI '70", "Andy Hildebrand legge i dati sismici con una formula, l'autocorrelazione."),
             ("NAMM · ANNI '90", "A pranzo una donna gli chiede una scatola per cantare intonata."),
             ("ANTARES · 1997", "Auto-Tune nasce dalla formula del petrolio, usata sulla voce."),
@@ -18443,7 +19479,7 @@ SCHEDE = [
     },
     {
         "slug": "lowrey",
-        "numero": 111,
+        "numero": 114,
         "serie": "GLI ORGANI",
         "strumento": "Lowrey DSO",
         "anno": "1965",
@@ -18536,7 +19572,7 @@ SCHEDE = [
         ],
         "hashtags": ["#lowreyorgan", "#lowrey", "#organo", "#beatles", "#storiadellamusica"],
         "reel_battute": [
-            ("ELETTROFONI · N. 111", "Quel clavicembalo dei Beatles è un organo da salotto"),
+            ("ELETTROFONI · N. 114", "Quel clavicembalo dei Beatles è un organo da salotto"),
             ("ABBEY ROAD · 1° MARZO 1967", "McCartney cerca l'attacco di «Lucy in the Sky with Diamonds»."),
             ("LOWREY DSO · CHICAGO", "Il Lowrey si compra a rate, accompagnamento automatico incluso."),
             ("4 REGISTRI INSIEME", "McCartney ne apre 4: clavicembalo, vibrafono, carillon e chitarra."),
@@ -18547,7 +19583,7 @@ SCHEDE = [
     },
     {
         "slug": "wasp",
-        "numero": 112,
+        "numero": 115,
         "serie": "I SINTETIZZATORI",
         "strumento": "EDP Wasp",
         "anno": "1978",
@@ -18639,7 +19675,7 @@ SCHEDE = [
         ],
         "hashtags": ["#edpwasp", "#edp", "#sintetizzatore", "#eurythmics", "#storiadellamusica"],
         "reel_battute": [
-            ("ELETTROFONI · N. 112", "Casale dei Devo: col sudore delle dita suona da solo"),
+            ("ELETTROFONI · N. 115", "Casale dei Devo: col sudore delle dita suona da solo"),
             ("1977 · 10.000 STERLINE", "Wagner suona, Huggett progetta. Presta i soldi un negozio di Londra."),
             ("1978 · 199 STERLINE", "Il Wasp taglia tutto: al posto dei tasti, un adesivo sopra il rame."),
             ("GERALD CASALE · DEVO", "Le piastrine leggono il contatto, e il sudore è un contatto."),
@@ -18650,7 +19686,7 @@ SCHEDE = [
     },
     {
         "slug": "elkarhapsody",
-        "numero": 113,
+        "numero": 116,
         "serie": "GLI ORGANI",
         "strumento": "Elka Rhapsody 490",
         "anno": "1975 circa",
@@ -18740,7 +19776,7 @@ SCHEDE = [
         ],
         "hashtags": ["#elkarhapsody", "#elka", "#stringmachine", "#genesis", "#storiadellamusica"],
         "reel_battute": [
-            ("ELETTROFONI · N. 113", "I Tangerine Dream la suonano. Nessuno sa quando è nata"),
+            ("ELETTROFONI · N. 116", "I Tangerine Dream la suonano. Nessuno sa quando è nata"),
             ("ELKA · ITALIA", "È la Elka Rhapsody 490: 49 tasti e 4 comandi in tutto."),
             ("TRE FONTI, TRE ANNI", "Wikipedia dice 1974, un museo svizzero 1972, chi le ripara 1975."),
             ("HOHNER STRINGVOX", "All'estero la vende la tedesca Hohner, bianca e col nome StringVox."),
@@ -18751,7 +19787,7 @@ SCHEDE = [
     },
     {
         "slug": "taurus",
-        "numero": 114,
+        "numero": 117,
         "serie": "I SINTETIZZATORI",
         "strumento": "Moog Taurus",
         "anno": "1975",
@@ -18837,7 +19873,7 @@ SCHEDE = [
         ],
         "hashtags": ["#moogtaurus", "#moog", "#sintetizzatore", "#genesis", "#storiadellamusica"],
         "reel_battute": [
-            ("ELETTROFONI · N. 114", "Il synth che Genesis e Rush suonano coi piedi"),
+            ("ELETTROFONI · N. 117", "Il synth che Genesis e Rush suonano coi piedi"),
             ("MOOG TAURUS", "13 pedali, 2 oscillatori e un filtro da 24 dB per ottava."),
             ("IL SISTEMA MAI USCITO", "È il terzo pezzo del Constellation, che non uscirà mai."),
             ("DA SOLA", "L'Apollo diventa la Polymoog. La pedaliera esce per conto suo."),
@@ -18848,7 +19884,7 @@ SCHEDE = [
     },
     {
         "slug": "echoplex",
-        "numero": 115,
+        "numero": 118,
         "serie": "GLI EFFETTI",
         "strumento": "Maestro Echoplex",
         "anno": "1959",
@@ -18937,7 +19973,7 @@ SCHEDE = [
         ],
         "hashtags": ["#echoplex", "#maestro", "#effettichitarra", "#ledzeppelin", "#storiadellamusica"],
         "reel_battute": [
-            ("ELETTROFONI · N. 115", "L'eco di Jimmy Page e Van Halen: un anello di nastro"),
+            ("ELETTROFONI · N. 118", "L'eco di Jimmy Page e Van Halen: un anello di nastro"),
             ("MAESTRO ECHOPLEX", "Nel 1959 se ne vendono i primi 500, a Chicago."),
             ("LA TESTINA", "Si sposta la testina, non la velocità: l'intonazione non cambia."),
             ("EP-3, 1970", "Mike Battle, l'inventore, non ama il transistor e lascia la ditta."),
@@ -18948,7 +19984,7 @@ SCHEDE = [
     },
     {
         "slug": "pianet",
-        "numero": 116,
+        "numero": 119,
         "serie": "GLI ELETTROMECCANICI",
         "strumento": "Hohner Pianet",
         "anno": "1962",
@@ -19033,7 +20069,7 @@ SCHEDE = [
         ],
         "hashtags": ["#pianet", "#hohner", "#pianoelettrico", "#beatles", "#storiadellamusica"],
         "reel_battute": [
-            ("ELETTROFONI · N. 116", "«She's Not There» degli Zombies: un Pianet da casa"),
+            ("ELETTROFONI · N. 119", "«She's Not There» degli Zombies: un Pianet da casa"),
             ("HOHNER · 1962", "Un pianoforte elettrico a lamelle, da casa, progettato da Ernst Zacharias."),
             ("COME SUONA", "Un tasto alza il cuscinetto, la lamella vibra, un pickup la amplifica."),
             ("IL GUAIO", "I cuscinetti invecchiano. Molti Pianet anni '60 sono rimasti muti."),
