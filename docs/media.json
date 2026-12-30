@@ -92,6 +92,10 @@
    "file": "tavole/ebow/reel2.jpg",
    "firma": "a83352b5a5c2ac1b-1"
   },
+  "ekomicky": {
+   "file": "tavole/ekomicky/reel2.jpg",
+   "firma": "361ea33e95a8b2c0-1"
+  },
   "emulator": {
    "file": "tavole/emulator/reel2.jpg",
    "firma": "3c3c479568f054df-1"
@@ -877,6 +881,26 @@
     ]
    },
    "firma": "2660c42715f0cda1-320-640-1280-1"
+  },
+  "ekomicky": {
+   "1280": "foto/ekomicky-1280.jpg",
+   "320": "foto/ekomicky-320.jpg",
+   "640": "foto/ekomicky-640.jpg",
+   "dimensioni": {
+    "1280": [
+     1280,
+     960
+    ],
+    "320": [
+     320,
+     240
+    ],
+    "640": [
+     640,
+     480
+    ]
+   },
+   "firma": "13ba9e29e29f6283-320-640-1280-1"
   },
   "emulator": {
    "1280": "foto/emulator-1280.jpg",
@@ -2578,6 +2602,11 @@
   "ebow": {
    "file": "suoni/ebow.mp3",
    "firma": "d5d8bf946d3ae78b-0-45-1",
+   "secondi": 45
+  },
+  "ekomicky": {
+   "file": "suoni/ekomicky.mp3",
+   "firma": "be1d70240af585c3-0-45-1",
    "secondi": 45
   },
   "fairlight": {
