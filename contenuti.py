@@ -13006,7 +13006,7 @@ SCHEDE = [
         ],
         "hashtags": ["#microfreak", "#arturia", "#sintetizzatore", "#trentemoller", "#storiadellamusica"],
         "reel_battute": [
-            ("ELETTROFONI · N. 088", "Il codice dentro il MicroFreak lo può copiare chiunque"),
+            ("ELETTROFONI · N. 088", "Nel MicroFreak c'è del codice che può copiare chiunque"),
             ("ARTURIA · 2019", "L'Arturia MicroFreak ha 25 tasti piatti che sentono ogni dito."),
             ("PLAITS", "7 motori del MicroFreak vengono da Plaits, un modulo di Émilie Gillet."),
             ("CODICE APERTO", "Il codice di Plaits è aperto. Chiunque lo usa, basta nominare Gillet."),

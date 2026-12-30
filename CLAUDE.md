@@ -204,6 +204,21 @@ l'automazione vive su GitHub Actions, i segreti nei GitHub secrets.
   verificatori, e ogni scheda nuova si prova sul runner (`reel.yml`,
   input `prova`) prima che tocchi a lei: un nome che Whisper non capisce
   ferma il reel prima dell'API e il mezzogiorno resta vuoto.
+  **Dal 31/12/2026 a mezzogiorno SOLO parlati** (proprietario, 29/12:
+  «Parlati nuovi»). Il 27/12 il confronto: senza mezzogiorno i reel delle
+  18 non sono saliti (mediana 253 contro 278) e i follower crescevano di
+  0,8 al giorno contro 1,4, quindi il mezzogiorno è tornato. Il 29/12 i
+  rifacimenti scritti sono FINITI. Primo gruppo: arpodyssey, korgm1,
+  poly800, ans, polymoog, monotron, microfreak; coprono fino al 05/01
+  (la domenica ne servono due: alle 18, senza HeyGen e senza rifacimenti,
+  `reel_di_oggi` ripiega sul parlato). Restano 45 schede uscite col suono
+  vero e senza frasi: il gruppo dopo si scrive PRIMA che finisca questo.
+  La voce si prova anche in locale (kokoro vuole Python 3.12, non 3.13:
+  `uv venv -p /usr/bin/python3.12`), poi `reel.yml` con `prova`.
+  Lezione dello stesso giorno: la scheda del Korg M1 datava 1990 l'organo
+  di «Show Me Love», che invece sta nel remix di StoneBridge del 1992. Per
+  un suono dentro un disco si controlla in QUALE versione è, non solo
+  l'anno del titolo.
   Le due passate sono indipendenti (`calendario.fascia`, confine alle 16):
   il reel di mezzogiorno non toglie il posto a quello delle 18, e un errore
   a mezzogiorno non blocca la sera. Dopo le 16 il mezzogiorno non pubblica.
