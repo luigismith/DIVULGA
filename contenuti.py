@@ -4035,7 +4035,7 @@ SCHEDE = [
             {"ig": "arpsynthesizer",
              "riga": "Il marchio, oggi di Korg, lo trovate ancora attivo da @arpsynthesizer."},
         ],
-        "aneddoto": "A metà anni Settanta ARP supera Moog Music per quota di mercato: il 40% di un giro d'affari da 25 milioni di dollari, con un fatturato che nel 1977 tocca i 7 milioni. Poi il mercato cambia, arrivano synth più economici e più semplici da usare, e ARP non riesce a tenere il passo. Il 13 maggio 1981 l'azienda dichiara fallimento, otto anni dopo aver messo in vendita lo strumento che l'aveva fatta volare.",
+        "aneddoto": "A metà anni Settanta ARP supera Moog Music per quota di mercato: il 40% di un giro d'affari da 25 milioni di dollari, con un fatturato che nel 1977 tocca i 7 milioni. Poi il mercato cambia, arrivano synth più economici e più semplici da usare, e ARP non riesce a tenere il passo. Il 13 maggio 1981 l'azienda dichiara fallimento, nove anni dopo aver messo in vendita lo strumento che l'aveva fatta volare.",
         "avvertenza": "È duofonico, non monofonico: premete tre tasti e il terzo lo ignora. Non è un difetto del vostro esemplare, è come è fatto.",
         "da_ascoltare": {"brano": "Chameleon", "artista": "Herbie Hancock",
                           "anno": "1973",
@@ -4075,6 +4075,23 @@ SCHEDE = [
             ("13 MAGGIO 1981", "Poi arrivano synth più economici, e ARP dichiara fallimento."),
         ],
         "reel_cta": "Mandalo a chi giura solo sul Minimoog",
+        # Frasi verificate il 30/12/2026 da due verificatori (fatti e stile).
+        "reel_voce": [
+            {"ruolo": "battuta1", "detta": "Con l'Odyssey, ARP vende più di Moog. Poi fallisce.",
+             "scritta": "Con l'Odyssey, ARP vende più di Moog. Poi fallisce."},
+            {"ruolo": "battuta2", "detta": "Nel millenovecentosessantanove Alan Pearlman fonda ARP mettendoci centomila dollari suoi.",
+             "scritta": "Nel 1969 Alan Pearlman fonda ARP mettendoci 100.000 dollari suoi."},
+            {"ruolo": "battuta3", "detta": "Nel millenovecentosettantadue David Friend progetta l'Odyssey: suona due note insieme, e basta.",
+             "scritta": "Nel 1972 David Friend progetta l'Odyssey: suona due note insieme, e basta."},
+            {"ruolo": "battuta4", "detta": "Herbie Hancock lo suona su Head Hunters, i Kraftwerk su Autobahn.",
+             "scritta": "Herbie Hancock lo suona su Head Hunters, i Kraftwerk su Autobahn."},
+            {"ruolo": "battuta5", "detta": "Arrivano sintetizzatori più economici, e nel maggio millenovecentottantuno ARP dichiara fallimento.",
+             "scritta": "Arrivano sintetizzatori più economici, e nel maggio 1981 ARP dichiara fallimento."},
+            {"ruolo": "cta", "detta": "Mandalo a chi giura solo sul Minimoog.",
+             "scritta": "Mandalo a chi giura solo sul Minimoog."},
+            {"ruolo": "chiusura", "detta": "Le slide e le fonti sul profilo Elettrofoni.",
+             "scritta": "Le slide e le fonti sul profilo Elettrofoni."},
+        ],
         # Registrazione della macchina vera (17/10/2026, regola del proprietario:
         # il suono vero in ogni uscita). Licenza verificata sulla pagina;
         # estratto 1:30-2:10 di un'improvvisazione di 11 minuti; la pagina: «using a 1972 ARP Odyssey synthesizer».
@@ -4718,14 +4735,14 @@ SCHEDE = [
             ("FIG. 3", "Feritoia PROG/SEQ DATA"),
         ],
         "chi_lusata": [
-            {"artista": "Robin S.", "nota": "«Show Me Love» (1990): quell'organo è il preset Organ 2, di fabbrica", "ig": None},
+            {"artista": "Robin S.", "nota": "«Show Me Love» nel remix di StoneBridge (1992): quell'organo è il preset Organ 2, di fabbrica", "ig": None},
             {"artista": "Madonna", "nota": "«Vogue» (1990), scritta con Shep Pettibone su suoni dell'M1", "ig": None},
             {"artista": "Snap!", "nota": "«Rhythm Is a Dancer» (1992)", "ig": None},
             {"artista": "Bon Iver", "nota": "«Beth/Rest» (2012): l'M1 scelto apposta perché suona di 1988", "ig": None},
         ],
         "menzioni_extra": [],
-        "da_ascoltare": {"brano": "Show Me Love", "artista": "Robin S.", "anno": "1990",
-                         "cosa": "Il giro d'organo non l'ha programmato nessuno: è un preset preso dalla memoria di fabbrica e suonato così com'era."},
+        "da_ascoltare": {"brano": "Show Me Love (StoneBridge remix)", "artista": "Robin S.", "anno": "1992",
+                         "cosa": "Il giro d'organo non l'ha programmato nessuno: StoneBridge è finito per caso su un preset di fabbrica."},
         "aneddoto": (
             "Il numero che gira è 250.000 esemplari e lo trovate scritto "
             "dappertutto. Sound On Sound è andato a chiederlo a Korg, e Korg non "
@@ -4764,16 +4781,42 @@ SCHEDE = [
              "url": "https://gijs.substack.com/p/the-legendary-korg-m1-organ-2-preset", "data": "2026-10-01"},
             {"titolo": "«How to make a classic house organ sound like Robin S.' Show Me Love» — MusicRadar",
              "url": "https://www.musicradar.com/how-to/classic-house-organ-robin-s-show-me-love", "data": "2026-10-01"},
+            # 30/12/2026: la scheda diceva che l'organo sta nell'originale del
+            # 1990. Sta nel remix di StoneBridge del 1992: le due fonti qui
+            # sopra citano il disco con l'anno della prima uscita e il remix
+            # non lo nominano. Lezione: per un suono dentro un disco si
+            # controlla in QUALE versione è, non solo l'anno del titolo.
+            {"titolo": "Intervista a StoneBridge — Disco-Disco: il preset 17, l'organo, trovato per caso",
+             "url": "http://www.disco-disco.com/djs/stonebridge.shtml", "data": "2026-12-30"},
+            {"titolo": "«The Number Ones: Break My Soul» — Stereogum: il remix del 1992 e il preset Organ 2",
+             "url": "https://stereogum.com/2524234/the-number-ones-beyonces-break-my-soul/columns/the-number-ones", "data": "2026-12-30"},
         ],
         "hashtags": ["#korgm1", "#korg", "#sintetizzatore", "#madonna", "#storiadellamusica"],
         "reel_battute": [
             ("ELETTROFONI · N. 055", "L'organo di «Show Me Love» non l'ha programmato nessuno"),
             ("TOKYO, 1988", "Esce il Korg M1, con 86 forme d'onda registrate da strumenti veri."),
-            ("ROBIN S., 1990", "Quell'organo è il preset Organ 2 di fabbrica, suonato così com'è."),
             ("MADONNA, 1990", "«Vogue» la scrive con Shep Pettibone, sui suoni dell'M1."),
             ("NOVEMBRE 1990", "Dalla linea esce l'M1 numero 100.000. Sono passati 2 anni."),
+            ("STONEBRIDGE · 1992", "Per il remix StoneBridge finisce per caso sul preset Organ 2."),
         ],
         "reel_cta": "Mandalo a chi ha ballato «Show Me Love»",
+        # Frasi verificate il 30/12/2026 da due verificatori (fatti e stile).
+        "reel_voce": [
+            {"ruolo": "battuta1", "detta": "L'organo di Show Me Love non lo programma nessuno.",
+             "scritta": "L'organo di Show Me Love non lo programma nessuno."},
+            {"ruolo": "battuta2", "detta": "Nel millenovecentottantotto esce il Korg emme uno, con ottantasei forme d'onda registrate da strumenti veri.",
+             "scritta": "Nel 1988 esce il Korg M1, con 86 forme d'onda registrate da strumenti veri."},
+            {"ruolo": "battuta3", "detta": "Madonna scrive Vogue con Shep Pettibone, sui suoni dell'emme uno.",
+             "scritta": "Madonna scrive Vogue con Shep Pettibone, sui suoni dell'M1."},
+            {"ruolo": "battuta4", "detta": "A novembre del millenovecentonovanta esce dalla linea l'emme uno numero centomila, dopo due anni.",
+             "scritta": "A novembre del 1990 esce dalla linea l'M1 numero 100.000, dopo due anni."},
+            {"ruolo": "battuta5", "detta": "Per il remix di Show Me Love, nel millenovecentonovantadue, StoneBridge trova per caso il preset Organ due.",
+             "scritta": "Per il remix di Show Me Love, nel 1992, StoneBridge trova per caso il preset Organ 2."},
+            {"ruolo": "cta", "detta": "Mandalo a chi ha ballato Show Me Love.",
+             "scritta": "Mandalo a chi ha ballato Show Me Love."},
+            {"ruolo": "chiusura", "detta": "Le slide e le fonti sul profilo Elettrofoni.",
+             "scritta": "Le slide e le fonti sul profilo Elettrofoni."},
+        ],
         "reel_audio": {
             "file": "assets/audio/korgm1/registrazione.flac", "inizio": 10,
             "autore": "Alex Almirall, ESMUC", "licenza": "CC BY-SA 4.0",
@@ -5170,6 +5213,23 @@ SCHEDE = [
             ("GARY NUMAN · 1979", "Via la chitarra. Numan ci costruisce sopra «The Pleasure Principle»."),
         ],
         "reel_cta": "Mandalo a chi si costruisce i suoni da zero",
+        # Frasi verificate il 30/12/2026 da due verificatori (fatti e stile).
+        "reel_voce": [
+            {"ruolo": "battuta1", "detta": "Il tappeto di Cars, di Gary Numan, esce da un preset.",
+             "scritta": "Il tappeto di Cars, di Gary Numan, esce da un preset."},
+            {"ruolo": "battuta2", "detta": "Nel millenovecentosettantacinque suonare un accordo resta il problema di tutti. Moog risponde col Polymoog.",
+             "scritta": "Nel 1975 suonare un accordo resta il problema di tutti. Moog risponde col Polymoog."},
+            {"ruolo": "battuta3", "detta": "Ha settantuno tasti e una scheda per ognuno: settantuno cose che si possono guastare.",
+             "scritta": "Ha 71 tasti e una scheda per ognuno: 71 cose che si possono guastare."},
+            {"ruolo": "battuta4", "detta": "Nel millenovecentosettantotto la versione Keyboard ha quattordici preset. Uno si chiama Vox Humana.",
+             "scritta": "Nel 1978 la versione Keyboard ha 14 preset. Uno si chiama Vox Humana."},
+            {"ruolo": "battuta5", "detta": "Numan toglie la chitarra, e ci costruisce sopra un disco intero.",
+             "scritta": "Numan toglie la chitarra, e ci costruisce sopra un disco intero."},
+            {"ruolo": "cta", "detta": "Mandalo a chi si costruisce i suoni da zero.",
+             "scritta": "Mandalo a chi si costruisce i suoni da zero."},
+            {"ruolo": "chiusura", "detta": "Le slide e le fonti sul profilo Elettrofoni.",
+             "scritta": "Le slide e le fonti sul profilo Elettrofoni."},
+        ],
         "reel_audio": {
             "file": "assets/audio/polymoog/registrazione.ogg", "inizio": 1,
             "autore": "Raymangold22", "licenza": "CC0",
@@ -5539,9 +5599,26 @@ SCHEDE = [
             ("KORG · 1983", "8 voci programmabili, 49 tasti e i ganci per la tracolla."),
             ("IL TRUCCO", "Ogni voce ha due oscillatori: accesi tutti e due, le voci scendono a 4."),
             ("IL DIFETTO", "Un filtro solo, condiviso da tutte le voci."),
-            ("DETROIT", "Juan Atkins, Derrick May e Kevin Saunderson: uno a testa, in studio."),
+            ("DETROIT", "Juan Atkins, Derrick May e Kevin Saunderson: ne hanno uno a testa."),
         ],
         "reel_cta": "Mandalo a chi suona in piedi",
+        # Frasi verificate il 30/12/2026 da due verificatori (fatti e stile).
+        "reel_voce": [
+            {"ruolo": "battuta1", "detta": "Il Korg Poli ottocento va a pile, e ce l'hanno i tre della techno di Detroit.",
+             "scritta": "Il Korg Poly-800 va a pile, e ce l'hanno i tre della techno di Detroit."},
+            {"ruolo": "battuta2", "detta": "Esce nel millenovecentottantatré, con otto voci, quarantanove tasti e i ganci per la tracolla.",
+             "scritta": "Esce nel 1983, con 8 voci, 49 tasti e i ganci per la tracolla."},
+            {"ruolo": "battuta3", "detta": "Ogni voce ha due oscillatori: accesi tutti e due, le voci scendono a quattro.",
+             "scritta": "Ogni voce ha due oscillatori: accesi tutti e due, le voci scendono a 4."},
+            {"ruolo": "battuta4", "detta": "Il difetto sta nel filtro: uno solo per tutte le voci.",
+             "scritta": "Il difetto sta nel filtro: uno solo per tutte le voci."},
+            {"ruolo": "battuta5", "detta": "Juan Atkins, Derrick May e Kevin Saunderson hanno un Poli ottocento a testa.",
+             "scritta": "Juan Atkins, Derrick May e Kevin Saunderson hanno un Poly-800 a testa."},
+            {"ruolo": "cta", "detta": "Mandalo a chi suona in piedi.",
+             "scritta": "Mandalo a chi suona in piedi."},
+            {"ruolo": "chiusura", "detta": "Le slide e le fonti sul profilo Elettrofoni.",
+             "scritta": "Le slide e le fonti sul profilo Elettrofoni."},
+        ],
         # Registrazione della macchina vera (17/10/2026, regola del proprietario:
         # il suono vero in ogni uscita). Licenza verificata sulla pagina;
         # estratto 0:01-0:35; la pagina: «the synth is unmodified and the audio has not been altered».
@@ -5828,6 +5905,23 @@ SCHEDE = [
             ("TARKOVSKIJ · 1972", "Eduard Artem'ev ci scrive «Solaris». Oggi l'ANS è uno solo, a Mosca."),
         ],
         "reel_cta": "Mandalo a chi ha visto «Solaris» fino in fondo",
+        # Frasi verificate il 30/12/2026 da due verificatori (fatti e stile).
+        "reel_voce": [
+            {"ruolo": "battuta1", "detta": "I suoni strani del film Solaris nascono grattando un vetro nero.",
+             "scritta": "I suoni strani del film Solaris nascono grattando un vetro nero."},
+            {"ruolo": "battuta2", "detta": "Lo strumento, l'a enne esse, non ha tasti: gratti il nero, e dove passa la luce suona.",
+             "scritta": "Lo strumento, l'ANS, non ha tasti: gratti il nero, e dove passa la luce suona."},
+            {"ruolo": "battuta3", "detta": "Evgenij Murzin, ingegnere militare, prende l'idea dal sonoro del cinema.",
+             "scritta": "Evgenij Murzin, ingegnere militare, prende l'idea dal sonoro del cinema."},
+            {"ruolo": "battuta4", "detta": "Finisce l'a enne esse nel millenovecentocinquantotto, dopo quasi vent'anni, e gli dà le iniziali di Skrjabin.",
+             "scritta": "Finisce l'ANS nel 1958, dopo quasi vent'anni, e gli dà le iniziali di Skrjabin."},
+            {"ruolo": "battuta5", "detta": "Nel millenovecentosettantadue Artem'ev ci scrive Solaris. Oggi ne resta uno solo, a Mosca.",
+             "scritta": "Nel 1972 Artem'ev ci scrive Solaris. Oggi ne resta uno solo, a Mosca."},
+            {"ruolo": "cta", "detta": "Mandalo a chi ha visto Solaris fino in fondo.",
+             "scritta": "Mandalo a chi ha visto Solaris fino in fondo."},
+            {"ruolo": "chiusura", "detta": "Le slide e le fonti sul profilo Elettrofoni.",
+             "scritta": "Le slide e le fonti sul profilo Elettrofoni."},
+        ],
         # Registrazione della macchina vera (regola del 17/10/2026). Licenza
         # ricontrollata sulla pagina il 20/10/2026. Tratto da confermare
         # all'ascolto (vedi commento in testa): provvisorio 0:00-0:45.
@@ -9167,6 +9261,23 @@ SCHEDE = [
                          ('NOVEMBRE 2010',
                           'Korg pubblica lo schema, e chi salda aggiunge al Monotron il MIDI.')],
         "reel_cta": 'Mandalo a chi smonta tutto quello che compra',
+        # Frasi verificate il 30/12/2026 da due verificatori (fatti e stile).
+        "reel_voce": [
+            {"ruolo": "battuta1", "detta": "Il Korg Monotron sta in tasca, e lo schema è pubblico.",
+             "scritta": "Il Korg Monotron sta in tasca, e lo schema è pubblico."},
+            {"ruolo": "battuta2", "detta": "Esce nel duemiladieci: due pile, un nastro al posto dei tasti, e il filtro dell'emme esse venti.",
+             "scritta": "Esce nel 2010: 2 pile, un nastro al posto dei tasti, e il filtro dell'MS-20."},
+            {"ruolo": "battuta3", "detta": "L'idea viene da Sakamaki: chiede a Takahashi un synth analogico a pile.",
+             "scritta": "L'idea viene da Sakamaki: chiede a Takahashi un synth analogico a pile."},
+            {"ruolo": "battuta4", "detta": "Takahashi segna sulla scheda i punti di misura, per smontarla lui stesso.",
+             "scritta": "Takahashi segna sulla scheda i punti di misura, per smontarla lui stesso."},
+            {"ruolo": "battuta5", "detta": "A novembre Korg pubblica lo schema, e chi salda aggiunge il MIDI al Monotron.",
+             "scritta": "A novembre Korg pubblica lo schema, e chi salda aggiunge il MIDI al Monotron."},
+            {"ruolo": "cta", "detta": "Mandalo a chi smonta tutto quello che compra.",
+             "scritta": "Mandalo a chi smonta tutto quello che compra."},
+            {"ruolo": "chiusura", "detta": "Le slide e le fonti sul profilo Elettrofoni.",
+             "scritta": "Le slide e le fonti sul profilo Elettrofoni."},
+        ],
         "reel_audio": {"file": 'assets/audio/monotron/registrazione.mp3',
                        "inizio": 0,
                        "autore": 'Schminnte',
@@ -12902,6 +13013,23 @@ SCHEDE = [
             ("NAMM · 2019", "Al NAMM Arturia parla di collaborazione. Gillet risponde «0 ore di lavoro»."),
         ],
         "reel_cta": "Mandalo all'amico che regala il codice su GitHub",
+        # Frasi verificate il 30/12/2026 da due verificatori (fatti e stile).
+        "reel_voce": [
+            {"ruolo": "battuta1", "detta": "Dentro l'Arturia MicroFreak c'è del codice che può copiare chiunque.",
+             "scritta": "Dentro l'Arturia MicroFreak c'è del codice che può copiare chiunque."},
+            {"ruolo": "battuta2", "detta": "Esce nel duemiladiciannove, con venticinque tasti piatti che sentono ogni dito.",
+             "scritta": "Esce nel 2019, con 25 tasti piatti che sentono ogni dito."},
+            {"ruolo": "battuta3", "detta": "Sette dei suoi motori di suono vengono da Plaits, un modulo di Émilie Gillet.",
+             "scritta": "7 dei suoi motori di suono vengono da Plaits, un modulo di Émilie Gillet."},
+            {"ruolo": "battuta4", "detta": "Il codice di Plaits è aperto: lo usa chi vuole, basta nominare Gillet.",
+             "scritta": "Il codice di Plaits è aperto: lo usa chi vuole, basta nominare Gillet."},
+            {"ruolo": "battuta5", "detta": "Arturia parla di collaborazione. Gillet risponde che ci ha messo zero ore di lavoro.",
+             "scritta": "Arturia parla di collaborazione. Gillet risponde che ci ha messo 0 ore di lavoro."},
+            {"ruolo": "cta", "detta": "Mandalo all'amico che regala il codice su GitHub.",
+             "scritta": "Mandalo all'amico che regala il codice su GitHub."},
+            {"ruolo": "chiusura", "detta": "Le slide e le fonti sul profilo Elettrofoni.",
+             "scritta": "Le slide e le fonti sul profilo Elettrofoni."},
+        ],
         "reel_audio": {
             "file": "assets/audio/microfreak/registrazione.mp3", "inizio": 0,
             "autore": "Schminnte", "licenza": "CC BY-SA 4.0",

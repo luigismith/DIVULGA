@@ -207,6 +207,12 @@ LESSICO = {
 # legge così). Si aggiunge una voce SOLO dopo averla provata con
 # `verifica`: una riscrittura a orecchio può peggiorare la lettura.
 NOMI = {
+    # 30/12/2026, provati col riascolto.
+    "Odyssey": "Òdissi",                   # senza: «Odisse»; in fonemi il riascolto la ferma
+    "Head Hunters": "Hed Hànters",         # in fonemi Whisper scrive «Headhunters», e «Head» manca
+    "Autobahn": "Àutoban",                 # espeak accenta «autòban»
+    "Polymoog": "Polimùg",
+    "Artem'ev": "Artèmiev",                # senza: «Artemev»
     "Kuzmin": "Kùsmin",              # da solo: «Kuzmina e Katerinburg»; così: «Kuzmin a Yekaterinburg»
     "Skrjabin": "Skriàbin",          # sentito «Skriabin»; da solo «Skjabin»
     "Ekaterinburg": "Iekaterinbùrg",
@@ -317,6 +323,18 @@ FONEMI = {
     "Siamese Dream": "saɪəmˈiːz dɹˈiːm",
     "Voodoo Ray": "vˈuːduː ɹˈeɪ",
     "Manchester": "mˈæntʃɛstɚ",
+    # Parlati del 30/12/2026, provati col riascolto sul parlato intero.
+    "Alan Pearlman": "ˈælən pˈɜːlmən",     # senza: «Alan P. Harleman»
+    "David Friend": "dˈeɪvɪd fɹˈɛnd",      # senza: «freehand»
+    "Show Me Love": "ʃˈoʊ miː lˈʌv",       # «Me» SENZA accento: con mˈiː esce «Xiaomi Love»
+    "Vogue": "vˈoʊɡ",                      # espeak: «vogue» all'italiana
+    "Shep Pettibone": "ʃˈɛp pˈɛtibˌoʊn",   # senza: «sceppe e tibone»
+    "StoneBridge": "stˈoʊnbɹˌɪdʒ",
+    "MicroFreak": "mˈaɪkɹoʊ fɹˈiːk",       # senza: «Microfrag»
+    "Plaits": "plˈeɪts",                   # con plˈæts Whisper sente «plazzo»
+    "Émilie Gillet": "emilˈi ʒiˈlɛː",      # la t non si dice
+    "Gillet": "ʒiˈlɛː",
+    "GitHub": "ɡˈɪt hˈʌb",                 # senza: «gtube»
 }
 _RE_FONEMI = re.compile(r"\b(" + "|".join(re.escape(k) for k in sorted(FONEMI, key=len, reverse=True)) + r")\b")
 
