@@ -299,7 +299,11 @@ def reel_di_oggi(stato=None):
     if slug:
         return slug
     if oggi.weekday() == calendario.GIORNO_HEYGEN:
-        return heygen_in_attesa(stato) or prossimo_rifacimento(stato)
+        # Terzo ripiego, il parlato (30/12/2026): il 29/12 i rifacimenti sono
+        # finiti e l'HeyGen è sospeso fino al 16/01, quindi la domenica
+        # sarebbe rimasta vuota senza che nessun errore lo dicesse.
+        return (heygen_in_attesa(stato) or prossimo_rifacimento(stato)
+                or next(iter(candidati_parlato(stato)), None))
     return None
 
 
