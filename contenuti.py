@@ -4797,7 +4797,7 @@ SCHEDE = [
             ("TOKYO, 1988", "Esce il Korg M1, con 86 forme d'onda registrate da strumenti veri."),
             ("MADONNA, 1990", "«Vogue» la scrive con Shep Pettibone, sui suoni dell'M1."),
             ("NOVEMBRE 1990", "Dalla linea esce l'M1 numero 100.000. Sono passati 2 anni."),
-            ("STONEBRIDGE · 1992", "Per il remix StoneBridge finisce per caso sul preset Organ 2."),
+            ("STONEBRIDGE · 1992", "StoneBridge remixa «Show Me Love» e trova per caso il preset Organ 2."),
         ],
         "reel_cta": "Mandalo a chi ha ballato «Show Me Love»",
         # Frasi verificate il 30/12/2026 da due verificatori (fatti e stile).
