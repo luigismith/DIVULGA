@@ -475,7 +475,8 @@ SCHEDE = [
         "aneddoto": (
             "Prima di fondare i Moody Blues, Mike Pinder passò diciotto mesi "
             "nella fabbrica dei Bradley a collaudare Mellotron. Poi ne "
-            "comprò uno usato e ci costruì «Nights in White Satin». Il "
+            "comprò uno usato e ci suonò gli archi di «Nights in White "
+            "Satin», che è una canzone di Justin Hayward. Il "
             "collaudatore era diventato il miglior spot della ditta: nessuno "
             "conosceva quella macchina meglio di lui."
         ),
@@ -487,6 +488,10 @@ SCHEDE = [
             "fonte": "Wikimedia Commons",
         },
         "fonti": [
+            {"titolo": "«Classic Tracks: The Moody Blues, Nights in White Satin» — Mix: Hayward scrive, Pinder e il Mellotron usato",
+             "url": "https://www.mixonline.com/recording/classic-tracks-the-moody-blues-nights-in-white-satin", "data": "2026-12-31"},
+            {"titolo": "Mike Pinder, sito ufficiale: i 18 mesi in fabbrica",
+             "url": "https://www.mikepinder.com/?p=159", "data": "2026-12-31"},
             {"titolo": "«Did Mellotrons use tape loops or not?» — Sound On Sound",
              "url": "https://www.soundonsound.com/sound-advice/q-did-mellotrons-use-tape-loops-or-not",
              "data": "2026-08-25"},
@@ -506,7 +511,7 @@ SCHEDE = [
             ("BIRMINGHAM, 1963", "Sotto ogni tasto, un nastro registrato. Dopo circa 8 secondi finisce."),
             ("MIKE PINDER · 18 MESI", "Passa 18 mesi a collaudarli nella fabbrica dei fratelli Bradley."),
             ("UN MELLOTRON USATO", "Poi ne compra uno usato. Nessuno conosce la macchina meglio di lui."),
-            ("MOODY BLUES · 1967", "Ci costruisce «Nights in White Satin»."),
+            ("MOODY BLUES · 1967", "Ci suona gli archi di «Nights in White Satin»."),
         ],
         "reel_cta": "Mandalo a chi ama «Nights in White Satin»",
         # Registrazione della macchina vera (17/10/2026, regola del proprietario:
@@ -1663,10 +1668,10 @@ SCHEDE = [
             ("USCITA", "1978-1983"),
         ],
         "gancio": "Il sintetizzatore che si fa suonare dalla tua voce, se gliela colleghi",
-        "sottotitolo": "Semimodulare ed economico: il pannello di patch che ha insegnato la sintesi a una generazione.",
-        "la_macchina": "Due oscillatori, due filtri in serie — uno passa-alto e uno passa-basso — e a destra un pannello di prese con i cavetti. È semimodulare: suona anche senza collegare niente, ma ogni collegamento interno si può interrompere e rifare a mano. Costava poco e finì nelle scuole di mezzo Giappone. In produzione dal 1978 al 1983; nel 2013 la Korg lo ha rifatto all'86% delle dimensioni originali.",
+        "sottotitolo": "Semimodulare ed economico: il pannello coi cavetti dei modulari, su un synth che costa poco.",
+        "la_macchina": "Due oscillatori, due filtri in serie — uno passa-alto e uno passa-basso — e a destra un pannello di prese con i cavetti. È semimodulare: suona anche senza collegare niente, ma ogni collegamento interno si può interrompere e rifare a mano. Costava poco, e la Korg ne fece anche di giganti, grandi come una lavagna, per insegnare la sintesi. In produzione dal 1978 al 1983; nel 2013 la Korg lo ha rifatto all'86% delle dimensioni originali.",
         "inventore_nome": "Fumio Mieda",
-        "inventore": "Mieda alla Korg aveva già firmato l'Uni-Vibe, il pedale che fa girare il suono. Con l'MS-20 guida un progetto con un'idea precisa: prendere il pannello di patch dei modulari — roba da università e da studi ricchi — e metterlo su uno strumento che uno studente possa permettersi. Non è un modulare in miniatura: è un modulare per chi non ne avrà mai uno.",
+        "inventore": "Mieda alla Korg aveva già firmato l'Uni-Vibe, il pedale che fa girare il suono. Con l'MS-20 guida un progetto con un'idea precisa: prendere il pannello di patch dei modulari — roba da università e da studi ricchi — e metterlo su uno strumento che si possano permettere in tanti. Non è un modulare in miniatura: è un modulare per chi non ne avrà mai uno.",
         "come_funziona": "La parte che nessuno si aspetta è l'ESP, il processore di segnale esterno. Ci colleghi una chitarra, un microfono, un rullante: l'ESP estrae l'altezza del suono e la trasforma in tensione di controllo, e l'attacco in un impulso di innesco. A quel punto il sintetizzatore suona quello che hai cantato. In più i due filtri, con quella risonanza sporca e stridula che è la sua impronta digitale.",
         "richiami": [
             ("FIG. 1", "Pannello di patch"),
@@ -1674,30 +1679,46 @@ SCHEDE = [
             ("FIG. 3", "ESP: audio in tensione"),
         ],
         "chi_lusata": [
-            {"artista": "Aphex Twin", "nota": "Uno dei suoi strumenti di partenza, e si sente da quale filtro arriva", "ig": None},
-            {"artista": "Daft Punk", "nota": "Nel corredo francese degli anni Novanta c'è quasi sempre", "ig": None},
-            {"artista": "The Chemical Brothers", "nota": "Bassi e stridori: l'MS-20 dà il meglio quando lo maltratti", "ig": None},
-            {"artista": "Vangelis", "nota": "Dall'altra parte del catalogo: lo stesso strumento, tutt'altra musica", "ig": None},
+            {"artista": "Aphex Twin", "nota": "Ne ha tre, ed è l'unica tastiera che non ha mai voluto modificare", "ig": None},
+            {"artista": "Mr. Oizo", "nota": "«Flat Beat» (1999): il basso è un MS-20 comprato da un amico", "ig": None},
+            {"artista": "Madonna", "nota": "«Ray of Light» (1998): certi suoni che sembrano chitarre sono l'MS-20", "ig": None},
         ],
         "menzioni_extra": [
             {"ig": "korgofficial",
              "riga": "Lo ha rifatto uguale trentacinque anni dopo: @korgofficial."},
         ],
-        "aneddoto": "L'MS-20 nasce come strumento didattico: costa poco, il pannello di patch mostra a occhio come è fatta la sintesi, entra nelle scuole. Poi passa di moda e finisce nei negozi dell'usato a prezzi da svendita — ed è lì che se lo comprano quelli che stanno inventando la techno. Nel 2013 la Korg lo rimette in produzione partendo dai disegni originali, e poi lo vende perfino in kit, da montare a mano.",
+        "aneddoto": "Quentin Dupieux compra il suo MS-20 da un amico, Jackson Fourgeaud, che ha 16 anni, fa techno hardcore e si è stufato. Con quello, un campionatore Akai e la versione demo di un programma, in due ore fa il giro di «Flat Beat». Lo firma Mr. Oizo. Finisce negli spot dei Levi's col pupazzo giallo, Flat Eric, e nel 1999 è primo in classifica in Inghilterra e in Italia. Nel 2013 la Korg rimette in produzione l'MS-20, più piccolo, e poi lo vende anche in kit, da montare a mano.",
         "avvertenza": "L'ingresso ESP accetta qualsiasi segnale e lo trasforma in note. Anche quando cantate stonato.",
-        "da_ascoltare": {"brano": 'Da Funk', "artista": 'Daft Punk',
-                          "anno": '1995',
-                          "cosa": 'Quel lead sporco e saturo è un MS-20: il pezzo è nato su questa macchina.'},
+        "da_ascoltare": {"brano": 'Flat Beat', "artista": 'Mr. Oizo',
+                          "anno": '1999',
+                          "cosa": 'Il basso che gorgoglia per tutto il pezzo: è un MS-20 passato in un campionatore Akai.'},
         "foto": {
             "file": "assets/foto/ms20/principale.jpg",
             "autore": "Wilfredor",
             "licenza": "CC0",
             "fonte": "Wikimedia Commons",
         },
+        # 31/12/2026: la scheda diceva che il riff di «Da Funk» è un MS-20. Lo
+        # ripetono tutti e nessuno lo prova: Sound On Sound scrive che i Daft
+        # Punk non l'hanno mai confermato, Reverb Machine che l'MS-20 non è
+        # nei loro elenchi. Falso anche «nato per le scuole». Tolti pure
+        # Vangelis e i Chemical Brothers (nessuna fonte). Lezione: due siti che
+        # si copiano sono UNA fonte; per «questo suono è quella macchina»
+        # serve la parola di chi l'ha suonato.
         "fonti": [
+            {"titolo": "«Korg MS Series» — Sound On Sound: Mieda, gli MS-20 lavagna, Orbit, «Flat Beat», e perché «Da Funk» non si può dire",
+             "url": "https://www.soundonsound.com/music-business/korg-ms-series", "data": "2026-12-31"},
+            {"titolo": "«Key Tracks: Mr. Oizo, Flat Beat» — Red Bull Music Academy, intervista a Quentin Dupieux",
+             "url": "https://daily.redbullmusicacademy.com/2019/03/key-1999-tracks-mr-oizo-flat-beat", "data": "2026-12-31"},
+            {"titolo": "«Flat Beat» — Wikipedia (EN): due ore, un MS-20, primo in Regno Unito e Italia",
+             "url": "https://en.wikipedia.org/wiki/Flat_Beat", "data": "2026-12-31"},
+            {"titolo": "«The Power of Good-Bye» — Wikipedia (EN): William Orbit e l'MS-20",
+             "url": "https://en.wikipedia.org/wiki/The_Power_of_Good-Bye", "data": "2026-12-31"},
+            {"titolo": "Intervista ad Aphex Twin — MusicRadar: i tre MS-20 mai modificati",
+             "url": "https://musicradar.com/news/aphex-twin-interview-selected-ambient-works", "data": "2026-12-31"},
             {"titolo": '«The Korg MS-20: the unfinished story of a legendary monosynth» — Happy Mag',
              "url": 'https://happymag.tv/the-korg-ms-20-the-unfinished-story-of-a-legendary-monosynth/', "data": '2026-08-28'},
-            {"titolo": '«How the Korg MS-20 and the MS-20 Mini became a powerhouse» (Da Funk) — MusicTech',
+            {"titolo": '«How the Korg MS-20 and the MS-20 Mini became a powerhouse» — MusicTech',
              "url": 'https://musictech.com/features/opinion-analysis/korg-ms-20-mini-history/', "data": '2026-08-28'},
             {"titolo": "«Korg MS-20» — Wikipedia (EN)",
              "url": "https://en.wikipedia.org/wiki/Korg_MS-20", "data": "2026-08-27"},
@@ -1708,15 +1729,15 @@ SCHEDE = [
             {"titolo": "MS-20 mini (86% dell'originale, 1978) — Korg (sito ufficiale)",
              "url": "https://www.korg.com/us/products/synthesizers/ms_20mini/", "data": "2026-08-27"},
         ],
-        "hashtags": ["#korgms20", "#korg", "#sintetizzatore", "#daftpunk", "#storiadellamusica"],
+        "hashtags": ["#korgms20", "#korg", "#sintetizzatore", "#madonna", "#storiadellamusica"],
         "reel_battute": [
-            ("ELETTROFONI · N. 017", "Fatto per le scuole. Ci è nato «Da Funk» dei Daft Punk"),
-            ("TOKYO · 1978", "Fumio Mieda vuole i cavetti dei modulari su un synth da studente"),
+            ("ELETTROFONI · N. 017", "«Flat Beat» di Mr. Oizo esce da un Korg MS-20 usato"),
+            ("TOKYO · 1978", "Fumio Mieda mette i cavetti dei modulari su un synth che costa poco"),
             ("INGRESSO ESP", "Canti nel microfono e il Korg MS-20 suona le tue note. Anche stonate"),
-            ("NEGOZI DELL'USATO", "Passa di moda e finisce nell'usato. Lì lo compra chi inventa la techno"),
-            ("DAFT PUNK · 1995", "Il lead sporco e saturo di «Da Funk»? È un Korg MS-20"),
+            ("UN AMICO DI 16 ANNI", "Jackson Fourgeaud fa techno, si stufa e vende il suo MS-20"),
+            ("MR. OIZO · 1999", "Lo compra Mr. Oizo. In 2 ore fa «Flat Beat», primo in classifica"),
         ],
-        "reel_cta": "Mandalo a chi ha consumato «Da Funk»",
+        "reel_cta": "Mandalo a chi si ricorda Flat Eric",
         # Registrazione della macchina vera (17/10/2026, regola del proprietario:
         # il suono vero in ogni uscita). Licenza verificata sulla pagina;
         # caricata nel 2008, prima delle riedizioni (mini 2013, FS 2014). Estratto 0:30-1:15. Non è la scala scartata il 07/10.
@@ -2040,7 +2061,7 @@ SCHEDE = [
         "la_macchina": "L'Optigan è un organo elettronico per famiglie, venduto da Mattel come elettrodomestico da salotto: al posto di generare elettronicamente le note, faceva girare un disco trasparente di celluloide da 12 pollici su cui erano incise, in piste concentriche, vere registrazioni di strumenti e piccole orchestre. Premendo un tasto si illuminava una pista diversa e si sentiva quel suono già registrato. È un antenato ingenuo e fragile del campionatore: stesso principio del Fairlight o dell'Emulator, dieci anni prima, ma con la tecnologia economica del cinema sonoro al posto dei computer.",
         "inventore_nome": "Optigan Corporation (Mattel)",
         "inventore": "L'Optigan nacque come costola di Mattel: la ricerca tecnica iniziò nel 1968 e i primi brevetti arrivarono nel 1970, sotto l'etichetta Optigan Corporation, con sede a El Segundo e fabbrica a Compton, in California. Fu presentato ufficialmente il 27 gennaio 1971 al Century Plaza Hotel di Los Angeles, seguito l'anno dopo da una delle prime grandi campagne pubblicitarie televisive mai dedicate a uno strumento musicale. Le colonne sonore dei dischi furono arrangiate dal direttore musicale Johnny Largo.",
-        "come_funziona": "Ogni disco Optigan («Program Disc») contiene 57 tracce ottiche concentriche: una lampadina illumina il disco in rotazione e una fila di fotodiodi legge le variazioni di luce come farebbe un lettore di colonna sonora ottica al cinema, trasformandole in segnale audio. 37 piste sono note sostenute suonate con la tastiera a destra; 21 sono accordi (in stile fisarmonica) per la mano sinistra; le restanti 5 sono percussioni ed effetti su interruttori a bilico. Il limite: nessuna nota ha un vero attacco o rilascio, perché la traccia gira in loop continuo.",
+        "come_funziona": "Ogni disco Optigan («Program Disc») contiene 57 tracce ottiche concentriche: una lampadina illumina il disco in rotazione e una fila di fotodiodi legge le variazioni di luce come farebbe un lettore di colonna sonora ottica al cinema, trasformandole in segnale audio. 37 piste sono note sostenute suonate con la tastiera a destra; altre 15 sono accordi, e se le dividono i 21 bottoni della mano sinistra; le ultime 5 sono percussioni ed effetti su interruttori a bilico. Il limite: nessuna nota ha un vero attacco o rilascio, perché la traccia gira in loop continuo.",
         "richiami": [
             ("FIG. 1", "Disco ottico 12\", 57 piste"),
             ("FIG. 2", "Lampadina + fotodiodi"),
@@ -3901,7 +3922,7 @@ SCHEDE = [
             ("TASTI", "60 (fa1-mi6)"),
             ("ESEMPLARI", "~38.000"),
         ],
-        "gancio": "Sessanta corde pizzicate contro un'incudine. Da qui esce tutto il funky degli anni Settanta",
+        "gancio": "Sessanta corde schiacciate contro un'incudine. Da qui esce tutto il funky degli anni Settanta",
         "sottotitolo": "Ernst Zacharias voleva rifare un clavicordo. Gli \u00e8 venuta fuori la tastiera pi\u00f9 ritmica mai costruita.",
         "la_macchina": "Sotto i tasti c'è un'arpa di metallo con 60 corde d'acciaio in "
             "diagonale. Premi un tasto e un tampone di gomma schiaccia la corda "
@@ -14690,7 +14711,7 @@ SCHEDE = [
             ("TASTI", "49 O 61"),
         ],
         "gancio": "Il ronzio dei rave del 1991 è un suono di fabbrica di questa tastiera Roland, e si chiama «What the»",
-        "sottotitolo": "Un Juno a cui Roland toglie le manopole e lascia una ruota sola, che gira senza fine.",
+        "sottotitolo": "Un Juno a cui Roland toglie i cursori e lascia una ruota sola, che gira senza fine.",
         "la_macchina": (
             "Quello della foto è l'Alpha Juno-1, con 49 tasti. A sinistra c'è "
             "una ruota grande, l'Alpha Dial. Sopra i tasti ci sono un display e "
@@ -14705,7 +14726,7 @@ SCHEDE = [
         "inventore": (
             "Chi abbia disegnato i circuiti Roland non lo dice. Si sa che nel "
             "1985 la ditta fa seguire al Juno-106 questo Alpha Juno, con la "
-            "stessa voce analogica e senza più una manopola per ogni cosa. "
+            "stessa voce analogica e senza più un cursore per ogni cosa. "
             "Sull'anno le fonti non coincidono del tutto. Sound On Sound nel "
             "1998 scrive che fu annunciato nell'inverno 1985, e Vintage Synth "
             "Explorer mette il Juno-2 nel 1986. Fra i 64 suoni di fabbrica ce "
@@ -14737,7 +14758,7 @@ SCHEDE = [
              "nota": "«Dominator», lo stesso ronzio portato in classifica",
              "ig": None},
             {"artista": "The Prodigy",
-             "nota": "«Charly», fra i primi dischi con l'hoover",
+             "nota": "«Charly» (1991), nell'Alley Cat Mix: fra i primi dischi con l'hoover",
              "ig": None},
         ],
         "menzioni_extra": [
@@ -14803,7 +14824,7 @@ SCHEDE = [
             ("ELETTROFONI · N. 095", "Il ronzio dei rave del 1991 è un suono di fabbrica Roland"),
             ("ALPHA JUNO · 1985", "Nel 1985 Roland fa l'Alpha Juno, un synth analogico con una ruota sola."),
             ("WHAT THE", "Fra i suoni dell'Alpha Juno c'è «What the», programmato da Eric Persing."),
-            ("NEW YORK", "Mundo Muzique suona un riff su «What the» e Joey Beltram lo campiona."),
+            ("NEW YORK", "Mundo Muzique suona un riff su «What the», e con Beltram lo campiona."),
             ("MENTASM · 1991", "Esce «Mentasm» di Second Phase, e «What the» diventa l'hoover dei rave."),
         ],
         "reel_cta": "Mandalo all'amico che ai rave ci andava davvero",

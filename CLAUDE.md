@@ -219,6 +219,12 @@ l'automazione vive su GitHub Actions, i segreti nei GitHub secrets.
   di «Show Me Love», che invece sta nel remix di StoneBridge del 1992. Per
   un suono dentro un disco si controlla in QUALE versione è, non solo
   l'anno del titolo.
+  Il 31/12, verificando il secondo gruppo, un errore più grosso: la scheda
+  dell'MS-20 dava per certo «Da Funk» dei Daft Punk, che nessuno ha mai
+  confermato (Sound On Sound si rifiuta di scriverlo). Rifatta su «Flat
+  Beat» di Mr. Oizo. Per dire «questo suono è quella macchina» serve la
+  parola di chi l'ha suonato o prodotto: due siti che si copiano sono UNA
+  fonte. Ogni gruppo di parlati ricontrolla così le schede vecchie.
   Le due passate sono indipendenti (`calendario.fascia`, confine alle 16):
   il reel di mezzogiorno non toglie il posto a quello delle 18, e un errore
   a mezzogiorno non blocca la sera. Dopo le 16 il mezzogiorno non pubblica.
