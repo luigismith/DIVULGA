@@ -32,10 +32,14 @@ on:
     # Il reel di MEZZOGIORNO (un rifacimento, tutti i giorni dal 20/11/2026,
     # vedi calendario.py): 11:35 UTC = 12:35 italiane con l'ora solare;
     # DAL 28/03/2027 va a '35 10'. Lo stesso valore è scritto sotto, nel
-    # passo «Quale scheda»: si cambiano insieme. La Routine dei reel delle
-    # 12:25 lo lancia a mano prima; se il reel è già uscito, questo non fa
-    # niente.
+    # passo «Quale scheda»: si cambiano insieme. Dal 31/12/2026 è l'innesco
+    # vero (la Routine delle 12:25 è spenta per consumare meno token), quindi
+    # le passate sono quattro, 12:35-15:05: il cron di GitHub ne salta. Se il
+    # reel è già uscito, le altre non fanno niente; dopo le 16 non pubblica.
     - cron: '35 11 * * *'
+    - cron: '20 12 * * *'
+    - cron: '10 13 * * *'
+    - cron: '5 14 * * *'
   workflow_dispatch:
     inputs:
       slug:
@@ -101,9 +105,9 @@ jobs:
             echo "prova=1" >> "$GITHUB_OUTPUT"
           else
             MODO="${{ inputs.slug || '--oggi' }}"
-            if [ "${{ github.event.schedule }}" = "35 11 * * *" ]; then
-              MODO="--mezzogiorno"
-            fi
+            case "${{ github.event.schedule }}" in
+              "35 11 * * *"|"20 12 * * *"|"10 13 * * *"|"5 14 * * *") MODO="--mezzogiorno" ;;
+            esac
             echo "modo: $MODO"
             SLUG=$(python pubblica_reel.py --quale "$MODO")
           fi
