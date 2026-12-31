@@ -211,8 +211,10 @@ l'automazione vive su GitHub Actions, i segreti nei GitHub secrets.
   rifacimenti scritti sono FINITI. Primo gruppo: arpodyssey, korgm1,
   poly800, ans, polymoog, monotron, microfreak; coprono fino al 05/01
   (la domenica ne servono due: alle 18, senza HeyGen e senza rifacimenti,
-  `reel_di_oggi` ripiega sul parlato). Restano 45 schede uscite col suono
-  vero e senza frasi: il gruppo dopo si scrive PRIMA che finisca questo.
+  `reel_di_oggi` ripiega sul parlato). Secondo gruppo (31/12): clavinet,
+  optigan, jp8000, rhodes, ms20, alphajuno, mellotron, volcafm, fino al
+  12/01. Restano 37 schede uscite col suono vero e senza frasi: il gruppo
+  dopo si scrive PRIMA che finisca questo.
   La voce si prova anche in locale (kokoro vuole Python 3.12, non 3.13:
   `uv venv -p /usr/bin/python3.12`), poi `reel.yml` con `prova`.
   Lezione dello stesso giorno: la scheda del Korg M1 datava 1990 l'organo

@@ -207,6 +207,9 @@ LESSICO = {
 # legge così). Si aggiunge una voce SOLO dopo averla provata con
 # `verifica`: una riscrittura a orecchio può peggiorare la lettura.
 NOMI = {
+    # 31/12/2026, provati col riascolto.
+    "Mike Pinder": "Maic Pìnder",          # in fonemi: «Mike pindo collau da»
+    "Pinder": "Pìnder",                    # espeak: «pindèr»
     # 30/12/2026, provati col riascolto.
     "Odyssey": "Òdissi",                   # senza: «Odisse»; in fonemi il riascolto la ferma
     "Head Hunters": "Hed Hànters",         # in fonemi Whisper scrive «Headhunters», e «Head» manca
@@ -335,6 +338,39 @@ FONEMI = {
     "Émilie Gillet": "emilˈi ʒiˈlɛː",      # la t non si dice
     "Gillet": "ʒiˈlɛː",
     "GitHub": "ɡˈɪt hˈʌb",                 # senza: «gtube»
+    # Parlati del 06-12/01/2027, provati col riascolto sul parlato intero (31/12/2026).
+    "Superstition": "sˌuːpɚstˈɪʃən",
+    "Ernst Zacharias": "ˈɛrnst ʦakarˈias",   # senza: «Zacciari»
+    "Zacharias": "ʦakarˈias",
+    "Hohner": "hˈoːnər",                     # senza: «a Stella On Air»
+    "Twin Peaks": "twˈɪn pˈiːks",            # espeak: «pèaks»
+    "Mattel": "matˈɛl",                      # espeak: «màttel»
+    "Steve Hackett": "stˈiːv hˈækɪt",
+    "Big Band Beat": "bˈɪɡ bˈænd bˈiːt",
+    "David Lynch": "dˈeɪvɪd lˈɪntʃ",
+    "Sandstorm": "sˈændstɔːɹm",
+    "Darude": "daɾˈud",                      # senza: «da Rudeci»
+    "Super Saw": "sˈuːpɚ sˈɔː",              # nella «scritta»: SuperSaw attaccato
+    "vocoder": "vokˈɔder",                   # espeak: «vocodèr»
+    "Harold": "hˈæɹəld",
+    "Xylette": "zaɪlˈɛtː",
+    "Stuff": "stˈʌf",
+    "Miles Davis": "mˈaɪlz dˈeɪvɪs",         # espeak: «mìles dàvis»
+    "Fumio Mieda": "fˈumio miˈeda",
+    "Flat Beat": "flˈæt bˈiːt",
+    "Flat Eric": "flˈæt ˈɛɹɪk",
+    "Oizo": "wazˈo",                         # dal francese «oiseau»
+    "What the": "wˈʌt ðˈə",                  # senza: «Watte»
+    "Mundo Muzique": "mˈundo muzˈiːk",       # nella «scritta»: Mundo Music
+    "Joey Beltram": "dʒˈoʊi bˈɛltɹəm",
+    "Mentasm": "mˈɛntæzəm",
+    "hoover": "hˈuːvɚ",                      # senza: «over»
+    "rave": "ɹˈeɪv",                         # espeak: «ràve» all'italiana
+    "Moody Blues": "mˈuːdi blˈuːz",          # senza: «modi Blues»
+    "Nights in White Satin": "nˈaɪts ɪn wˈaɪt sˈatin",  # con sˈætən «Satin» manca
+    "Bradley": "bɹˈædli",
+    "Paul Nagle": "pˈɔːl nˈeɪɡəl",
+    "Nagle": "nˈeɪɡəl",
 }
 _RE_FONEMI = re.compile(r"\b(" + "|".join(re.escape(k) for k in sorted(FONEMI, key=len, reverse=True)) + r")\b")
 

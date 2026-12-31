@@ -514,6 +514,23 @@ SCHEDE = [
             ("MOODY BLUES · 1967", "Ci suona gli archi di «Nights in White Satin»."),
         ],
         "reel_cta": "Mandalo a chi ama «Nights in White Satin»",
+        # Frasi verificate il 31/12/2026 da due verificatori (fatti e stile).
+        "reel_voce": [
+            {"ruolo": "battuta1", "detta": "Mike Pinder collauda Mellotron in fabbrica. Poi fonda i Moody Blues.",
+             "scritta": "Mike Pinder collauda Mellotron in fabbrica. Poi fonda i Moody Blues."},
+            {"ruolo": "battuta2", "detta": "La fabbrica sta a Birmingham: nel millenovecentosessantatré i fratelli Bradley ci fanno il Mellotron.",
+             "scritta": "La fabbrica sta a Birmingham: nel 1963 i fratelli Bradley ci fanno il Mellotron."},
+            {"ruolo": "battuta3", "detta": "Sotto ogni tasto c'è un nastro registrato, che dopo circa otto secondi finisce.",
+             "scritta": "Sotto ogni tasto c'è un nastro registrato, che dopo circa 8 secondi finisce."},
+            {"ruolo": "battuta4", "detta": "Dopo diciotto mesi di collaudi Pinder compra un Mellotron usato.",
+             "scritta": "Dopo 18 mesi di collaudi Pinder compra un Mellotron usato."},
+            {"ruolo": "battuta5", "detta": "Nel millenovecentosessantasette, con quel Mellotron, suona gli archi di Nights in White Satin.",
+             "scritta": "Nel 1967, con quel Mellotron, suona gli archi di Nights in White Satin."},
+            {"ruolo": "cta", "detta": "Mandalo a chi ama Nights in White Satin.",
+             "scritta": "Mandalo a chi ama Nights in White Satin."},
+            {"ruolo": "chiusura", "detta": "Le slide e le fonti sul profilo Elettrofoni.",
+             "scritta": "Le slide e le fonti sul profilo Elettrofoni."},
+        ],
         # Registrazione della macchina vera (17/10/2026, regola del proprietario:
         # il suono vero in ogni uscita). Licenza verificata sulla pagina;
         # l'unica registrazione libera dimostrabile: «played on a Mellotron M400». Estratto 0:02-0:17.
@@ -1738,6 +1755,23 @@ SCHEDE = [
             ("MR. OIZO · 1999", "Lo compra Mr. Oizo. In 2 ore fa «Flat Beat», primo in classifica"),
         ],
         "reel_cta": "Mandalo a chi si ricorda Flat Eric",
+        # Frasi verificate il 31/12/2026 da due verificatori (fatti e stile).
+        "reel_voce": [
+            {"ruolo": "battuta1", "detta": "Il suono di Flat Beat esce da un Korg emme esse venti usato.",
+             "scritta": "Il suono di Flat Beat esce da un Korg MS-20 usato."},
+            {"ruolo": "battuta2", "detta": "Nel millenovecentosettantotto Fumio Mieda mette i cavetti dei synth da università su uno economico.",
+             "scritta": "Nel 1978 Fumio Mieda mette i cavetti dei synth da università su uno economico."},
+            {"ruolo": "battuta3", "detta": "Canti nel microfono: il synth suona le tue note, anche stonate.",
+             "scritta": "Canti nel microfono: il synth suona le tue note, anche stonate."},
+            {"ruolo": "battuta4", "detta": "Un sedicenne che fa techno si stufa, e vende il suo emme esse venti.",
+             "scritta": "Un sedicenne che fa techno si stufa, e vende il suo MS-20."},
+            {"ruolo": "battuta5", "detta": "Lo compra Mister Oizo: in due ore fa Flat Beat, e nel millenovecentonovantanove va primo in classifica.",
+             "scritta": "Lo compra Mr. Oizo: in 2 ore fa Flat Beat, e nel 1999 va primo in classifica."},
+            {"ruolo": "cta", "detta": "Mandalo a chi si ricorda Flat Eric.",
+             "scritta": "Mandalo a chi si ricorda Flat Eric."},
+            {"ruolo": "chiusura", "detta": "Le slide e le fonti sul profilo Elettrofoni.",
+             "scritta": "Le slide e le fonti sul profilo Elettrofoni."},
+        ],
         # Registrazione della macchina vera (17/10/2026, regola del proprietario:
         # il suono vero in ogni uscita). Licenza verificata sulla pagina;
         # caricata nel 2008, prima delle riedizioni (mini 2013, FS 2014). Estratto 0:30-1:15. Non è la scala scartata il 07/10.
@@ -2104,6 +2138,23 @@ SCHEDE = [
             ("DAVID LYNCH", "Lynch campiona lo stesso disco. Nel 2017 è in «Twin Peaks: The Return»"),
         ],
         "reel_cta": "Mandalo a chi ha visto tutto «Twin Peaks»",
+        # Frasi verificate il 31/12/2026 da due verificatori (fatti e stile).
+        "reel_voce": [
+            {"ruolo": "battuta1", "detta": "In Twin Peaks suona un giocattolo della Mattel.",
+             "scritta": "In Twin Peaks suona un giocattolo della Mattel."},
+            {"ruolo": "battuta2", "detta": "Si chiama Optigan, un organo da salotto che Mattel presenta nel gennaio millenovecentosettantuno.",
+             "scritta": "Si chiama Optigan, un organo da salotto che Mattel presenta nel gennaio 1971."},
+            {"ruolo": "battuta3", "detta": "Dentro gira un disco con registrazioni vere, lette con la luce, come al cinema.",
+             "scritta": "Dentro gira un disco con registrazioni vere, lette con la luce, come al cinema."},
+            {"ruolo": "battuta4", "detta": "Nel millenovecentottanta Steve Hackett registra l'Optigan in un bagno, col disco Big Band Beat.",
+             "scritta": "Nel 1980 Steve Hackett registra l'Optigan in un bagno, col disco Big Band Beat."},
+            {"ruolo": "battuta5", "detta": "David Lynch campiona quel disco, e nel duemiladiciassette lo mette nel nuovo Twin Peaks.",
+             "scritta": "David Lynch campiona quel disco, e nel 2017 lo mette nel nuovo Twin Peaks."},
+            {"ruolo": "cta", "detta": "Mandalo a chi ha visto tutto Twin Peaks.",
+             "scritta": "Mandalo a chi ha visto tutto Twin Peaks."},
+            {"ruolo": "chiusura", "detta": "Le slide e le fonti sul profilo Elettrofoni.",
+             "scritta": "Le slide e le fonti sul profilo Elettrofoni."},
+        ],
         # Registrazione della macchina vera (16/10/2026): licenza libera,
         # verificata sulla pagina Freesound (descrizione + licenza).
         "reel_audio": {
@@ -3129,6 +3180,23 @@ SCHEDE = [
             ("MILES DAVIS · 1968", "In «Stuff» lo suona Herbie Hancock, sotto la tromba senza coprirla."),
         ],
         "reel_cta": "Mandalo a chi ha un Rhodes in cantina",
+        # Frasi verificate il 31/12/2026 da due verificatori (fatti e stile).
+        "reel_voce": [
+            {"ruolo": "battuta1", "detta": "Il piano Rhodes comincia in un ospedale militare, coi tubi dei bombardieri.",
+             "scritta": "Il piano Rhodes comincia in un ospedale militare, coi tubi dei bombardieri."},
+            {"ruolo": "battuta2", "detta": "Nel millenovecentoquarantadue Harold Rhodes deve far suonare i feriti, a letto, come terapia.",
+             "scritta": "Nel 1942 Harold Rhodes deve far suonare i feriti, a letto, come terapia."},
+            {"ruolo": "battuta3", "detta": "Costruisce un piano da tenere sulle ginocchia, lo Xylette: due ottave e mezzo.",
+             "scritta": "Costruisce un piano da tenere sulle ginocchia, lo Xylette: due ottave e mezzo."},
+            {"ruolo": "battuta4", "detta": "Suona battendo barre di metallo: nel millenovecentosessantacinque l'idea finisce nel Fender Rhodes.",
+             "scritta": "Suona battendo barre di metallo: nel 1965 l'idea finisce nel Fender Rhodes."},
+            {"ruolo": "battuta5", "detta": "Nel millenovecentosessantotto Herbie Hancock lo suona in Stuff, sotto la tromba di Miles Davis.",
+             "scritta": "Nel 1968 Herbie Hancock lo suona in Stuff, sotto la tromba di Miles Davis."},
+            {"ruolo": "cta", "detta": "Mandalo a chi ha un Rhodes in cantina.",
+             "scritta": "Mandalo a chi ha un Rhodes in cantina."},
+            {"ruolo": "chiusura", "detta": "Le slide e le fonti sul profilo Elettrofoni.",
+             "scritta": "Le slide e le fonti sul profilo Elettrofoni."},
+        ],
         "reel_audio": {
             "file": "assets/audio/rhodes/registrazione.ogg", "inizio": 0,
             "autore": "Fetz", "licenza": "pubblico dominio",
@@ -4004,6 +4072,23 @@ SCHEDE = [
             ("1972", "Ma Stevie Wonder incide «Superstition» su un modello C, più vecchio."),
         ],
         "reel_cta": "Mandalo a chi ha comprato un Clavinet D6",
+        # Frasi verificate il 31/12/2026 da due verificatori (fatti e stile).
+        "reel_voce": [
+            {"ruolo": "battuta1", "detta": "Stevie Wonder non suona Superstition sul Clavinet che cercano tutti.",
+             "scritta": "Stevie Wonder non suona Superstition sul Clavinet che cercano tutti."},
+            {"ruolo": "battuta2", "detta": "Nel millenovecentosessantuno Ernst Zacharias, della Hohner, vuole rifare un clavicordo moderno.",
+             "scritta": "Nel 1961 Ernst Zacharias, della Hohner, vuole rifare un clavicordo moderno."},
+            {"ruolo": "battuta3", "detta": "Zacharias suona troppo forte per la meccanica, e mette un'incudine fissa sotto le corde.",
+             "scritta": "Zacharias suona troppo forte per la meccanica, e mette un'incudine fissa sotto le corde."},
+            {"ruolo": "battuta4", "detta": "Nasce il Clavinet. Nel millenovecentosettantuno esce il modello dì sei, e oggi tutti cercano quello.",
+             "scritta": "Nasce il Clavinet. Nel 1971 esce il modello D6, e oggi tutti cercano quello."},
+            {"ruolo": "battuta5", "detta": "Ma nel millenovecentosettantadue Stevie Wonder incide Superstition su un modello cì, più vecchio.",
+             "scritta": "Ma nel 1972 Stevie Wonder incide Superstition su un modello C, più vecchio."},
+            {"ruolo": "cta", "detta": "Mandalo a chi ha comprato un Clavinet dì sei.",
+             "scritta": "Mandalo a chi ha comprato un Clavinet D6."},
+            {"ruolo": "chiusura", "detta": "Le slide e le fonti sul profilo Elettrofoni.",
+             "scritta": "Le slide e le fonti sul profilo Elettrofoni."},
+        ],
         # Registrazione della macchina vera (12/11/2026, per il sito): video
         # Commons di Benjamin Dehli (CC BY 3.0 da YouTube, licenza confermata
         # da YouTubeReviewBot il 05/12/2019). «Hohner Clavinet D6 recorded
@@ -13348,6 +13433,23 @@ SCHEDE = [
             ("FM2 · 2022", "Nel 2022 la Volca FM2 ha 6 voci, un riverbero e l'uscita MIDI."),
         ],
         "reel_cta": "Mandalo all'amico che tiene ancora lo Spectrum",
+        # Frasi verificate il 31/12/2026 da due verificatori (fatti e stile).
+        "reel_voce": [
+            {"ruolo": "battuta1", "detta": "La Korg Volca effe emme legge i suoni di un synth del millenovecentottantatré, il di ics sette, e va a pile.",
+             "scritta": "La Korg Volca FM legge i suoni di un synth del 1983, il DX7, e va a pile."},
+            {"ruolo": "battuta2", "detta": "Esce nel duemilasedici: ha il motore del di ics sette, ma fa tre note insieme.",
+             "scritta": "Esce nel 2016: ha il motore del DX7, ma fa 3 note insieme."},
+            {"ruolo": "battuta3", "detta": "Paul Nagle la prova, ma per salvare i suoni manca l'uscita MIDI.",
+             "scritta": "Paul Nagle la prova, ma per salvare i suoni manca l'uscita MIDI."},
+            {"ruolo": "battuta4", "detta": "Nagle registra i dati in audio, come le cassette dello Spectrum.",
+             "scritta": "Nagle registra i dati in audio, come le cassette dello Spectrum."},
+            {"ruolo": "battuta5", "detta": "Nel duemilaventidue la Volca effe emme due fa sei note, con l'uscita midi.",
+             "scritta": "Nel 2022 la Volca FM2 fa 6 note, con l'uscita MIDI."},
+            {"ruolo": "cta", "detta": "Mandalo all'amico che tiene ancora lo Spectrum.",
+             "scritta": "Mandalo all'amico che tiene ancora lo Spectrum."},
+            {"ruolo": "chiusura", "detta": "Le slide e le fonti sul profilo Elettrofoni.",
+             "scritta": "Le slide e le fonti sul profilo Elettrofoni."},
+        ],
         "reel_audio": {
             # registrazione.mp3 (13/11/2026, sessione): E.PIANO 1 0,9-17,75 s +
         # TUB BELLS 40,5-70,5 s del file originale, ognuno a -15 LUFS
@@ -14574,6 +14676,23 @@ SCHEDE = [
             ("SANDSTORM · 1999", "Gli archi di Darude vengono da un JP-8080, che si accende su «Sandstorm»."),
         ],
         "reel_cta": "Mandalo a chi alle feste mette ancora «Sandstorm»",
+        # Frasi verificate il 31/12/2026 da due verificatori (fatti e stile).
+        "reel_voce": [
+            {"ruolo": "battuta1", "detta": "Sandstorm, di Darude, prende il nome dal primo suono di un synth.",
+             "scritta": "Sandstorm, di Darude, prende il nome dal primo suono di un synth."},
+            {"ruolo": "battuta2", "detta": "Prima c'è il Roland gei pi ottomila, digitale, che fa il verso agli analogici.",
+             "scritta": "Prima c'è il Roland JP-8000, digitale, che fa il verso agli analogici."},
+            {"ruolo": "battuta3", "detta": "Ha un suono, il Super Saw: sette onde un poco scordate, come sette violini.",
+             "scritta": "Ha un suono, il SuperSaw: 7 onde un poco scordate, come 7 violini."},
+            {"ruolo": "battuta4", "detta": "Nel millenovecentonovantotto Roland toglie i tasti e aggiunge un vocoder: nasce il gei pi ottomilaottanta.",
+             "scritta": "Nel 1998 Roland toglie i tasti e aggiunge un vocoder: nasce il JP-8080."},
+            {"ruolo": "battuta5", "detta": "Il primo suono si chiama Sandstorm, e nel millenovecentonovantanove Darude ci intitola il brano.",
+             "scritta": "Il primo suono si chiama Sandstorm, e nel 1999 Darude ci intitola il brano."},
+            {"ruolo": "cta", "detta": "Mandalo a chi alle feste mette ancora Sandstorm.",
+             "scritta": "Mandalo a chi alle feste mette ancora Sandstorm."},
+            {"ruolo": "chiusura", "detta": "Le slide e le fonti sul profilo Elettrofoni.",
+             "scritta": "Le slide e le fonti sul profilo Elettrofoni."},
+        ],
         "reel_audio": {
             "file": "assets/audio/jp8000/registrazione.mp3", "inizio": 0,
             "autore": "gmegas", "licenza": "CC BY 4.0",
@@ -14828,6 +14947,23 @@ SCHEDE = [
             ("MENTASM · 1991", "Esce «Mentasm» di Second Phase, e «What the» diventa l'hoover dei rave."),
         ],
         "reel_cta": "Mandalo all'amico che ai rave ci andava davvero",
+        # Frasi verificate il 31/12/2026 da due verificatori (fatti e stile).
+        "reel_voce": [
+            {"ruolo": "battuta1", "detta": "Il ronzio dei rave del millenovecentonovantuno esce da un suono di fabbrica Roland.",
+             "scritta": "Il ronzio dei rave del 1991 esce da un suono di fabbrica Roland."},
+            {"ruolo": "battuta2", "detta": "Nel millenovecentottantacinque Roland fa l'Alpha Juno, un synth senza cursori, solo una ruota.",
+             "scritta": "Nel 1985 Roland fa l'Alpha Juno, un synth senza cursori, solo una ruota."},
+            {"ruolo": "battuta3", "detta": "Un suo suono si chiama What the: lo programma Eric Persing.",
+             "scritta": "Un suo suono si chiama What the: lo programma Eric Persing."},
+            {"ruolo": "battuta4", "detta": "Mundo Muzique ci suona un riff, e con Joey Beltram lo campiona.",
+             "scritta": "Mundo Music ci suona un riff, e con Joey Beltram lo campiona."},
+            {"ruolo": "battuta5", "detta": "Il riff diventa Mentasm, e nei rave quel suono lo chiamano hoover, aspirapolvere.",
+             "scritta": "Il riff diventa Mentasm, e nei rave quel suono lo chiamano hoover, aspirapolvere."},
+            {"ruolo": "cta", "detta": "Mandalo all'amico che ai rave ci andava davvero.",
+             "scritta": "Mandalo all'amico che ai rave ci andava davvero."},
+            {"ruolo": "chiusura", "detta": "Le slide e le fonti sul profilo Elettrofoni.",
+             "scritta": "Le slide e le fonti sul profilo Elettrofoni."},
+        ],
         "reel_audio": {
             "file": "assets/audio/alphajuno/registrazione.mp3", "inizio": 0,
             "autore": "sephabeats", "licenza": "CC BY 4.0",
