@@ -8,6 +8,10 @@ on:
     - cron: '10 22,23 * * *'
     - cron: '10 0-8 * * *'
   workflow_dispatch:
+    inputs:
+      prova:
+        description: 'si = lancia subito senza aspettare (fuori dalle 12-18 reel.yml non pubblica)'
+        default: ''
 
 permissions:
   contents: read
@@ -28,6 +32,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           A=$(python3 attesa_mezzogiorno.py)
+          if [ "${{ inputs.prova }}" = si ]; then A=0; fi
           echo "attesa: $A"
           if [ "$A" = no ]; then echo "[stop] fuori orario, niente da fare"; exit 0; fi
           sleep "$A"
