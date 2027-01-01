@@ -1,0 +1,37 @@
+name: Mezzogiorno
+
+# Lancia reel.yml alle 12:30 di Roma. Vedi attesa_mezzogiorno.py per il perché
+# dei cron di notte. Se il reel è già uscito o già fallito, reel.yml non fa
+# niente da sé.
+on:
+  schedule:
+    - cron: '10 22,23 * * *'
+    - cron: '10 0-8 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: write
+
+concurrency:
+  group: mezzogiorno
+  cancel-in-progress: false
+
+jobs:
+  aspetta:
+    runs-on: ubuntu-latest
+    timeout-minutes: 270
+    steps:
+      - uses: actions/checkout@v4
+      - name: Aspetta le 12:30 e lancia
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          A=$(python3 attesa_mezzogiorno.py)
+          echo "attesa: $A"
+          if [ "$A" = no ]; then echo "[stop] fuori orario, niente da fare"; exit 0; fi
+          sleep "$A"
+          # Chi era in coda dietro a un altro trova il reel già fatto.
+          git pull -q
+          gh workflow run reel.yml --repo "$GITHUB_REPOSITORY" --ref "$GITHUB_REF_NAME" -f slug=--mezzogiorno
+          echo "[ok] reel di mezzogiorno lanciato"

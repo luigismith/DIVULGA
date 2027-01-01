@@ -20,9 +20,10 @@ minimo il dispendio di token per questo progetto»):
   18 HeyGen (sospeso fino al 16/01/2027) o, se manca, un parlato; ogni
   giorno alle 12:30 un reel PARLATO (`pubblica_reel.py --mezzogiorno`).
 - Inneschi: cron-job.org alle 18:00 → `pubblica.yml`, che nei giorni da
-  reel lancia `reel.yml`; cron di GitHub di scorta; mezzogiorno: quattro cron
-  in `reel.yml`. Cron in UTC: **il 28/03/2027 (ora legale) vanno anticipati
-  di un'ora** in pubblica.yml e reel.yml (qui anche nel `case`).
+  reel lancia `reel.yml`; cron di GitHub di scorta (arrivano con 3-10
+  ore di ritardo: mai contarci per un orario); mezzogiorno: `mezzogiorno.yml`,
+  cron di notte che aspettano le 12:30. Cron in UTC: **il 28/03/2027 (ora
+  legale) vanno anticipati di un'ora** in pubblica.yml e reel.yml.
 - Stato in `stato.json`, numeri in `metriche/<data>.json`, risposte in
   `risposte.json` (indent=1), token cifrato in `token.enc`.
 - UN tentativo per passata: se fallisce dopo l'API non si riprova. Il gruppo

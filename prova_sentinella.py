@@ -127,7 +127,7 @@ elif int(m.group(2)) != S.FINE_FINESTRA:
 # faccenda di FINE_FINESTRA: se il numero cambia da una parte sola,
 # l'allarme suona quando non deve o tace quando dovrebbe.
 regole = (RADICE / "CLAUDE.md").read_text(encoding="utf-8")
-m = re.search(r"non scende mai sotto \*\*(\d+) schede verificate\*\*", regole)
+m = re.search(r"Coda ≥(\d+) schede verificate", regole)
 if not m:
     errori.append("  non trovo il minimo della coda in CLAUDE.md: la prova è cieca")
 elif int(m.group(1)) != S.MINIMO_CODA:
