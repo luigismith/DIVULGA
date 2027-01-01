@@ -244,6 +244,10 @@
    "file": "tavole/ondioline/reel2.jpg",
    "firma": "1510815e53698251-1"
   },
+  "op1": {
+   "file": "tavole/op1/reel2.jpg",
+   "firma": "1e5ed64047f7d910-1"
+  },
   "optigan": {
    "file": "tavole/optigan/reel2.jpg",
    "firma": "96f671b5c979ef34-1"
@@ -1642,6 +1646,26 @@
    },
    "firma": "608211cadabba058-320-640-1280-1"
   },
+  "op1": {
+   "1280": "foto/op1-1280.jpg",
+   "320": "foto/op1-320.jpg",
+   "640": "foto/op1-640.jpg",
+   "dimensioni": {
+    "1280": [
+     1280,
+     851
+    ],
+    "320": [
+     320,
+     213
+    ],
+    "640": [
+     640,
+     426
+    ]
+   },
+   "firma": "75a5e0c5bcd40525-320-640-1280-1"
+  },
   "optigan": {
    "1280": "foto/optigan-1280.jpg",
    "320": "foto/optigan-320.jpg",
@@ -2738,6 +2762,11 @@
    "file": "suoni/omnichord.mp3",
    "firma": "651869fedd32cb75-0-45-1",
    "secondi": 16.0
+  },
+  "op1": {
+   "file": "suoni/op1.mp3",
+   "firma": "1350a3b0f6cda0c8-0-45-1",
+   "secondi": 45
   },
   "optigan": {
    "file": "suoni/optigan.mp3",
